@@ -18,12 +18,15 @@
 ### Campus interactive map application - Paula Daza
 
 **Part 1: Welcome**
+
 Ensure ethical compliance and obtain consent for recording.
+
 **Question:** Hello, how are you today? Just to confirm, is it okay with you if we record this interview for our research purposes?
+
 - **Introduction:**
 - **Contextualize the Conversation:** Explain the problem we’re addressing, which is the difficulty newcomers face when trying to find their way around campus. 
-	- **Interviewee information:** Build rapport and gather context about the interviewee’s background.
-- **Question:** We really appreciate you taking the time to speak with us today. We’ll be discussing the challenges people face when trying to find their way around campus, especially for those who are new here. Could you start by telling us a little about yourself? Perhaps your name, what you do, your age, and anything else that might help us understand your perspective.
+- **Interviewee information:** Build rapport and gather context about the interviewee’s background.
+        - **Question:** We really appreciate you taking the time to speak with us today. We’ll be discussing the challenges people face when trying to find their way around campus, especially for those who are new here. Could you start by telling us a little about yourself? Perhaps your name, what you do, your age, and anything else that might help us understand your perspective.
 
 **Part 2: Understanding Their Relationship with the Problem**
 - **Exploring Familiarity and Challenges:**
