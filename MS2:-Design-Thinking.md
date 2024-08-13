@@ -24,43 +24,46 @@ Ensure ethical compliance and obtain consent for recording.
 **Question:** Hello, how are you today? Just to confirm, is it okay with you if we record this interview for our research purposes?
 
 - **Introduction:**
-- **Contextualize the Conversation:** Explain the problem we’re addressing, which is the difficulty newcomers face when trying to find their way around campus. 
-- **Interviewee information:** Build rapport and gather context about the interviewee’s background.
-        - **Question:** We really appreciate you taking the time to speak with us today. We’ll be discussing the challenges people face when trying to find their way around campus, especially for those who are new here. Could you start by telling us a little about yourself? Perhaps your name, what you do, your age, and anything else that might help us understand your perspective.
+  - **Contextualize the Conversation:** Explain the problem we’re addressing, which is the difficulty newcomers face when trying to find their way around campus.
+  - **Interviewee information:** Build rapport and gather context about the interviewee’s background.
+    - **Question:** We really appreciate you taking the time to speak with us today. We’ll be discussing the challenges people face when trying to find their way around campus, especially for those who are new here. Could you start by telling us a little about yourself? Perhaps your name, what you do, your age, and anything else that might help us understand your perspective.
 
 **Part 2: Understanding Their Relationship with the Problem**
+
 - **Exploring Familiarity and Challenges:**
-	- **Familiarity with the Campus:** Assess the interviewee’s familiarity with the campus layout to understand their starting point and validate the problem from the interviewee’s perspective.
-		- **Question:** How well do you feel you know your way around the campus? 
-		- **Question:** In your opinion, what are some of the biggest challenges that newcomers might face when trying to navigate the campus?
+  - **Familiarity with the Campus:** Assess the interviewee’s familiarity with the campus layout to understand their starting point and validate the problem from the interviewee’s perspective.
+    - **Question:** How well do you feel you know your way around the campus?
+    - **Question:** In your opinion, what are some of the biggest challenges that newcomers might face when trying to navigate the campus?
 
 - **Exploring Specific Challenges:**
-	- **Identifying Pain Points:** Discover concrete examples of challenges, understand the actions taken to address the problem and uncover the underlying causes of the issue.
-		- **Question:** Could you recall a specific instance when you or someone you know had trouble locating a building or finding your way around campus? 
-		- **Question:** When that happened, what steps did you take to try and resolve the situation? 
-		- **Question:**  What do you think were the main reasons this problem occurred? Were there any particular factors that made it more difficult? 
+  - **Identifying Pain Points:** Discover concrete examples of challenges, understand the actions taken to address the problem, and uncover the underlying causes of the issue.
+    - **Question:** Could you recall a specific instance when you or someone you know had trouble locating a building or finding your way around campus?
+    - **Question:** When that happened, what steps did you take to try and resolve the situation?
+    - **Question:** What do you think were the main reasons this problem occurred? Were there any particular factors that made it more difficult?
 
 - **Challenges and Frustrations:**
-	- **Understanding Daily Impact:** Understand the broader impact of these challenges on the interviewee’s day-to-day life.
-		- **Question:** What do you find most difficult or frustrating about getting around campus? Are there certain locations or times of day that are particularly challenging? 
-		- **Question:** How do these navigation challenges affect your daily routine? Do they cause you stress or make it harder to manage your time?
+  - **Understanding Daily Impact:** Understand the broader impact of these challenges on the interviewee’s day-to-day life.
+    - **Question:** What do you find most difficult or frustrating about getting around campus? Are there certain locations or times of day that are particularly challenging?
+    - **Question:** How do these navigation challenges affect your daily routine? Do they cause you stress or make it harder to manage your time?
 
-- **Identifying Current Problem Solutions:** 
-	- **Previous Solutions:** Explore any existing solutions or workarounds to assess their effectiveness and limitations.
-		- **Question:** Have you or anyone else come up with any tricks or tools to make getting around campus easier? 
+- **Identifying Current Problem Solutions:**
+  - **Previous Solutions:** Explore any existing solutions or workarounds to assess their effectiveness and limitations.
+    - **Question:** Have you or anyone else come up with any tricks or tools to make getting around campus easier?
 
 - **Understanding Perspectives:**
-	- **Sharing Experiences:** Compare the interviewee's experiences with those of others in the community to validate findings.
-		- **Question:** Have you talked about these issues with others? If so, what was their experience like? Did it match yours, or did they have different challenges? 
+  - **Sharing Experiences:** Compare the interviewee's experiences with those of others in the community to validate findings.
+    - **Question:** Have you talked about these issues with others? If so, what was their experience like? Did it match yours, or did they have different challenges?
 
 - **Value Assessment:**
-	- **Assessing the Solution's Value:** Evaluate the perceived usefulness and potential impact of the proposed solution. Gather detailed feedback on the desired features and functionalities for the app.
-		- **Question:** Imagine an app that could guide you to your destination on campus and show nearby spots to grab a coffee, eat, or study—how do you think this would change your experience? 
-		- **Question:**  What specific features or information would be most useful to you in such an app? 
+  - **Assessing the Solution's Value:** Evaluate the perceived usefulness and potential impact of the proposed solution. Gather detailed feedback on the desired features and functionalities for the app.
+    - **Question:** Imagine an app that could guide you to your destination on campus and show nearby spots to grab a coffee, eat, or study—how do you think this would change your experience?
+    - **Question:** What specific features or information would be most useful to you in such an app?
 
 **Part 3: Closing**
+
 Maintain the possibility of future communication to gather additional information if necessary.
-- **Question:**  I’ll thank you for participating in this interview and for taking the time to share your thoughts. Before we finish, do you have any questions? If needed, would it be alright for us to contact you in the future for any follow-up questions or clarifications?
+
+- **Question:** I’ll thank you for participating in this interview and for taking the time to share your thoughts. Before we finish, do you have any questions? If needed, would it be alright for us to contact you in the future for any follow-up questions or clarifications?
 
 
 ### University gastronomic offer - Juan José Osorio
