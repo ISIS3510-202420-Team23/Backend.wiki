@@ -85,6 +85,16 @@ Understanding Perspectives:
 **Part 3: Closing**
 -   I thank him for being part of the interview and for taking the time to answer each question. I ask if he has any questions and if, if necessary, I can contact him in the future.
 
+## Interview Situations
+Each member follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
 
+### Interview 1 - Juan Diego Yepes - University gastronomic offer
+
+Situations | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1 |A person is decides to attend their favorite restaurant for lunch on a regular day, because they crave a familiar taste. | Said restaurant appears to be very crowded, with a line of at least 20+ minutes. | Since it’s mid-day, this is peak time for lunch, and this restaurant is very well known so naturally it is full. People are grumpy and hungry. | Young student, has a class to attend to in half an hour and is not very pleased on this situation; but decides to stay rather than try any other unknown restaurant to them.
+2 |A person with a dietary restriction (veganism) did not bring food from home this time and is looking for a place to eat out on campus, so they decide to search online. | They appear to be stressed due to the lack of centralized and updated information on dietary restriction-friendly options, the person explores tools like Google Maps, TripAdvisor, and Instagram pages. | Dietary restriction-friendly restaurants are scarce in Colombia, making it challenging to find places with menus that accommodate specific needs. | Young student, always brings lunch since eating out is very hard. The times that they need to eat out are very stressful and sometimes mean compromising a balanced diet (like excluding protein, repetitive meals, etc)
+3 |A person is trying to do a meal planning for their week. They have budget and time restrictions, but still need to eat out every day | They have two go-to restaurants, to which they will alternate every day of the week. Although this decision offers familiarity and speed, it also means compromising variety and exploring new options. | For the busy student juggling two majors, efficient time management is crucial. The burden of deciding what to eat is amplified by their tight schedule. | Young student, doing two majors and with a very busy schedule.
+4 |A person is very enthusiastic about a new place they found for lunch, and are sharing it with their friends since the place was so great. | The enthusiastic young student recommends a new lunch spot to friends not only for its delicious food but also because it's less crowded and provides speedy service. | The restaurant offers a membership card, giving the person a free meal for every 8th order, contributing to the positive experience and loyalty of the customer. | Young student, has a class to attend to in half an hour and very pleased on this situation; they were glad to have made this choice this time.
 
 ![image](https://github.com/user-attachments/assets/fb8ff0d1-3a28-4c38-a858-b63fa1f42f73)
