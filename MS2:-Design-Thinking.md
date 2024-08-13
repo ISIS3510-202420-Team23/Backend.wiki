@@ -98,4 +98,17 @@ Situations | What? | How? | Why? | Who?
 3 |A person is trying to do a meal planning for their week. They have budget and time restrictions, but still need to eat out every day | They have two go-to restaurants, to which they will alternate every day of the week. Although this decision offers familiarity and speed, it also means compromising variety and exploring new options. | For the busy student juggling two majors, efficient time management is crucial. The burden of deciding what to eat is amplified by their tight schedule. | Young student, doing two majors and with a very busy schedule.
 4 |A person is very enthusiastic about a new place they found for lunch, and are sharing it with their friends since the place was so great. | The enthusiastic young student recommends a new lunch spot to friends not only for its delicious food but also because it's less crowded and provides speedy service. | The restaurant offers a membership card, giving the person a free meal for every 8th order, contributing to the positive experience and loyalty of the customer. | Young student, has a class to attend to in half an hour and very pleased on this situation; they were glad to have made this choice this time.
 
+[Back to top](#table-of-contents)   
+                                          
+## Journey Maps
+
+[Back to top](#table-of-contents)
+
+## Brainstorming Process
 ![image](https://github.com/user-attachments/assets/fb8ff0d1-3a28-4c38-a858-b63fa1f42f73)
+
+[Back to top](#table-of-contents)
+
+## Prototype Video
+
+[Back to top](#table-of-contents)
