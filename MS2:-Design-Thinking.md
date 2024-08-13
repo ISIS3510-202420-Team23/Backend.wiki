@@ -56,14 +56,14 @@ Ensure ethical compliance and obtain consent for recording.
 
 - **Value Assessment:**
   - **Assessing the Solution's Value:** Evaluate the perceived usefulness and potential impact of the proposed solution. Gather detailed feedback on the desired features and functionalities for the app.
-    - **Question:** Imagine an app that could guide you to your destination on campus and show nearby spots to grab a coffee, eat, or study—how do you think this would change your experience?
+    - **Question:** Imagine an app that could guide you to your destination on campus and show nearby spots to grab a coffee, eat, or study. How do you think this would change your experience?
     - **Question:** What specific features or information would be most useful to you in such an app?
 
 **Part 3: Closing**
 
 Maintain the possibility of future communication to gather additional information if necessary.
 
-- **Question:** I’ll thank you for participating in this interview and for taking the time to share your thoughts. Before we finish, do you have any questions? If needed, would it be alright for us to contact you in the future for any follow-up questions or clarifications?
+- **Question:** Thank you for participating in this interview and for taking the time to share your thoughts. Before we finish, do you have any questions? If needed, would it be alright for us to contact you in the future for any follow-up questions or clarifications?
 
 
 ### University gastronomic offer - Juan José Osorio
