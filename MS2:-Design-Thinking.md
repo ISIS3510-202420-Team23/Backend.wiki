@@ -86,6 +86,19 @@ Understanding Perspectives:
 -   I thank him for being part of the interview and for taking the time to answer each question. I ask if he has any questions and if, if necessary, I can contact him in the future.
 
 
+## Interview Summary
+
+### Individual Interview Audios
+
+The interviews can be accessed individually through the links provided in the following table.
+
+Interviewer | Audio File
+-- | --
+Daniel Arango | marketplace/batering-app
+Paula Daza | [interactive-map-app](https://uniandes-my.sharepoint.com/:u:/g/personal/p_dazad_uniandes_edu_co/EfFnJqCqn71Aj-oyLswCkjoBiI5xZPAl06R654JfjKzFyw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cVpnTN)
+Juan José Osorio | parking-app
+Thais Tamaio | housing-connect-app-A
+Sofia Torres | housing-connect-app-B
 
 
 ## Interview Situations
@@ -113,4 +126,10 @@ Situations | What? | How? | Why? | Who?
 
 ## Prototype Video
 
-[Back to top](#table-of-contents)
+[Back to top](#table-of-contents)Interviewer	Audio File
+Juan Camilo Falla	[green-campus](https://drive.google.com/file/d/1RIAYeGO8Wx6SqqrO7mQ1CgWbReRsc77O/view?usp=drive_link)
+Juan Diego Yepes	[gastronomy-A](https://drive.google.com/file/d/1393ZxGEnEs1VoWm7WEuZrMOHiwTBgFIQ/view?usp=drive_link)
+Maria Castro	[gastronomy-B](https://drive.google.com/file/d/1MbstTM20wHOlFZ1QJ-f2l3YR10N4AVpK/view?usp=drive_link)
+Laura María Restrepo	[marketplace](https://drive.google.com/file/d/1HlttotrOSlTvpmwB9ivhs10Xktc3hm7Y/view?usp=drive_link)
+Alejandro Salgado	[interactive-map-app-A](https://drive.google.com/file/d/1qzQtyzVx5W2wtoFcGrFEnRFZjo9dehKp/view?usp=drive_link)
+Nicolás Klopstock	[interactive-map-app-B](https://drive.google.com/file/d/1AyWvuDpciEegpmDBWx5HvucTAlCU_N5D/view?usp=drive_link)
