@@ -1,2 +1,1 @@
-
-![Footermin](https://github.com/user-attachments/assets/f832a775-7964-4538-8a9b-b675e49423d9)
+![Footermin](https://github.com/user-attachments/assets/8eceee41-0509-4264-9232-fb42828804d1)
