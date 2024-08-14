@@ -1,7 +1,24 @@
 # Introduction
 
 In this microsprint, we applied the first four steps of the design thinking process to four different problems in order to identify which problem to develop during the semester. This approach helped us gain a deeper understanding of the users who would be using the application.
+
 # Table of contents
+1. [Selected Problems](#selected-problems)
+2. [Interview Structures](#interview-structures)
+	1. [University marketplace/batering app]
+	2. [Campus interactive map application]
+	3. [Los Andes Parking App]
+	4. [University housing connect app](#university-housing-connect-app-andlet---thais-tamaio-y-sofia-torres)
+3. [Interview Summary](#interview-summary)
+   1. [Interview 1: Danie]
+   2. [Interview 2: Paula]
+   3. [Interview 3: Juan José]
+   4. [Interview 4: Thais]
+   5. [Interview 5: Sofia](#interview-5---sofia-torres---university-housing-connect-app)
+
+4. [Journey Maps](#journey-maps)
+5. [Brainstorming Process](#brainstorming-process)
+6. [Prototype](#prototype-video)
 
 ## Selected Problems
 
@@ -9,7 +26,7 @@ After reviewing the course Padlet, we decided to take three of the ideas present
 
 1. University marketplace/batering app
 2. Campus interactive map application
-3. Los Andes Parking App
+3. Los Andes Parking app
 4. University housing connect app
 
 ### University housing connect app
