@@ -6,7 +6,7 @@
 
 1. University marketplace/batering app
 2. Campus interactive map application
-3. University gastronomic offer
+3. Los Andes Parking App
 4. University housing connect app
 
 ### University housing connect app
@@ -66,7 +66,60 @@ Maintain the possibility of future communication to gather additional informatio
 - **Question:** Thank you for participating in this interview and for taking the time to share your thoughts. Before we finish, do you have any questions? If needed, would it be alright for us to contact you in the future for any follow-up questions or clarifications?
 
 
-### University gastronomic offer - Juan José Osorio
+### Los Andes Parking App - Juan José Osorio
+**Part 1: Welcome**
+
+- Ensure ethical compliance and obtain consent for recording.
+    - Question: Hello, how are you today? Just to confirm, is it okay with you if we record this interview for our research purposes?
+
+Introduction:
+- Contextualize the Conversation: Explain the problem we’re addressing, which is the difficulty and frustration users face with parking at Los Andes University, particularly due to limited availability and lack of real-time information.
+
+- Interviewee Information: Build rapport and gather context about the interviewee’s background.
+    - Question: We really appreciate you taking the time to speak with us today. We’ll be discussing the challenges people face when trying to find parking at Los Andes University, especially with the limited spaces available. Could you start by telling us a little about yourself? Perhaps your name, what you do, whether you’re a student or staff, and anything else that might help us understand your perspective.
+
+**Part 2: Understanding Their Relationship with the Problem**
+
+Exploring Familiarity and Challenges:
+
+- Familiarity with Parking Situations: Assess the interviewee’s familiarity with the parking situation at the university to understand their starting point and validate the problem from the interviewee’s perspective.
+    - Question: How often do you use the university’s parking facilities?
+    - Question: In your opinion, what are some of the biggest challenges that users face when trying to park at the university?
+
+Exploring Specific Challenges:
+
+- Identifying Pain Points: Discover concrete examples of challenges, understand the actions taken to address the problem, and uncover the underlying causes of the issue.
+     - Question: Could you recall a specific instance when you had trouble finding a parking spot at the university?
+     - Question: When that happened, what steps did you take to try and resolve the situation?
+     - Question: What do you think were the main reasons this problem occurred? Were there any particular factors that made it more difficult?
+
+Challenges and Frustrations:
+
+Understanding Daily Impact: Understand the broader impact of these challenges on the interviewee’s day-to-day life.
+      - Question: What do you find most difficult or frustrating about the current parking situation? Are there certain times of day that are particularly challenging?
+      - Question: How do these parking challenges affect your daily routine? Do they cause you stress or make it harder to manage your time?
+
+Identifying Current Problem Solutions:
+
+- Previous Solutions: Explore any existing solutions or workarounds to assess their effectiveness and limitations.
+      - Question: Have you or anyone else come up with any strategies or tools to make parking at the university easier?
+
+Understanding Perspectives:
+
+- Sharing Experiences: Compare the interviewee's experiences with those of others in the community to validate findings.
+      - Question: Have you discussed these parking issues with others at the university? If so, what was their experience like? Did it match yours, or did they have different challenges?
+
+Value Assessment:
+
+- Assessing the Solution's Value: Evaluate the perceived usefulness and potential impact of the proposed solution. Gather detailed feedback on the desired features and functionalities for the app.
+      - Question: Imagine an app that could provide real-time information about parking availability, wait times, and even allow you to reserve a spot in advance. How do you think this would change your experience?
+      - Question: What specific features or information would be most useful to you in such an app?
+
+**Part 3: Closing**
+
+Maintain the possibility of future communication to gather additional information if necessary.
+
+- Question: Thank you for participating in this interview and for taking the time to share your thoughts. Before we finish, do you have any questions? If needed, would it be alright for us to contact you in the future for any follow-up questions or clarifications?
 
 ### University housing connect app: Andlet - Thais Tamaio y Sofia Torres
 
