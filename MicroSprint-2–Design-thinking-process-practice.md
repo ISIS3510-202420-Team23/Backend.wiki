@@ -1,8 +1,11 @@
 # Introduction
 
+In this microsprint, we applied the first four steps of the design thinking process to four different problems in order to identify which problem to develop during the semester. This approach helped us gain a deeper understanding of the users who would be using the application.
 # Table of contents
 
 ## Selected Problems
+
+After reviewing the course Padlet, we decided to take three of the ideas presented there and propose a fourth idea that we developed as a group, which aims to solve the problem of finding student housing near the university.
 
 1. University marketplace/batering app
 2. Campus interactive map application
@@ -12,6 +15,8 @@
 ### University housing connect app
 
 ## Interview Structuctures
+
+In this section, you will find the structure used in each interview, divided into the four different problems addressed by the team.
 
 ### University marketplace/batering app - Daniel Arango
 
