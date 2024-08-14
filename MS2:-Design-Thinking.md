@@ -147,7 +147,7 @@ Daniel Arango | marketplace/batering-app
 Paula Daza | [interactive-map-app](https://uniandes-my.sharepoint.com/:u:/g/personal/p_dazad_uniandes_edu_co/EfFnJqCqn71Aj-oyLswCkjoBiI5xZPAl06R654JfjKzFyw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cVpnTN)
 Juan José Osorio | parking-app
 Thais Tamaio | housing-connect-app-A
-Sofia Torres | housing-connect-app-B
+Sofia Torres | [housing-connect-app-B](https://uniandes-my.sharepoint.com/:u:/g/personal/p_dazad_uniandes_edu_co/EdBZ78RT1bxFjmkz4MTbFUsB6j3Q0LnAAm4h-gtOMbcjkQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gyJd0h)
 
 
 ## Interview Situations
