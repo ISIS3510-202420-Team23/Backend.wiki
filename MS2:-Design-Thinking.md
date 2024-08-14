@@ -153,7 +153,7 @@ Sofia Torres | housing-connect-app-B
 ## Interview Situations
 Each member follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
 
-## Interview 2 - Paula Daza - University Interactive Map App
+### Interview 2 - Paula Daza - University Interactive Map App
 
 | Situations | What?                                                                                  | How?                                                                 | Why?                                                                                     | Who?                                                                                       |
 |------------|-----------------------------------------------------------------------------------------|----------------------------------------------------------------------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
