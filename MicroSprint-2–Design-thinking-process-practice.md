@@ -259,7 +259,15 @@ Situations | What? | How? | Why? | Who?
 [Back to top](#table-of-contents)
 
 ## Brainstorming Process
+### Zoom Meeting
 ![image](https://github.com/user-attachments/assets/fb8ff0d1-3a28-4c38-a858-b63fa1f42f73)
+### Official Brainstorm
+
+![Colorful Boho Brainstorm Activity for Students](https://github.com/user-attachments/assets/d6d1dbfd-fb87-4ae3-b3ea-9a704c0562be)
+
+### Description of the brainstorming process.
+Before our Zoom meeting for the brainstorming session, each group member was tasked with coming up with at least three different ideas. During the meeting, we shared and discussed these ideas in detail, considering their potential impact and relevance to our project. As a group, we carefully evaluated each idea, deciding whether it should be classified as a core feature or an additional idea, ensuring that our final concept would be both comprehensive and aligned with our goals.
+
 
 [Back to top](#table-of-contents)
 
