@@ -64,22 +64,22 @@ Ensure ethical compliance and obtain consent for recording.
     - **Question:** What do you think were the main reasons this problem occurred? Were there any particular factors that made it more difficult?
 
 - **Challenges and Frustrations:**
-  - **Understanding Daily Impact:** Understand the broader impact of these challenges on the interviewee’s day-to-day life.
-    - **Question:** What do you find most difficult or frustrating about getting around campus? Are there certain locations or times of day that are particularly challenging?
-    - **Question:** How do these navigation challenges affect your daily routine? Do they cause you stress or make it harder to manage your time?
+    - **Understanding Daily Impact:** Understand the broader impact of these challenges on the interviewee’s day-to-day life.
+        - **Question:** What do you find most difficult or frustrating about getting around campus? Are there certain locations or times of day that are particularly challenging?
+        - **Question:** How do these navigation challenges affect your daily routine? Do they cause you stress or make it harder to manage your time?
 
 - **Identifying Current Problem Solutions:**
-  - **Previous Solutions:** Explore any existing solutions or workarounds to assess their effectiveness and limitations.
-    - **Question:** Have you or anyone else come up with any tricks or tools to make getting around campus easier?
+    - **Previous Solutions:** Explore any existing solutions or workarounds to assess their effectiveness and limitations.
+        - **Question:** Have you or anyone else come up with any tricks or tools to make getting around campus easier?
 
 - **Understanding Perspectives:**
-  - **Sharing Experiences:** Compare the interviewee's experiences with those of others in the community to validate findings.
-    - **Question:** Have you talked about these issues with others? If so, what was their experience like? Did it match yours, or did they have different challenges?
+    - **Sharing Experiences:** Compare the interviewee's experiences with those of others in the community to validate findings.
+        - **Question:** Have you talked about these issues with others? If so, what was their experience like? Did it match yours, or did they have different challenges?
 
 - **Value Assessment:**
-  - **Assessing the Solution's Value:** Evaluate the perceived usefulness and potential impact of the proposed solution. Gather detailed feedback on the desired features and functionalities for the app.
-    - **Question:** Imagine an app that could guide you to your destination on campus and show nearby spots to grab a coffee, eat, or study—how do you think this would change your experience?
-    - **Question:** What specific features or information would be most useful to you in such an app?
+    - **Assessing the Solution's Value:** Evaluate the perceived usefulness and potential impact of the proposed solution. Gather detailed feedback on the desired features and functionalities for the app.
+        - **Question:** Imagine an app that could guide you to your destination on campus and show nearby spots to grab a coffee, eat, or study—how do you think this would change your experience?
+        - **Question:** What specific features or information would be most useful to you in such an app?
 
 **Part 3: Closing**
 
