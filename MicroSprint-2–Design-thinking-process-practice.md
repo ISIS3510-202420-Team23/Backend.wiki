@@ -6,12 +6,12 @@ In this microsprint, we applied the first four steps of the design thinking proc
 1. [Selected Problems](#selected-problems)
 2. [Interview Structures](#interview-structures)
 	1. [University marketplace/batering app]
-	2. [Campus interactive map application]
+	2. [Campus interactive map application](#campus-interactive-map-application---paula-daza)
 	3. [Los Andes Parking App](#los-andes-parking-app---juan-jos%C3%A9-osorio)
 	4. [University housing connect app](#university-housing-connect-app-andlet---thais-tamaio-y-sofia-torres)
 3. [Interview Summary](#interview-summary)
    1. [Interview 1: Danie]
-   2. [Interview 2: Paula]
+   2. [Interview 2: Paula](#interview-2---paula-daza---university-interactive-map-app)
    3. [Interview 3: Juan José]
    4. [Interview 4: Thais]
    5. [Interview 5: Sofia](#interview-5---sofia-torres---university-housing-connect-app)
