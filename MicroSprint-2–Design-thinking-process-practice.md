@@ -212,6 +212,8 @@ Understanding Perspectives:
 
 ## Interview Summary
 
+In the following [link], you will find a summary of the most relevant findings from each group member regarding the problems they worked on. This summary is divided into 5 different parts, one for each student, and covers 4 problems. The summary highlights the issues and difficulties encountered by
+
 ### Individual Interview Audios
 
 The interviews can be accessed individually through the links provided in the following table.
