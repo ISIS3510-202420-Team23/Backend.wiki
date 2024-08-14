@@ -12,7 +12,7 @@ In this microsprint, we applied the first four steps of the design thinking proc
 3. [Interview Summary](#interview-summary)
    1. [Interview 1: Danie]
    2. [Interview 2: Paula](#interview-2---paula-daza---university-interactive-map-app)
-   3. [Interview 3: Juan José]
+   3. [Interview 3: Juan José](#interview-3---juan-jos%C3%A9-osorio---los-andes-parking-app)
    4. [Interview 4: Thais]
    5. [Interview 5: Sofia](#interview-5---sofia-torres---university-housing-connect-app)
 
