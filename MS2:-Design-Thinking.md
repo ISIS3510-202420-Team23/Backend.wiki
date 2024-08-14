@@ -153,6 +153,18 @@ Sofia Torres | housing-connect-app-B
 ## Interview Situations
 Each member follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
 
+## Interview 2 - Paula Daza - University Interactive Map App
+
+| Situations | What?                                                                                  | How?                                                                 | Why?                                                                                     | Who?                                                                                       |
+|------------|-----------------------------------------------------------------------------------------|----------------------------------------------------------------------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
+| 1          | A student is trying to find a building on campus, specifically one that is described as "white and old-looking." | The student is confused and unsure, as there are multiple buildings that fit this vague description. She is asking around for help. | The description provided by the university staff was too vague, leading to confusion and difficulty in finding the correct building. | Karolayne Bryan, a 21-year-old language and culture student in her second semester confused by the vague description she was given to find a building on campus.        |
+| 2          | A young woman student is late for a class and trying to find a building she’s never heard of before. | She is stressed, rushing, and unable to contact anyone because her phone is dead.        | The lack of prior knowledge about the building and the urgency of being late are causing her stress and anxiety. | Karolayne Bryan a student who is trying to navigate the campus under time pressure.   |
+| 3          |  A young woman student is reflecting on the challenges she faced when first navigating the campus as a newcomer. | She remembers the difficulty of memorizing campus locations due to the lack of clear maps and directions. | The complexity of the campus and the inadequate resources available for navigation made the initial experience challenging. | Karolayne Bryan, a student who has now become familiar with the campus after years of experience. |
+| 4          | A student is trying to find a place to study that is quiet and free at the moment.       | She is frustrated because most study spots are occupied, and she is wasting time searching for an available space. | The high number of students on campus and the lack of information on available study spots cause her to spend unnecessary time searching. | Karolayne Bryan, a student looking for a quiet place to study between classes.              |
+
+
+
+
 ### Interview 5 - Sofia Torres - University housing connect app
 
 Situations | What? | How? | Why? | Who?
