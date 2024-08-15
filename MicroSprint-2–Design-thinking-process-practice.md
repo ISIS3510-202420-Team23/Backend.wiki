@@ -14,7 +14,7 @@ In this microsprint, we applied the first four steps of the design thinking proc
    1. [Interview 1: Daniel](#interview-1---daniel-arango---university-marketplace-app)
    2. [Interview 2: Paula](#interview-2---paula-daza---university-interactive-map-app)
    3. [Interview 3: Juan José](#interview-3---juan-jos%C3%A9-osorio---los-andes-parking-app)
-   4. [Interview 4: Thais]
+   4. [Interview 4: Thais](#interview-4---thais-tamaio---university-housing-connect-app)
    5. [Interview 5: Sofia](#interview-5---sofia-torres---university-housing-connect-app)
 
 4. [Journey Maps](#journey-maps)
@@ -304,6 +304,15 @@ Each member follows the 4 Situations and *What? How? Why? Who?* process of analy
 | 5          | A student realizes the parking lot is full just before a scheduled appointment on campus. | The student is panicking, unsure of where to park or whether to leave the campus and look for alternative parking off-site.     | The student didn’t have access to real-time parking information before arriving, leading to last-minute stress and potential delays. | Ana Rodriguez, a psychology student with a critical appointment on campus. |
 
 
+### Interview 4 - Thais Tamaio - University housing connect app
+
+
+Situations | What? | How? | Why? | Who?
+-- | -- | -- | -- | --
+1 | A foreign student moves to Bogotá to start a new academic career and is looking for a place to live near the university. | The student struggles to find housing due to being new in the country, lacking local references, and not having the required documents like a credit score or job. | The traditional rental websites require paperwork that the student cannot provide, making it nearly impossible to secure a place to live. | Jesús, a foreign student, faced significant difficulties finding housing near the university due to the strict requirements of traditional rental platforms.
+2 | A student is searching for affordable housing close to the university but doesn’t want to live in a student residence. | The student feels frustrated because the only affordable options are far from the university, and those closer are expensive and do not meet their needs. | The distance from affordable housing to the university creates additional stress due to long commute times, making the options impractical. | Jesús, a student who struggled to find affordable and suitable housing near the university, ultimately had to settle for a distant location.
+3 | A student is uncertain about the reliability of rental offers found through social media and traditional websites. | The student is anxious and worried about being scammed or taken advantage of, as they cannot verify the trustworthiness of landlords. | The lack of a centralized, trustworthy platform for student rentals forces the student to rely on unverified and potentially unsafe options. | Jesús, a student who faced anxiety and uncertainty while searching for housing due to the lack of a reliable platform.
+4 | A student feels overwhelmed by the lack of a specialized platform for university housing, which leads to missing out on rental opportunities. | The student finds it hard to manage multiple rental websites and ends up forgetting important details about the various offers they have seen. | Without a centralized app to keep track of all the housing options, it becomes difficult to make an informed decision, causing missed opportunities. | Jesús, a student who missed out on several rental opportunities due to the overwhelming number of platforms and lack of centralized information.
 
 
 ### Interview 5 - Sofia Torres - University housing connect app
