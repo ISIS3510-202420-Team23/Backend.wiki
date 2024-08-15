@@ -11,7 +11,7 @@ In this microsprint, we applied the first four steps of the design thinking proc
 	3. [Los Andes Parking App](#los-andes-parking-app---juan-jos%C3%A9-osorio)
 	4. [University housing connect app](#university-housing-connect-app-andlet---thais-tamaio-y-sofia-torres)
 3. [Interview Summary](#interview-summary)
-   1. [Interview 1: Danie]
+   1. [Interview 1: Daniel](#interview-1---daniel-arango---university-marketplace-app)
    2. [Interview 2: Paula](#interview-2---paula-daza---university-interactive-map-app)
    3. [Interview 3: Juan José](#interview-3---juan-jos%C3%A9-osorio---los-andes-parking-app)
    4. [Interview 4: Thais]
