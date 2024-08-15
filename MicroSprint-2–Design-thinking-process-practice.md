@@ -38,6 +38,47 @@ In this section, you will find the structure used in each interview, divided int
 
 ### University marketplace/batering app - Daniel Arango
 
+**Welcome and Introduction:**
+- Hello, how are you? I’m Daniel Arango and today I will be conducting this interview. Is it alright if I record it?
+
+**Background Information**
+
+**Personal Context:**
+- Would you mind telling me a bit about your background, such as your name, major, year/semester, and general experience with university life?
+- Have you ever needed to buy or sell academic materials for your courses? If yes, how often?
+
+**Understanding Their Relationship with the Problem**
+
+**Contextual Triggers:**
+- What typically prompts you to sell your old academic materials or search for second-hand ones?
+
+**Identifying Current Problem Solutions**
+
+- **Challenges and Pain Points:**
+- What specific challenges have you faced when trying to buy or sell academic materials? (e.g., pricing, availability, trustworthiness, convenience)
+
+**Experiences with Existing Platforms:**
+- Have you used online marketplaces or social media groups? What was your experience like?
+
+**Ideal Solutions:**
+- In an ideal world, how would the process of buying or selling academic materials work for you? What features or services would you like to see?
+
+**Willingness to Pay:**
+- How much would you be willing to pay for a service that offers a better solution to this problem? Or would you prefer a free, community-driven solution?
+
+**Understanding Perspectives**
+
+**Community Perspective:**
+- Based on your interactions with other students, do you think this is a widespread issue? How do others cope with it?
+
+**Importance of a Solution:**
+- On a scale of 1 to 10, how important is it to have a reliable solution for this problem during your time at university?
+
+**Closing**
+
+**Gratitude and Next Steps:**
+- Thank you so much for your time and your responses, they will be of great help in our project.
+
 ### Campus interactive map application - Paula Daza
 
 **Part 1: Welcome**
