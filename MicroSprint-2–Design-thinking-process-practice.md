@@ -264,10 +264,18 @@ Situations | What? | How? | Why? | Who?
 4 |A student needs to rent an apartment for next week because classes are starting, and they haven't found anything that seems reliable. | This student feels sad because CityU seems to be the only reliable platform for renting as a student, so they decide to rent there because they no longer have time to continue searching.| Given that traditional platforms did not seem reliable, no specific student offers were found, and there was no more time to carefully search for a place to live, they decided to rent at CityU.| Nicolás, a student who decided to rent an apartment at CityU because it is reliable and allows him to share with fellow students, even though it wasn't his first choice, made this decision due to being pressed for time.
 
 
-                                          
 ## Journey Maps
 
-[Back to top](#table-of-contents)
+In this section, two journey maps are developed, covering the two types of profiles that the application would handle: the one who rents out a property and the one who rents it. This approach allows us to analyze the most relevant problems of these customers to identify the key areas for improvement in these situations through the proposed application.
+
+### Situation 1
+
+### Situation 2
+
+![JourneyMap - situation2](https://github.com/user-attachments/assets/51bc0fa8-08b3-4500-a5e5-7b71fe6ddeb6)
+
+[Back to top](#table-of-contents)                                       
+
 
 ## Brainstorming Process
 ### Zoom Meeting
