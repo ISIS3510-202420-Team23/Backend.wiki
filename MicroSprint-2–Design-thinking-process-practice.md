@@ -118,24 +118,24 @@ Maintain the possibility of future communication to gather additional informatio
 **Challenges and Frustrations**:
 
 **Understanding Daily Impact**: Understand the broader impact of these challenges on the interviewee’s day-to-day life.
-      - **Question**: What do you find most difficult or frustrating about the current parking situation? Are there certain times of day that are particularly challenging?
-      - **Question**: How do these parking challenges affect your daily routine? Do they cause you stress or make it harder to manage your time?
+     - **Question**: What do you find most difficult or frustrating about the current parking situation? Are there certain times of day that are particularly challenging?
+     - **Question**: How do these parking challenges affect your daily routine? Do they cause you stress or make it harder to manage your time?
 
 **Identifying Current Problem Solutions**:
 
 - **Previous Solutions**: Explore any existing solutions or workarounds to assess their effectiveness and limitations.
-      - **Question**: Have you or anyone else come up with any strategies or tools to make parking at the university easier?
+     - **Question**: Have you or anyone else come up with any strategies or tools to make parking at the university easier?
 
 **Understanding Perspectives**:
 
 - **Sharing Experiences**: Compare the interviewee's experiences with those of others in the community to validate findings.
-      - **Question**: Have you discussed these parking issues with others at the university? If so, what was their experience like? Did it match yours, or did they have different challenges?
+     - **Question**: Have you discussed these parking issues with others at the university? If so, what was their experience like? Did it match yours, or did they have different challenges?
 
 **Value Assessment**:
 
 - **Assessing the Solution's Value**: Evaluate the perceived usefulness and potential impact of the proposed solution. Gather detailed feedback on the desired features and functionalities for the app.
-      - **Question**: Imagine an app that could provide real-time information about parking availability, wait times, and even allow you to reserve a spot in advance. How do you think this would change your experience?
-      - **Question**: What specific features or information would be most useful to you in such an app?
+     - **Question**: Imagine an app that could provide real-time information about parking availability, wait times, and even allow you to reserve a spot in advance. How do you think this would change your experience?
+     - **Question**: What specific features or information would be most useful to you in such an app?
 
 **Part 3: Closing**
 
