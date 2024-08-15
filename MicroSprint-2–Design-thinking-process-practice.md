@@ -273,6 +273,16 @@ Summary | summary
 ## Interview Situations
 Each member follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
 
+### Interview 1 - Daniel Arango - University Marketplace App
+
+| Situations | What? | How? | Why? | Who? |
+|------------|-------|------|------|------|
+| 1 | A student finishes their English class and wants to sell their textbook. | The student tries to post the textbook for sale in various social media groups but receives no responses. | The large volume of posts in the groups makes it difficult for the student's listing to stand out, leading to uncertainty about whether the textbook will sell. | Juan Camilo, a recent graduate who had trouble selling his English textbook because his post got lost among many others in student groups. |
+| 2 | A student is trying to find a friend who will take the same CBU class next semester to pass on their textbook but fails to find anyone. | The student feels frustrated because they are left with no option but to keep the textbook, as they couldn't find anyone who needs it. | The difficulty in identifying who will take the course in the next semester forces the student to hold onto the textbook unnecessarily. | Juan Camilo, who ended up keeping his CBU textbook because he couldn’t find anyone to pass it on to. |
+| 3 | A student is looking for a way to sell their old textbooks after graduation but isn't sure where to start. | The student feels frustrated because there’s no clear or effective platform for selling used academic materials to current students. | The absence of a dedicated marketplace for academic materials leaves the student unsure about how to find buyers after they’ve graduated. | Juan Camilo, who struggled to figure out what to do with his old textbooks after finishing his degree. |
+| 4 | A student posts their textbook for sale on a social media group and receives interest but no final buyers. | The student is discouraged because despite receiving initial interest, the lack of follow-through from potential buyers wastes their time. | The informal nature of social media groups makes it difficult to ensure that interested buyers are serious, leading to many missed opportunities. | Juan Camilo, who faced challenges selling textbooks on social media due to unreliable buyers. |
+| 5 | A student needs to sell multiple textbooks from different classes before moving out after graduation. | The student feels overwhelmed by the need to juggle multiple sales across different platforms with no guarantee of success. | The disorganized and fragmented nature of current selling methods makes it difficult to efficiently sell multiple items at once. | Juan Camilo, who had difficulty managing the sale of several textbooks across various platforms before leaving university. |
+
 ### Interview 2 - Paula Daza - University Interactive Map App
 
 | Situations | What?                                                                                  | How?                                                                 | Why?                                                                                     | Who?                                                                                       |
