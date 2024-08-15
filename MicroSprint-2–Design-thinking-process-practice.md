@@ -4,6 +4,7 @@ In this microsprint, we applied the first four steps of the design thinking proc
 
 # Table of contents
 1. [Selected Problems](#selected-problems)
+        1. [University housing connect app]
 2. [Interview Structures](#interview-structures)
 	1. [University marketplace/batering app]
 	2. [Campus interactive map application](#campus-interactive-map-application---paula-daza)
