@@ -368,10 +368,15 @@ In this section, the process the team followed to choose the projects to study i
 3. Creating the prototype of the application to be developed
 
 ### Zoom Meeting
+
+In this meeting, each of the proposals on the Padlet was analyzed, and in addition, we considered what other idea we would like to explore. This led us to the idea of Andlet, and at that point, we divided the tasks to be done.
+
 ![image](https://github.com/user-attachments/assets/fb8ff0d1-3a28-4c38-a858-b63fa1f42f73)
+
 ### Official Brainstorm
 
 ![Colorful Boho Brainstorm Activity for Students](https://github.com/user-attachments/assets/d6d1dbfd-fb87-4ae3-b3ea-9a704c0562be)
+
 ![WhatsApp Image 2024-08-16 at 10 43 40 AM](https://github.com/user-attachments/assets/43b3c363-686b-4082-a4cb-3f13c5bdbc10)
 
 ### Description of the brainstorming process.
