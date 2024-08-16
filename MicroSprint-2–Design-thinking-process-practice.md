@@ -349,6 +349,8 @@ In this section, two journey maps are developed, covering the two types of profi
 
 ### Situation 1
 
+![JourneyMap - situation1](https://github.com/user-attachments/assets/00d26bd7-a8a9-402e-a010-b3f0d85755f7)
+
 ### Situation 2
 
 ![JourneyMap - situation2](https://github.com/user-attachments/assets/51bc0fa8-08b3-4500-a5e5-7b71fe6ddeb6)
