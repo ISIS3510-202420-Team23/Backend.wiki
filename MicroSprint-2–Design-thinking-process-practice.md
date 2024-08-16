@@ -364,9 +364,12 @@ In this section, two journey maps are developed, covering the two types of profi
 ### Official Brainstorm
 
 ![Colorful Boho Brainstorm Activity for Students](https://github.com/user-attachments/assets/d6d1dbfd-fb87-4ae3-b3ea-9a704c0562be)
+![WhatsApp Image 2024-08-16 at 10 43 40 AM](https://github.com/user-attachments/assets/43b3c363-686b-4082-a4cb-3f13c5bdbc10)
 
 ### Description of the brainstorming process.
 Before our Zoom meeting for the brainstorming session, each group member was tasked with coming up with at least three different ideas. During the meeting, we shared and discussed these ideas in detail, considering their potential impact and relevance to our project. As a group, we carefully evaluated each idea, deciding whether it should be classified as a core feature or an additional idea, ensuring that our final concept would be both comprehensive and aligned with our goals.
+
+![WhatsApp Image 2024-08-16 at 10 43 40 AM (1)](https://github.com/user-attachments/assets/66f2a43c-4eb2-4fc8-b22d-19b80324d60e)
 
 
 [Back to top](#table-of-contents)
