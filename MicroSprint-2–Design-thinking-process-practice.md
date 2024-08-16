@@ -287,6 +287,7 @@ Thais Tamaio | [housing-connect-app-A](https://uniandes-my.sharepoint.com/:u:/r/
 Sofia Torres | [housing-connect-app-B](https://uniandes-my.sharepoint.com/:u:/g/personal/p_dazad_uniandes_edu_co/EdBZ78RT1bxFjmkz4MTbFUsB6j3Q0LnAAm4h-gtOMbcjkQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gyJd0h)
 Summary | summary
 
+[Back to top](#table-of-contents)
 
 ## Interview Situations
 Each member follows the 4 Situations and *What? How? Why? Who?* process of analysis for the problem individually selected. 
@@ -342,6 +343,7 @@ Situations | What? | How? | Why? | Who?
 3 |A student is looking for a rental near the university and has been contacting several landlords through the 7 different websites they found online. | This student feels overwhelmed by having so many websites to check, which leads them to miss out on several offers.| Given that this student does not have a centralized app where they can view all the offers they have applied to, it is difficult for them to switch from one website to another while remembering the details of each offer.| Nicolás, a student who missed several rental opportunities by forgetting the chats he had on the 7 different platforms he used.
 4 |A student needs to rent an apartment for next week because classes are starting, and they haven't found anything that seems reliable. | This student feels sad because CityU seems to be the only reliable platform for renting as a student, so they decide to rent there because they no longer have time to continue searching.| Given that traditional platforms did not seem reliable, no specific student offers were found, and there was no more time to carefully search for a place to live, they decided to rent at CityU.| Nicolás, a student who decided to rent an apartment at CityU because it is reliable and allows him to share with fellow students, even though it wasn't his first choice, made this decision due to being pressed for time.
 
+[Back to top](#table-of-contents)
 
 ## Journey Maps
 
@@ -356,7 +358,6 @@ In this section, two journey maps are developed, covering the two types of profi
 ![JourneyMap - situation2](https://github.com/user-attachments/assets/51bc0fa8-08b3-4500-a5e5-7b71fe6ddeb6)
 
 [Back to top](#table-of-contents)                                       
-
 
 ## Brainstorming Process
 
@@ -383,3 +384,4 @@ Before our Zoom meeting for the brainstorming session, each group member was tas
 
 ## Prototype Video
 
+[Back to top](#table-of-contents)
