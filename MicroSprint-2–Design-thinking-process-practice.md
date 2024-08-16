@@ -359,6 +359,13 @@ In this section, two journey maps are developed, covering the two types of profi
 
 
 ## Brainstorming Process
+
+In this section, the process the team followed to choose the projects to study is outlined, followed by the ideas created to select the final project. Once this idea was chosen, a brainstorming session was conducted to determine the mandatory and optional features of the application. This process was divided into three main parts, and the team met to make decisions at each stage:
+
+1. Selecting the 4 main ideas
+2. Choosing the features of the selected idea
+3. Creating the prototype of the application to be developed
+
 ### Zoom Meeting
 ![image](https://github.com/user-attachments/assets/fb8ff0d1-3a28-4c38-a858-b63fa1f42f73)
 ### Official Brainstorm
