@@ -382,6 +382,7 @@ In this meeting, each of the proposals on the Padlet was analyzed, and in additi
 ### Description of the brainstorming process.
 Before our Zoom meeting for the brainstorming session, each group member was tasked with coming up with at least three different ideas. During the meeting, we shared and discussed these ideas in detail, considering their potential impact and relevance to our project. As a group, we carefully evaluated each idea, deciding whether it should be classified as a core feature or an additional idea, ensuring that our final concept would be both comprehensive and aligned with our goals.
 
+## Figma Meeting
 ![WhatsApp Image 2024-08-16 at 10 43 40 AM (1)](https://github.com/user-attachments/assets/66f2a43c-4eb2-4fc8-b22d-19b80324d60e)
 In this meeting, we discussed the final version of the Figma design, focusing on the visual aspects of the app and the sequence of processes outlined within it. We carefully reviewed each screen, ensuring that the user interface aligns with our intended user experience. Additionally, we considered feedback from previous sessions to refine the flow and functionality of the app. The goal was to ensure that the design not only looks appealing but also provides a seamless and intuitive experience for the end users.
 
