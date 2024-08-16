@@ -4,7 +4,7 @@ In this microsprint, we applied the first four steps of the design thinking proc
 
 # Table of contents
 1. [Selected Problems](#selected-problems)
-	1. [University housing connect app]
+	1. [University housing connect app](#university-housing-connect-app)
 2. [Interview Structures](#interview-structures)
 	1. [University marketplace/batering app](#university-marketplacebatering-app---daniel-arango)
 	2. [Campus interactive map application](#campus-interactive-map-application---paula-daza)
@@ -31,6 +31,24 @@ After reviewing the course Padlet, we decided to take three of the ideas present
 4. University housing connect app
 
 ### University housing connect app
+
+Finding **affordable and suitable housing** near Los Andes University is a **significant challenge** for many students. The increasing demand for housing around the university often leads to **competition, stress, and even unstable living conditions** for students. According to a report, **"the hunt for housing begins early, causing stress for students."** This situation is particularly difficult for students who are not from the city in which the university is located, who, as highlighted by CBC, **"often arrive in a new city with no local connections, making it hard to find safe and affordable housing."** The article further notes that these students **"are particularly vulnerable to exploitation, often ending up in overcrowded or substandard accommodations due to the lack of resources and local knowledge."**
+
+The issue is further compounded by the **intense competition among students,** leading some to feel that the **"process is a race"** where **"those who start late are left with fewer and often less desirable options,"** as reported by Cornell Sun. This urgency and **lack of availability** can push students to make **hasty decisions,** sometimes settling for **inadequate or overpriced housing** just to secure a place to live. The pressure of securing housing not only affects their **academic performance** but also their **mental well-being,** adding another layer of complexity to an already stressful situation.
+
+The problem of **housing instability** is not limited to Los Andes but is a widespread issue globally. According to CNBC, nearly **"20% of college students struggle to find stable housing,"** which can lead to various adverse outcomes, including **academic challenges and even homelessness.** The article points out that **housing instability disproportionately affects students from low-income backgrounds,** who may not have the **financial resources** to compete in high-demand housing markets. The lack of affordable options forces many students to make **difficult choices between basic needs, such as food and shelter, and their education.**
+
+A solution to this problem could be a **comprehensive housing app** specifically designed for Los Andes University students. This app would allow students to **search for, publish, and manage housing listings** near the university. By providing **real-time information on available rentals,** the app would help reduce the **stress associated with finding housing,** ensuring students have access to **stable and affordable living options.** Additionally, the app could include features such as **reviews, price comparisons, and direct communication with landlords,** making the housing search process more transparent and efficient. This initiative could be particularly beneficial for students who are not from the city in which the university is located, as it would offer them a reliable resource to secure safe and appropriate accommodations.
+
+### APA Citations
+
+1. Campbell, B. (2022, September 12). *Hurt for housing begins early, causing stress for students.* The Cornell Daily Sun. [https://cornellsun.com/2022/09/12/hurt-for-housing-begins-early-causing-stress-for-students/](https://cornellsun.com/2022/09/12/hurt-for-housing-begins-early-causing-stress-for-students/)
+
+2. Konguavi, K. (2023, August 13). *Hamilton’s international students struggle to find housing, sometimes leading to exploitation.* CBC News. [https://www.cbc.ca/news/canada/hamilton/hamilton-international-students-housing-1.6942842](https://www.cbc.ca/news/canada/hamilton/hamilton-international-students-housing-1.6942842)
+
+3. Dickler, J. (2022, November 30). *20% of college students struggle to find stable housing—How colleges are responding.* CNBC. [https://www.cnbc.com/2022/11/30/20percent-of-college-students-struggle-to-find-stable-housing.html](https://www.cnbc.com/2022/11/30/20percent-of-college-students-struggle-to-find-stable-housing.html)
+
+
 
 ## Interview Structuctures
 
@@ -265,7 +283,7 @@ Interviewer | Audio File
 Daniel Arango | [marketplace/batering-app](https://uniandes-my.sharepoint.com/:u:/g/personal/p_dazad_uniandes_edu_co/Ee_afCt6edFMj8lzMTkv56QBIflc55WZqAqE3zTCZaiWHA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=WjtVDM)
 Paula Daza | [interactive-map-app](https://uniandes-my.sharepoint.com/:u:/g/personal/p_dazad_uniandes_edu_co/EfFnJqCqn71Aj-oyLswCkjoBiI5xZPAl06R654JfjKzFyw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=cVpnTN)
 Juan José Osorio | [parking-app](https://uniandes-my.sharepoint.com/:u:/r/personal/p_dazad_uniandes_edu_co/Documents/M%C3%B3viles-202420-G23/MS2/Los%20Andes%20Parking%20App.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=AJvuyE)
-Thais Tamaio | housing-connect-app-A
+Thais Tamaio | [housing-connect-app-A](https://uniandes-my.sharepoint.com/:u:/r/personal/p_dazad_uniandes_edu_co/Documents/M%C3%B3viles-202420-G23/MS2/housing-connect-app%20Thais_Tamaio.m4a?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Pwr224)
 Sofia Torres | [housing-connect-app-B](https://uniandes-my.sharepoint.com/:u:/g/personal/p_dazad_uniandes_edu_co/EdBZ78RT1bxFjmkz4MTbFUsB6j3Q0LnAAm4h-gtOMbcjkQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=gyJd0h)
 Summary | summary
 
