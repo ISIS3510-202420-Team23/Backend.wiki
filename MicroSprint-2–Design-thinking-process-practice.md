@@ -389,5 +389,6 @@ In this meeting, we discussed the final version of the Figma design, focusing on
 [Back to top](#table-of-contents)
 
 ## Prototype Video
+[Andlet](https://youtu.be/3QVPHl2VWxM)
 
 [Back to top](#table-of-contents)
