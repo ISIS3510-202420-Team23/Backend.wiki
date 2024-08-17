@@ -390,5 +390,6 @@ In this meeting, we discussed the final version of the Figma design, focusing on
 
 ## Prototype Video
 [Andlet](https://youtu.be/3QVPHl2VWxM)
+[Figma](https://www.figma.com/design/thVSTpK3aWenP0XwHeIn6K/Prototype-Andlet?node-id=0-1&t=YsOYvVyMt54ykWKo-1)
 
 [Back to top](#table-of-contents)
