@@ -2,9 +2,9 @@
 
 
 # Table of Contents
-1. Brainstorming Process
-2. Decision Process
-3. Empathy Maps
+1. [Brainstorming Process](#brainstorming-process)
+2. [Decision Process](#decision-process)
+3. [Empathy Maps](#empathy-maps)
    1. [Empathy Map 1](#empathy-map-1)
    2. [Empathy Map 2](#empathy-map-2)
    3. [Empathy Map 3](#empathy-map-3)
