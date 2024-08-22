@@ -18,6 +18,8 @@
 
 ## Brainstorming Process
 
+After choosing the idea, we carried out a brainstorming process. First, we engaged in the divergence phase, where all team members gathered to generate ideas about what we envisioned for the application. This included discussing its features, the target audience, and the functionalities each person wanted the app to have.
+
 ![1](https://github.com/user-attachments/assets/439b9df2-3aed-4bec-b2de-35c9e2a3b055)
 [Back to top](#table-of-contents)
 ![Colorful Boho Brainstorm Activity for Students](https://github.com/user-attachments/assets/d6d1dbfd-fb87-4ae3-b3ea-9a704c0562be)
