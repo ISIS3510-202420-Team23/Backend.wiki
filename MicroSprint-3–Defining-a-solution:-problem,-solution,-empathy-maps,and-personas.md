@@ -48,21 +48,27 @@ As observed, the majority of the ideas we initially considered as core features 
 
 ## Empathy Maps
 
- 
 
 ### Empathy Map 1
 
+![WhatsApp Image 2024-08-19 at 11 24 38 PM (1)](https://github.com/user-attachments/assets/82318aec-72c4-4dc1-9915-e81e939a29f0)
 
 ### Empathy Map 2
+
+![WhatsApp Image 2024-08-19 at 11 24 38 PM](https://github.com/user-attachments/assets/6d5fb8a5-863e-40f4-bf32-fd8b7dd0aa88)
 
 
 ### Empathy Map 3
 
+![WhatsApp Image 2024-08-19 at 11 24 39 PM (1)](https://github.com/user-attachments/assets/9424d251-dd18-4bc4-91e4-10390bf219e6)
+
 
 ### Empathy Map 4
 
+![WhatsApp Image 2024-08-19 at 11 24 39 PM](https://github.com/user-attachments/assets/462be70b-4724-4fa5-8dd4-adef9791a06d)
 
 ### Empathy Map 5
+![WhatsApp Image 2024-08-19 at 11 24 38 PM (2)](https://github.com/user-attachments/assets/80059b4b-945b-4e0c-92ea-0da53bc25772)
 
 
 [Back to top](#table-of-contents)
@@ -71,6 +77,7 @@ As observed, the majority of the ideas we initially considered as core features 
 
 
 ### Persona 1
+![WhatsApp Image 2024-08-20 at 12 36 57 AM](https://github.com/user-attachments/assets/cdb1cd67-19f2-450f-a824-3592f57f80c0)
 
 ### Persona 2
 
