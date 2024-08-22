@@ -3,7 +3,11 @@
 
 # Table of Contents
 1. [Brainstorming Process](#brainstorming-process)
+![1](https://github.com/user-attachments/assets/439b9df2-3aed-4bec-b2de-35c9e2a3b055)
+
 2. [Decision Process](#decision-process)
+![2](https://github.com/user-attachments/assets/64a1463c-8618-4951-9085-c2d28537721e)
+
 3. [Empathy Maps](#empathy-maps)
    1. [Empathy Map 1](#empathy-map-1)
    2. [Empathy Map 2](#empathy-map-2)
