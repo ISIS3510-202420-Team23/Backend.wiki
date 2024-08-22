@@ -29,9 +29,6 @@ After choosing the idea, we carried out a brainstorming process. First, we engag
 ![2](https://github.com/user-attachments/assets/64a1463c-8618-4951-9085-c2d28537721e)
 ![Colorful Boho Brainstorm Activity for Students](https://github.com/user-attachments/assets/d6d1dbfd-fb87-4ae3-b3ea-9a704c0562be)
 
-![WhatsApp Image 2024-08-16 at 10 43 40 AM](https://github.com/user-attachments/assets/43b3c363-686b-4082-a4cb-3f13c5bdbc10)
-![1](https://github.com/user-attachments/assets/439b9df2-3aed-4bec-b2de-35c9e2a3b055)
-[Back to top](#table-of-contents)
 
 
 [Back to top](#table-of-contents)
