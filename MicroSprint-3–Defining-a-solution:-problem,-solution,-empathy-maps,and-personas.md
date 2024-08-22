@@ -40,6 +40,8 @@ In the convergence phase of the decision-making process, after generating a wide
 
 ![2](https://github.com/user-attachments/assets/64a1463c-8618-4951-9085-c2d28537721e)
 
+As observed, the majority of the ideas we initially considered as core features were ultimately classified as Rational Choice. However, we later realized that some of these ideas were more aligned with our Darling Choice, revealing that they were not as purely rational as we initially thought. For instance, features like implementing a chat function between the tenant and the landlord have now been moved to the Darling Choice category. We believe that the ideas classified as Rational Choice effectively address most of the users' pain points. Although some of these ideas are also categorized under Darling Choice and Most Likely to Delight due to their non-priority status, they have potential for future development. Finally, the Longshot category includes ideas that, while intriguing and innovative, are not directly related to users' pain points and do not constitute core features, so they were not given as much priority.
+
 
 
 [Back to top](#table-of-contents)
