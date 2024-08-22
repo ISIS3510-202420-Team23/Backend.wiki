@@ -33,6 +33,11 @@ After this, we categorized the ideas into core features of the application, mean
 ![WhatsApp Image 2024-08-16 at 10 43 40 AM](https://github.com/user-attachments/assets/43b3c363-686b-4082-a4cb-3f13c5bdbc10)
 [Back to top](#table-of-contents)
 ## Decision Process
+
+
+In the convergence phase of the decision-making process, after generating a wide range of ideas in the divergence phase, we focused on selecting and refining the most promising options. This process was divided into four key parts: first, we conducted a **Rational Choice**, evaluating ideas based on practical and viable criteria. Next, we considered the **Darling Choice**, identifying ideas that the team found most attractive and exciting. We then focused on the **Most Likely to Delight** ideas, which had the potential to surprise and delight users. Finally, we examined the **Longshots**, innovative and risky ideas that could have a significant impact if successfully implemented. This structured approach allowed us to make informed and balanced decisions, prioritizing features that maximized the app’s value while maintaining the flexibility to explore innovative options.
+
+
 ![2](https://github.com/user-attachments/assets/64a1463c-8618-4951-9085-c2d28537721e)
 
 
