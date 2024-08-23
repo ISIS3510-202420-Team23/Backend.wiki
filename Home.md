@@ -1,8 +1,20 @@
-# Team Documentation 
+# 📄 Team Documentation
 
-# Deliverables
-<!--- Comment: Add links to page with sprint deliverables and MS deliverables --->
-| Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
-|------------------------------------------------------------|----------|----------|----------|
-| [MS2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MicroSprint-2–Design-thinking-process-practice) [MS3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MicroSprint-3%E2%80%93Defining-a-solution:-problem,-solution,-empathy-maps,and-personas) ||          |          |
+## 🚀 Deliverables
 
+### 🔹 Sprint 1
+- **Milestones:**
+  - [MS2: Design Thinking Process Practice](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MicroSprint-2–Design-thinking-process-practice)
+  - [MS3: Defining a Solution - Problem, Solution, Empathy Maps, and Personas](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MicroSprint-3%E2%80%93Defining-a-solution:-problem,-solution,-empathy-maps,and-personas)
+
+### 🔹 Sprint 2
+- **Milestones:** 
+  - *(No deliverables added yet)*
+
+### 🔹 Sprint 3
+- **Milestones:** 
+  - *(No deliverables added yet)*
+
+### 🔹 Sprint 4
+- **Milestones:** 
+  - *(No deliverables added yet)*
