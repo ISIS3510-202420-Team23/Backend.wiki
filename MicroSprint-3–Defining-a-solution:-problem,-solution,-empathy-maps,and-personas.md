@@ -43,6 +43,8 @@ Throughout the sketching process, we focused on creating a user-friendly interfa
 
 ![WhatsApp Image 2024-08-23 at 10 40 09 AM](https://github.com/user-attachments/assets/3ba0ea3d-326c-4136-9f8e-b454d55c60e4)
 
+The sketch can be viewed in higher quality by accessing this [link](https://uniandes-my.sharepoint.com/:b:/g/personal/p_dazad_uniandes_edu_co/EZd49pMYg0tAkiveztARHssBbJfK8X_7je5R-MtBRv-dnA?e=mZI2J7).
+
 ## Decision Process
 
 
