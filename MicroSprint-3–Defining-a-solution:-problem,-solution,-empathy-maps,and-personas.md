@@ -11,20 +11,21 @@
 
 ## Brainstorming Process
 
-After choosing the idea, we carried out a brainstorming process. First, we engaged in the divergence phase, where all team members gathered to generate ideas about what we envisioned for the application. This included discussing its features, the target audience, and the functionalities each person wanted the app to have.
+The brainstorming process began with a **divergence phase**, where the team members came together to generate a wide range of ideas. The goal during this phase was to think freely and creatively, without judgment or restrictions, allowing all ideas—no matter how unconventional—to be shared. We focused on discussing the core aspects of the application, such as its key features, the target audience, and the functionalities that we envisioned. This phase is critical because it sets the foundation for innovation and ensures that every team member's perspective is considered.
 
+Once a substantial number of ideas were collected, we moved to the **categorization phase**. Here, we systematically organized the ideas into two main groups:
+
+1. **Core Features**: These are the essential functionalities that define the application and deliver the primary value to the user. These features are critical for the app’s success, as they directly address the users' needs and expectations.
+
+2. **Additional Ideas**: These are supplementary features that, while not essential, could enhance the user experience. These ideas are considered nice-to-have but are not the primary focus of the app's functionality.
+
+During this process, we used visual aids like sticky notes and digital boards to map out and visualize the ideas. This helped us to see the connections between different ideas and identify any overlapping concepts. The images below illustrate the categorization process:
 
 ![1](https://github.com/user-attachments/assets/439b9df2-3aed-4bec-b2de-35c9e2a3b055)
-
-
-
-After this, we categorized the ideas into core features of the application, meaning those that define the app and make it what it is, providing essential value to the user. We then identified the additional ideas, which, while potentially adding significant value, are not part of the core functionalities of the app.
-
-
 ![Colorful Boho Brainstorm Activity for Students](https://github.com/user-attachments/assets/d6d1dbfd-fb87-4ae3-b3ea-9a704c0562be)
-
 ![WhatsApp Image 2024-08-16 at 10 43 40 AM](https://github.com/user-attachments/assets/43b3c363-686b-4082-a4cb-3f13c5bdbc10)
-[Back to top](#table-of-contents)
+
+This structured approach to brainstorming ensured that we captured a comprehensive range of ideas while also beginning to focus on the most critical aspects of our application. The result was a clear set of prioritized features and a roadmap for further development.
 ## Decision Process
 
 
