@@ -27,6 +27,20 @@ During this process, we used visual aids like sticky notes and digital boards to
 
 This structured approach to brainstorming ensured that we captured a comprehensive range of ideas while also beginning to focus on the most critical aspects of our application. The result was a clear set of prioritized features and a roadmap for further development.
 
+### The sketching process
+
+In our sketching process, we focused on laying out the basic structure and features for our housing app designed specifically for Los Andes University students. We began by conceptualizing how the user interface (UI) and user experience (UX) should function to best serve the needs of students searching for housing.
+
+- First, we started with the **profiles homepage**, where we envision users logging in and managing their profiles. This page is central to the user experience, so we placed a **search bar** at the top to allow students to search for properties directly from this homepage.
+
+- Next, we designed a section dedicated to **searching and listing properties**. The search bar plays a key role here, enabling users to filter properties based on specific criteria like price, location, or amenities. Below the search bar, we included a display of **property listings**. Each listing features images, a brief description, and options for users to view more details or directly contact the property owner. Our goal was to make it easy for students to quickly find housing options that meet their needs.
+
+- For the **detail view**, we created a dedicated page where users can get more in-depth information about each property. This page includes a larger image gallery, a detailed description, availability information, and contact details for the landlord. Additionally, we incorporated a **form** for property listings, allowing landlords to submit or manage their properties with sections for the property name, pictures, description, and availability.
+
+- Lastly, we added features for **contact information** and a **map** to help users directly connect with property owners and visualize the property's location relative to the university.
+
+Throughout the sketching process, we focused on creating a user-friendly interface that would streamline the process of finding and managing housing. Our design aims to address the critical challenges students face, such as affordability, accessibility, and transparency, ensuring that the app meets their needs effectively.
+
 ![WhatsApp Image 2024-08-23 at 10 40 09 AM](https://github.com/user-attachments/assets/3ba0ea3d-326c-4136-9f8e-b454d55c60e4)
 
 ## Decision Process
