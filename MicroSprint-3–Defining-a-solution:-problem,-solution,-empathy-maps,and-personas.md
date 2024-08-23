@@ -26,6 +26,9 @@ During this process, we used visual aids like sticky notes and digital boards to
 ![WhatsApp Image 2024-08-16 at 10 43 40 AM](https://github.com/user-attachments/assets/43b3c363-686b-4082-a4cb-3f13c5bdbc10)
 
 This structured approach to brainstorming ensured that we captured a comprehensive range of ideas while also beginning to focus on the most critical aspects of our application. The result was a clear set of prioritized features and a roadmap for further development.
+
+![WhatsApp Image 2024-08-23 at 10 40 09 AM](https://github.com/user-attachments/assets/3ba0ea3d-326c-4136-9f8e-b454d55c60e4)
+
 ## Decision Process
 
 
@@ -37,6 +40,7 @@ In the convergence phase of the decision-making process, after generating a wide
 As observed, the majority of the ideas we initially considered as core features were ultimately classified as Rational Choice. However, we later realized that some of these ideas were more aligned with our Darling Choice, revealing that they were not as purely rational as we initially thought. For instance, features like implementing a chat function between the tenant and the landlord have now been moved to the Darling Choice category. We believe that the ideas classified as Rational Choice effectively address most of the users' pain points. Although some of these ideas are also categorized under Darling Choice and Most Likely to Delight due to their non-priority status, they have potential for future development. Finally, the Longshot category includes ideas that, while intriguing and innovative, are not directly related to users' pain points and do not constitute core features, so they were not given as much priority.
 
 
+<img width="1512" alt="Screenshot 2024-08-23 at 10 38 07 AM" src="https://github.com/user-attachments/assets/69701ef8-7905-461a-a091-e85b34d9f47a">
 
 
 ## Empathy Maps
