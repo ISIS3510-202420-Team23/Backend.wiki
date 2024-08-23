@@ -1,5 +1,3 @@
-## Introduction
-
 This report documents the comprehensive process undertaken by our team to develop a user-centered application. It covers the key stages of our project, from the initial brainstorming of ideas to the final decision-making and the creation of empathy maps and personas. By following a structured and methodical approach, we aimed to ensure that every aspect of our application is thoughtfully designed to meet the needs and expectations of our target users. The following sections provide detailed insights into our brainstorming, decision-making, and user research processes, culminating in a solution that is both innovative and practical.
 
 
@@ -40,7 +38,6 @@ As observed, the majority of the ideas we initially considered as core features 
 
 
 
-[Back to top](#table-of-contents)
 
 ## Empathy Maps
 
@@ -67,7 +64,6 @@ As observed, the majority of the ideas we initially considered as core features 
 ![WhatsApp Image 2024-08-19 at 11 24 38 PM (2)](https://github.com/user-attachments/assets/80059b4b-945b-4e0c-92ea-0da53bc25772)
 
 
-[Back to top](#table-of-contents)
 
 ## Personas
 
@@ -78,8 +74,5 @@ As observed, the majority of the ideas we initially considered as core features 
 ### Persona 2
 
 
-[Back to top](#table-of-contents)
 
 ## Solution
-
-[Back to top](#table-of-contents)
