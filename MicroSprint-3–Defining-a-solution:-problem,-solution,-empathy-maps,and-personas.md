@@ -6,7 +6,7 @@
 2. [Decision Process](#decision-process)
 3. [Empathy Maps](#empathy-maps)
 4. [Personas](#personas)
-5. [Solution Description](#solution-description)
+5. [Solution](#solution)
 
 
 ## Brainstorming Process
@@ -77,6 +77,6 @@ As observed, the majority of the ideas we initially considered as core features 
 
 [Back to top](#table-of-contents)
 
-## Solution Description
+## Solution
 
 [Back to top](#table-of-contents)
