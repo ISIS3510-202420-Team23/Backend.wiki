@@ -72,7 +72,7 @@ As observed, the majority of the ideas we initially considered as core features 
 ![WhatsApp Image 2024-08-20 at 12 36 57 AM](https://github.com/user-attachments/assets/cdb1cd67-19f2-450f-a824-3592f57f80c0)
 
 ### Persona 2
-
+![Ruy Mingas-Kolonial-Putumayo](https://github.com/user-attachments/assets/0f9f29fa-464b-45c8-9929-875d19cbb182)
 
 
 ## Solution
