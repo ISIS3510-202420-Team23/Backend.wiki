@@ -5,7 +5,7 @@
 1. [Selected problem](#selected-problem)
 2. [Proposed solution](#Proposed-solution)
 3. [Analytics Persona](#analytics-persona)
-4. [Problems-Alternative-Solutions (PAS)](#problems-alternative-solutions-(pas))
+4. [Problems-Alternative-Solutions (PAS)](#problems-alternative-solutions)
 5. [Context Canvas](#context-canvas)
 6. [Business Questions](#business-questions)
 	1. [Type 1](#type-1-apps-telemetry)
@@ -24,7 +24,7 @@
 ## Analytics Persona
 
 
-## Problems-Alternative-Solutions (PAS)
+## Problems-Alternative-Solutions
 
 
 Problem | Alternatives | Solutions
