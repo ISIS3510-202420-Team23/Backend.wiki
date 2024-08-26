@@ -18,7 +18,7 @@
 ## Selected Problem
 
 
-## Selected Solution
+## Proposed Solution
 
 
 ## Analytics Persona
