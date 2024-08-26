@@ -6,6 +6,8 @@
 - **Milestones:**
   - [MS2: Design Thinking Process Practice](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MicroSprint-2–Design-thinking-process-practice)
   - [MS3: Defining a Solution - Problem, Solution, Empathy Maps, and Personas](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MicroSprint-3%E2%80%93Defining-a-solution:-problem,-solution,-empathy-maps,and-personas)
+  - [MS4](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MS4)
+
 
 ### 🔹 Sprint 2
 - **Milestones:** 
