@@ -74,7 +74,8 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 
 (Click on it, to see it in better detail)
 
-[![ContextCanvas-Andlet drawio](https://github.com/user-attachments/assets/2f2de3f7-1871-475f-8553-b78b75c4f833)](https://github.com/user-attachments/assets/2f2de3f7-1871-475f-8553-b78b75c4f833)
+[![ContextCanvas-Andlet drawio](https://github.com/user-attachments/assets/3fd9deb6-bda2-4290-8b31-5cab30a08363)](https://github.com/user-attachments/assets/3fd9deb6-bda2-4290-8b31-5cab30a08363)
+
 
 ## Business Questions
 
