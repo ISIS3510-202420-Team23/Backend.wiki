@@ -1,3 +1,5 @@
+# Introduction
+This final microsprint, MS4, centers on a focused presentation of the problem we've identified and the innovative solution we’ve developed for Andlet. In this stage, we will introduce critical components, such as Personas, the Problems-Alternative-Solutions framework, the Context Canvas, Business Questions, and the Visualization Data Map. These artifacts are key to ensuring our development remains user-focused and strategically aligned.
 
 # Table of Contents
 1. [Selected problem](#selected-problem)
