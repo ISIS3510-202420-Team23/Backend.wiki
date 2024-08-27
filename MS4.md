@@ -70,6 +70,10 @@ Andlet is designed to be more than just a housing app; it’s a comprehensive so
 
 ## Context Canvas
 
+This Context Canvas diagram provides a comprehensive view of our housing app designed for Los Andes University students. It captures the essential elements of the app, including the personas, key features, app interactions, and backend services. By focusing on the specific needs of our users, this canvas helps ensure that our app is both user-centric and context-aware, offering a reliable and secure solution for students and hosts alike.
+(Click on it, to see it in better detail)
+![ContextCanvas-Andlet drawio](https://github.com/user-attachments/assets/3a0f27b4-366b-4ee4-9e5f-9a60ffb49c9e)
+
 ## Business Questions
 
 ### Type 1: App's telemetry
