@@ -16,10 +16,45 @@ This final microsprint, MS4, centers on a focused presentation of the problem we
 7. [VD map](#vd-map)
 
 ## Selected Problem
+The selected problem that led to the development of Andlet revolves around the significant challenges faced by students at Los Andes University in Bogotá when searching for suitable housing near the campus. This issue is particularly pronounced for students who come from various parts of the country, as well as for local students who struggle to find affordable, convenient, and safe accommodations.
 
+One of the primary challenges is the lack of a centralized, reliable platform tailored specifically to the needs of Uniandes students. Existing housing platforms often cater to the general public and lack features that address the unique requirements of university students. As a result, students are forced to navigate multiple channels, including social media groups, online classifieds, and word-of-mouth recommendations, all of which are time-consuming, fragmented, and often unreliable.
+
+Additionally, the trust factor is a significant concern. Students and their families are wary of potential scams, misleading advertisements, and untrustworthy landlords, especially when dealing with properties not specifically vetted for university students. The absence of a dedicated platform also means that students have limited options for finding shared accommodations with like-minded peers, which can help reduce costs and create a more supportive living environment.
+
+The problem is further compounded by the high demand for housing near the university, which often leads to inflated rental prices and fierce competition for available properties. Students who live farther from the university face long and exhausting commutes, which can negatively impact their academic performance and overall well-being.
+
+Moreover, the lack of real-time information on property availability, pricing, and location adds to the frustration. Students often miss out on suitable housing options because they are not informed of changes in a timely manner. This lack of information also makes it difficult for landlords to effectively manage their listings and attract potential tenants who meet their criteria.
 
 ## Proposed Solution
+The proposed solution, Andlet, is a user-centered application designed to address the housing challenges faced by students at Los Andes University. Recognizing the unique needs and concerns of Uniandes students, Andlet offers a tailored platform that simplifies the search for suitable accommodations, enhances trust between users, and provides real-time information to facilitate better decision-making.
 
+**Key Features:**
+
+1. **Centralized Housing Platform:**
+   Andlet serves as a dedicated platform for Los Andes University students, bringing together a wide range of housing options specifically curated for their needs. By centralizing the housing search process, the app eliminates the need for students to navigate multiple, often unreliable, sources. This centralized approach ensures that all listings are relevant, trustworthy, and aligned with the requirements of Uniandes students.
+
+2. **User Profiles and Tailored Listings:**
+   The app offers personalized user profiles for both students and landlords. Students can filter their searches based on specific criteria such as budget, location, amenities, and the type of accommodation (e.g., single rooms, shared apartments). Landlords, on the other hand, can manage their listings, set preferences for tenant types, and ensure that their properties are visible to the right audience—students associated with the university.
+
+3. **Trust and Security:**
+   To address concerns about trust and security, Andlet incorporates a verification system that ensures all listings and users are legitimate and trustworthy. Landlords can choose to list their properties exclusively for Uniandes students, and students can filter their searches to focus on these trusted listings. This feature helps build a secure community where both parties feel confident in their transactions.
+
+4. **Flexible Accommodation Options:**
+   Understanding the financial challenges faced by students, Andlet provides options for shared accommodations, allowing students to split the cost of rent with roommates. This flexibility is often missing in other platforms and is designed to make housing more affordable and accessible for students.
+
+5. **Real-Time Updates and Notifications:**
+   Andlet keeps users informed with real-time updates on property availability, pricing changes, and new listings. Students receive notifications when a property they are interested in sees a price drop or is about to be taken off the market. Landlords are notified when a student shows interest in their property or when a booking is made, allowing them to manage their listings more effectively.
+
+6. **Context-Aware System (CAS):**
+   The app includes a Context-Aware System that prioritizes displaying listings closest to the student’s current location. This feature is particularly valuable for students who want to minimize their daily commute to the university. The CAS also suggests nearby amenities and services, helping students choose accommodations that best suit their lifestyle and needs.
+
+7. **Smart Features:**
+   Andlet offers additional smart features like saved searches, where students can bookmark listings they are interested in and receive alerts on any updates. The app also provides detailed property views with image galleries, descriptions, and direct contact options for landlords, ensuring students have all the information they need to make informed decisions.
+
+**Overall Value:**
+
+Andlet is designed to be more than just a housing app; it’s a comprehensive solution that addresses the pain points of students searching for accommodations near Los Andes University. By providing a reliable, user-friendly platform, Andlet enhances the housing search experience, reduces the stress associated with finding suitable housing, and fosters a trusted community for both students and landlords. The app's innovative features ensure that it meets the evolving needs of Uniandes students, offering a practical, flexible, and secure way to find and manage housing.
 
 ## Analytics Persona
 
