@@ -81,6 +81,18 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 
 ## Business Questions
 
+| **Type**                                      | **Question**                                                                                                                                                    |
+|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Type 3 - Features Analysis**                | In the actual market, which popular functionalities specifically related to apartment searching or roomie matching are offered by our competition?              |
+| **Type 3 - Features Analysis**                | Which user flows or navigation paths are less intuitive, causing users to struggle or spend extra time finding key features within the application?             |
+| **Type 3 - Features Analysis**                | Which features related to roomie matching are being used less than three times per week on average? Should we consider removing or updating these functionalities to improve user engagement? |
+| **Type 3 - Features Analysis**                | How frequently are users utilizing the filter feature to show only verified university community listings? Should we consider expanding this feature or introducing additional filtering options to enhance its utility? |
+| **Type 4 - Benefits from Data**               | Are there any patterns in the geographical locations of students looking for apartments near universities that we can share with local businesses to create targeted marketing campaigns? |
+| **Type 4 - Benefits from Data**               | Can we identify trends in the preferred types of apartments (e.g., studio, shared, one-bedroom) by university students, and how can we leverage this data to partner with local real estate agents or developers to offer tailored housing options? |
+| **Type * - Mixed Type Questions**             | Is there a particular point in the app where users spend the most time, and could this be an opportunity to place targeted advertisements or introduce new features that enhance user experience while generating additional revenue? |
+| **Type * - Mixed Type Questions**             | Are there any specific times or days when user activity peaks on the app? Could this information be used to optimize push notifications for better engagement or to time promotional offers for maximum impact? |
+
+
 ### Type 1: App's telemetry
 
 
