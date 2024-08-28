@@ -8,11 +8,6 @@ This final microsprint, MS4, centers on a focused presentation of the problem we
 4. [Problems-Alternative-Solutions (PAS)](#problems-alternative-solutions)
 5. [Context Canvas](#context-canvas)
 6. [Business Questions](#business-questions)
-	1. [Type 1: App's telemetry](#type-1-apps-telemetry)
-	2. [Type 2: Direct user experience improvement](#type-2-direct-user-experience-improvement)
-	3. [Type 3: Features analysis](#type-3-Features-analysis)
-	4. [Type 4: Benefits from data](#type-4-Benefits-from-data)
-	5. [Type 5: Answer more than one topic from the other four types](#type-5-answer-more-than-one-topic-from-the-other-four-types)
 7. [VD map](#vd-map)
 
 ## Selected Problem
