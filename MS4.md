@@ -90,20 +90,5 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 | **Type * - Mixed Type Questions**             | Are there any specific times or days when user activity peaks on the app? Could this information be used to optimize push notifications for better engagement or to time promotional offers for maximum impact? |
 
 
-### Type 1: App's telemetry
-
-
-### Type 2: Direct user experience improvement
-
-
-### Type 3: Features analysis
-
-
-### Type 4: Benefits from data
-
-
-### Type 5: Answer more than one topic from the other four types
-
-
 
 ## VD Map
