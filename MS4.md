@@ -82,6 +82,11 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 
 | **Type**                                      | **Question**                                                                                                                                                    |
 |-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Type 1 - App's Telemetry**                  | How many times have connection errors occurred across all endpoints in the last week?                                                                           |
+| **Type 2 - Direct User Experience Improvement**| What is the average time it takes for a user to find an available property near their current location?                                                         |
+| **Type 2 - Direct User Experience Improvement**| What percentage of users saved a property for later but did not contact the landlord within the next 3 days?                                                   |
+| **Type 2 - Direct User Experience Improvement**| What is the average response time from landlords to student inquiries?                                                                                          |
+| **Type 2 - Direct User Experience Improvement**| What percentage of users who initiate the booking process abandon it after encountering additional fees?    
 | **Type 3 - Features Analysis**                | In the actual market, which popular functionalities specifically related to apartment searching or roomie matching are offered by our competition?              |
 | **Type 3 - Features Analysis**                | Which user flows or navigation paths are less intuitive, causing users to struggle or spend extra time finding key features within the application?             |
 | **Type 3 - Features Analysis**                | Which features are being used less than three times per week on average? |
@@ -91,6 +96,52 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 | **Type * - Mixed Type Questions**             | Is there a particular point in the app where users spend the most time ? |
 | **Type * - Mixed Type Questions**             | Are there any specific times or days when user activity peaks on the app? |
 
+
+### Justification
+
+1. **Type 1 - App's Telemetry:**
+   - **How many times have connection errors occurred across all endpoints in the last week?**
+   - This question is Type 1 because it focuses on the app's technical performance, specifically monitoring connection errors across all endpoints. This data is crucial for identifying and fixing issues that affect the app's stability, and it is used internally by the development team.
+
+2. **Type 2 - Direct User Experience Improvement:**
+   - **What is the average time it takes for a user to find an available property near their current location?**
+   - This question is Type 2 because it evaluates how efficiently the app helps users find properties. The data directly impacts user satisfaction and can be used to optimize the search feature, enhancing the overall user experience.
+
+   - **What percentage of users saved a property for later but did not contact the landlord within the next 3 days?**
+   - This question is Type 2 as it tracks user behavior related to the "save for later" feature. The goal is to understand how effectively this feature converts interest into bookings, providing insights to improve user engagement.
+
+   - **What is the average response time from landlords to student inquiries?**
+   - This is a Type 2 question because it examines the interaction between users and landlords, specifically focusing on response times. Faster responses likely improve booking rates, directly affecting user experience.
+
+   - **What percentage of users who initiate the booking process abandon it after encountering additional fees?**
+   - This question is Type 2 because it explores a specific user pain point—additional fees—and its impact on booking completions. Addressing this issue can lead to a better user experience by reducing abandonment rates.
+
+3. **Type 3 - Features Analysis:**
+   - **In the actual market, which popular functionalities specifically related to apartment searching or roomie matching are offered by our competition?**
+   - This is a Type 3 question because it involves competitive analysis, helping to decide whether to add, update, or remove features based on what is trending in the market.
+
+   - **Which user flows or navigation paths are less intuitive, causing users to struggle or spend extra time finding key features within the application?**
+   - This question is Type 3 as it identifies areas in the app where users may face difficulties. The insights guide the improvement of the app's navigation and user interface.
+
+   - **Which features are being used less than three times per week on average?**
+   - This Type 3 question helps determine which features are underutilized and may need to be updated, removed, or replaced with something more valuable to users.
+
+   - **How frequently are users utilizing the filter feature to show only verified university community listings?**
+   - This is a Type 3 question as it assesses the usage of a specific feature, guiding decisions on whether to promote, enhance, or modify the filter feature.
+
+4. **Type 4 - Benefits from Data:**
+   - **Are there any patterns in the geographical locations of students looking for apartments near universities that we can share with local businesses to create targeted marketing campaigns?**
+   - This question is Type 4 because it seeks to identify data patterns that can be monetized by sharing with third parties, such as local businesses, for targeted marketing.
+
+   - **Can we identify trends in the preferred types of apartments (e.g., studio, shared, one-bedroom) by university students, and how can we leverage this data to partner with local real estate agents or developers to offer tailored housing options?**
+   - This Type 4 question focuses on identifying trends that can be used to form partnerships with real estate agents or developers, creating value from the app's data.
+
+5. **Type * - Mixed Type Questions:**
+   - **Is there a particular point in the app where users spend the most time?**
+   - This is a Mixed Type question because it provides insights useful for both improving user experience (e.g., by optimizing heavily used areas) and for business strategy (e.g., placing ads in high-traffic areas).
+
+   - **Are there any specific times or days when user activity peaks on the app?**
+   - This Mixed Type question helps in understanding user behavior patterns, which can inform both user experience enhancements and business decisions like timing of promotions or updates.
 
 
 ## VD Map
