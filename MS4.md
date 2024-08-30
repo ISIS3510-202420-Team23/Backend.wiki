@@ -94,3 +94,5 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 | **Type * - Mixed Type Questions**             | Are there any specific hours or days when user activity peaks on the app?                                                                                       | This is a Mixed Type question as it provides insights into user behavior patterns, which can be used both to enhance user experience and for business strategy decisions.           |
 
 ## VD Map
+
+![vd map drawio](https://github.com/user-attachments/assets/25cd63a1-5739-40a4-8967-da57dbb3ac07)
