@@ -83,10 +83,10 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 | **Type**                                      | **Question**                                                                                                                                                    |
 |-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Type 1 - App's Telemetry**                  | How many times have connection errors occurred across all endpoints in the last week?                                                                           |
-| **Type 2 - Direct User Experience Improvement**| What is the average time it takes for a user to find an available property near their current location?                                                         |
+| **Type 2 - Direct User Experience Improvement**| What is the average time it takes for a user to find an available property near their campus?                                                         |
 | **Type 2 - Direct User Experience Improvement**| What percentage of users saved a property for later but did not contact the landlord within the next 3 days?                                                   |
 | **Type 2 - Direct User Experience Improvement**| What is the average response time from landlords to student inquiries?                                                                                          |
-| **Type 2 - Direct User Experience Improvement**| What percentage of users who initiate the booking process abandon it after encountering additional fees?    
+| **Type 2 - Direct User Experience Improvement**| What percentage of users who encounter additional fees remove saved properties?    
 | **Type 3 - Features Analysis**                | In the actual market, which popular functionalities specifically related to apartment searching or roomie matching are offered by our competition?              |
 | **Type 3 - Features Analysis**                | Which user flows or navigation paths are less intuitive, causing users to struggle or spend extra time finding key features within the application?             |
 | **Type 3 - Features Analysis**                | Which features are being used less than three times per week on average? |
