@@ -85,12 +85,13 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 | **Type 1 - App's Telemetry**                  | How many times have connection errors occurred across all endpoints in the last week?                                                                           |
 | **Type 2 - Direct User Experience Improvement**| What is the average time it takes for a user to find an available property near campus?                                                         |
 | **Type 2 - Direct User Experience Improvement**| What percentage of users saved a property for later but did not contact the landlord within the next 3 days?                                                   |
-| **Type 2 - Direct User Experience Improvement**| ?           |                                                                             
+| **Type 2 - Direct User Experience Improvement**| What percentage of users who encounter additional fees remove saved properties?  |    
+| **Type 2 - Direct User Experience Improvement** | Is there a particular point in the app where users spend the most time ? |                                                                                 
 | **Type 3 - Features Analysis**                | Which user flows or navigation paths are less intuitive, causing users to struggle or spend extra time finding key features within the application?             |
 | **Type 3 - Features Analysis**                | Which features are being used less than three times per week on average? |
 | **Type 3 - Features Analysis**                | How frequently are landlords using the filter to be contacted only by university community members? |
 | **Type 4 - Benefits from Data**               | Are there any patterns in the geographical locations of students looking for apartments near universities that we can share with local businesses to create targeted marketing campaigns? |
-| **Type * - Mixed Type Questions**             | Is there a particular point in the app where users spend the most time ? |
+
 | **Type * - Mixed Type Questions**             | Are there any specific times or days when user activity peaks on the app? |
 
 
