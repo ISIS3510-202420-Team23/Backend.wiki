@@ -90,7 +90,7 @@ This Context Canvas diagram provides a comprehensive view of our housing app des
 | **Type 3 - Features Analysis**                | Which features are being used less than three times per week on average? |
 | **Type 3 - Features Analysis**                | How frequently are users utilizing the filter feature to show only verified university community listings? |
 | **Type 4 - Benefits from Data**               | Are there any patterns in the geographical locations of students looking for apartments near universities that we can share with local businesses to create targeted marketing campaigns? |
-| **Type 4 - Benefits from Data**               | Can we identify trends in the preferred types of apartments (e.g., studio, shared, one-bedroom) by university students, and how can we leverage this data to partner with local real estate agents or developers to offer tailored housing options? |
+
 | **Type * - Mixed Type Questions**             | Is there a particular point in the app where users spend the most time ? |
 | **Type * - Mixed Type Questions**             | Are there any specific times or days when user activity peaks on the app? |
 
