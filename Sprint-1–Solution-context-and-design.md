@@ -67,10 +67,28 @@ Andlet is designed to be more than just a housing app; it’s a comprehensive so
 
 ## Revenue Model
 
+1. **Freemium Model:**
+   Andlet will operate on a freemium basis, offering basic functionalities for free while charging for premium features. These premium features might include enhanced filters for housing searches, early access to new listings, and detailed landlord profiles and reviews. This model allows users to experience the core value of the app without initial investment, encouraging wider adoption while also generating revenue from those who require more advanced capabilities.
+
+2. **Ad-Supported Model:**
+   To support the free version of the app, Andlet will integrate advertisements. These will not be intrusive but will instead be strategically placed within the app interface. Advertisements will be from relevant partners such as furniture stores, moving services, local restaurants, and other student-oriented businesses. This model not only generates steady revenue but also adds value for users by connecting them with useful services.
+
+3. **Integrated Ads:**
+   Beyond traditional display ads, Andlet can also offer integrated advertising opportunities. For instance, listings can include sponsored suggestions for services such as internet and utilities providers or promotional deals exclusive to Andlet users. These ads will be integrated into the user experience in a way that feels natural and adds value, making them less disruptive and more engaging.
 
 ## Value Proposition
 
+1. **Tailored Experience:**
+   Andlet is uniquely designed to meet the specific housing needs of Los Andes University students, differentiating it from other generic housing platforms. This tailored approach ensures that all listings and features are relevant to the user’s life as a student, such as proximity to campus, affordability, and suitability for student lifestyles.
 
+2. **Trust and Security:**
+   Given the vetting of listings and users, Andlet provides a safer, more reliable platform for housing transactions. This builds trust among users, crucial for students and their families looking for housing in a new city.
+
+3. **Convenience:**
+   With features like the Context-Aware System and real-time notifications, Andlet removes much of the hassle associated with the traditional housing search. The app’s ability to connect students with potential roommates and to filter listings by specific needs (e.g., proximity, price, room type) streamlines the process and makes it significantly more user-friendly.
+
+4. **Community Engagement:**
+   By focusing exclusively on the Uniandes community, Andlet fosters a sense of belonging and community among its users. This not only improves the user experience but also enhances the platform’s value through a network effect as more students and landlords in the Uniandes community use and recommend the app.
 
 
 ## Problems-Alternative-Solutions (PAS)
