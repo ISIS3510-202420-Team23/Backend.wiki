@@ -170,6 +170,108 @@ This analytical persona for Luis represents a property manager focused on optimi
 
 ## Quality scenarios
 
+This section outlines various Quality Scenarios (QS) that anticipate potential race conditions and challenges users may encounter when using our housing app. Each scenario focuses on different quality attributes, such as performance, usability, accessibility, scalability, internationalization, and security. By addressing these scenarios, we ensure the app can handle real-world conditions, providing a smooth and reliable experience for all users, even in challenging situations such as poor connectivity, low storage, or language barriers.
+
+### Quality Scenario 1
+| **Scenario Name** | Low Storage on Device |
+|-------------------|-----------------------|
+| **Quality Attributes** | Resilience, Performance |
+| **App Status and Context** | The app is running normally, users are browsing housing listings. |
+| **Changes in the Context** | The phone's available storage becomes critically low while using the app. |
+| **System Reaction** | The app reduces storage usage by clearing non-essential cached data and compressing saved listings. It warns the user about limited space and prioritizes critical information. |
+
+---
+
+### Quality Scenario 2
+| **Scenario Name** | Loss of Internet Connection While Viewing Listings |
+|-------------------|---------------------------------------------------|
+| **Quality Attributes** | Eventual Connectivity, Usability |
+| **App Status and Context** | The user is browsing housing listings on the app. |
+| **Changes in the Context** | The user enters a poor network coverage area and loses connection. |
+| **System Reaction** | The app notifies the user of the connection loss, allows the user to continue viewing previously loaded listings, and attempts to reconnect in the background. |
+
+---
+
+### Quality Scenario 3
+| **Scenario Name** | High Server Load Due to Peak Rental Season |
+|-------------------|--------------------------------------------|
+| **Quality Attributes** | Scalability, Availability |
+| **App Status and Context** | The app is handling a normal amount of traffic. |
+| **Changes in the Context** | The number of users increases dramatically due to the start of the university semester. |
+| **System Reaction** | The app automatically scales backend resources to handle the increased load, ensuring users can access the service without delays. |
+
+---
+
+### Quality Scenario 4
+| **Scenario Name** | Device Battery Below 10% |
+|-------------------|--------------------------|
+| **Quality Attributes** | Performance, Energy Efficiency |
+| **App Status and Context** | The app is running while the user's battery is critically low. |
+| **Changes in the Context** | The device’s battery drops below 10%, and power-saving mode is activated. |
+| **System Reaction** | The app reduces background tasks and disables non-essential features like real-time notifications and animations to conserve battery. |
+
+---
+
+### Quality Scenario 5
+| **Scenario Name** | Colorblind Users Accessing Listings |
+|-------------------|-------------------------------------|
+| **Quality Attributes** | Accessibility |
+| **App Status and Context** | The app is opened for the first time by a user who is colorblind. |
+| **Changes in the Context** | The user has difficulty distinguishing between certain color-coded elements in the interface. |
+| **System Reaction** | The app detects colorblind mode or allows the user to switch to a high-contrast mode for better readability. |
+
+---
+
+### Quality Scenario 6
+| **Scenario Name** | Application Data Upload in Poor Connectivity |
+|-------------------|----------------------------------------------|
+| **Quality Attributes** | Eventual Connectivity, Resilience |
+| **App Status and Context** | The user is uploading their housing listing to the app. |
+| **Changes in the Context** | The connection weakens and the data upload fails midway. |
+| **System Reaction** | The app pauses the upload, saves progress locally, and resumes automatically when the connection improves. |
+
+---
+
+### Quality Scenario 7
+| **Scenario Name** | Sudden App Crash |
+|-------------------|------------------|
+| **Quality Attributes** | Usability, Resilience |
+| **App Status and Context** | The app is in use, and the user is updating their housing preferences. |
+| **Changes in the Context** | A bug or system error causes the app to crash unexpectedly. |
+| **System Reaction** | The app automatically saves the user’s progress at regular intervals and prompts the user to resume from where they left off upon reopening. |
+
+---
+
+### Quality Scenario 8
+| **Scenario Name** | User Has Limited Internet Data |
+|-------------------|-------------------------------|
+| **Quality Attributes** | Usability, Efficiency |
+| **App Status and Context** | The app is running and fetching data from the server. |
+| **Changes in the Context** | The user is on a limited data plan and doesn’t want to consume too much data. |
+| **System Reaction** | The app switches to a data-saver mode, compresses images, and loads only essential information. |
+
+---
+
+### Quality Scenario 9
+| **Scenario Name** | App Language Adaptation |
+|-------------------|-------------------------|
+| **Quality Attributes** | Internationalization |
+| **App Status and Context** | The app is downloaded and opened for the first time by an international student who does not speak Spanish. |
+| **Changes in the Context** | The user’s phone language is set to English, and the user is unfamiliar with Spanish. |
+| **System Reaction** | The app automatically detects the phone’s language settings and switches the interface to English, ensuring the user can navigate the app comfortably. The user can also manually switch between English and Spanish in the settings. |
+
+
+---
+
+### Quality Scenario 10
+| **Scenario Name** | Verification Server Temporarily Unavailable |
+|-------------------|--------------------------------------------|
+| **Quality Attributes** | Security, Availability |
+| **App Status and Context** | A student is attempting to log in to the app using their Uniandes credentials. |
+| **Changes in the Context** | The Microsoft authentication service experiences downtime. |
+| **System Reaction** | The app notifies the user that authentication services are unavailable, and provides an estimated restoration time. Users can browse listings but cannot use features requiring login. |
+
+
 
 
 ## Ethics Video
