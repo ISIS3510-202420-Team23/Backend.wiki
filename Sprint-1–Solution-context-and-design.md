@@ -76,6 +76,34 @@ Andlet is designed to be more than just a housing app; it’s a comprehensive so
 3. **Integrated Ads:**
    Beyond traditional display ads, Andlet can also offer integrated advertising opportunities. For instance, listings can include sponsored suggestions for services such as internet and utilities providers or promotional deals exclusive to Andlet users. These ads will be integrated into the user experience in a way that feels natural and adds value, making them less disruptive and more engaging.
 
+
+| **Category**                      | **Amount [COP]**          | **Category**                | **Amount [COP]**          |
+|-----------------------------------|---------------------------|-----------------------------|---------------------------|
+| **Freemium Subscriptions**        | $15,000,000.00            | **Fixed Costs**             |                           |
+| **CPM (Cost per thousand views)** | $8,000,000.00             | Development Team Salaries   | -$45,000,000.00           |
+| **Integrated Ad Partnerships**    | $5,000,000.00             | Marketing Expenses          | -$10,000,000.00           |
+|                                   |                           | Maintenance and Update Costs| -$5,000,000.00            |
+|                                   |                           | Hosting                     | -$1,200,000.00            |
+|                                   |                           | Apple Store Subscription    | -$479,174.85              |
+|                                   |                           | Google Play Subscription    | -$121,003.75              |
+|                                   | **Total Income**          | **Total Costs**             |                           |
+|                                   | $28,000,000.00            |                             | -$61,800,178.60           |
+|                                   | **Balance**               |                             | $16,199,821.40            |
+
+### Detailed Breakdown
+
+**Income Sources:**
+- **Freemium Subscriptions:** Users pay for premium features like enhanced search filters and early access to listings.
+- **CPM (Cost per thousand views):** We charge advertisers 25,000 COP for every thousand ad views. The app is estimated to display ads to 40% of the undergraduate student population, who use the app an average of 5 times a week.
+- **Integrated Ad Partnerships:** Partners pay for premium positioning or special offers embedded within the app listings.
+
+**Costs:**
+- **Development Team Salaries:** 6 developers working 4 hours a day, 220 working days, at 12,000 COP/hour.
+- **Marketing Expenses:** 1,000,000 COP/month aimed at promoting the app within the university and local community.
+- **Maintenance and Update Costs:** 10 working days a month, 4 extra hours each at 12,500 COP/hour.
+- **Hosting:** Utilizing Google Cloud with an estimated cost of 100,000 COP/month.
+
+
 ## Value Proposition
 
 1. **Tailored Experience:**
