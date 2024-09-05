@@ -106,19 +106,18 @@ Problem | Alternatives | Solutions
 
 ### Prospective user personas
 
-
-
 ### Persona 1
-
-
+![WhatsApp Image 2024-08-20 at 12 36 57 AM](https://github.com/user-attachments/assets/cdb1cd67-19f2-450f-a824-3592f57f80c0)
 
 ### Persona 2
-
-### Persona 3
+![Ruy Mingas-Kolonial-Putumayo](https://github.com/user-attachments/assets/0f9f29fa-464b-45c8-9929-875d19cbb182)
 
 
 ### Analytics persona
 
+This analytical persona for Luis represents a property manager focused on optimizing rental pricing and increasing tenant satisfaction for student housing near Universidad de Los Andes. It reflects his goals, pain points, and technical abilities, providing insight into how the analytics features of the housing app could address his needs.
+
+![AnalyticsPersona](https://github.com/user-attachments/assets/63a5ed29-b0ec-487f-b310-2943c9b76ceb)
 
 
 
@@ -128,17 +127,23 @@ Problem | Alternatives | Solutions
 
 ### Empathy Map 1
 
+![WhatsApp Image 2024-08-19 at 11 24 38 PM](https://github.com/user-attachments/assets/6d5fb8a5-863e-40f4-bf32-fd8b7dd0aa88)
 
 ### Empathy Map 2
 
+![WhatsApp Image 2024-08-19 at 11 24 38 PM (1)](https://github.com/user-attachments/assets/82318aec-72c4-4dc1-9915-e81e939a29f0)
 
 ### Empathy Map 3
 
+![WhatsApp Image 2024-08-19 at 11 24 38 PM (2)](https://github.com/user-attachments/assets/80059b4b-945b-4e0c-92ea-0da53bc25772)
 
 ### Empathy Map 4
 
+![WhatsApp Image 2024-08-19 at 11 24 39 PM](https://github.com/user-attachments/assets/462be70b-4724-4fa5-8dd4-adef9791a06d)
+
 ### Empathy Map 5
 
+![WhatsApp Image 2024-08-19 at 11 24 39 PM (1)](https://github.com/user-attachments/assets/9424d251-dd18-4bc4-91e4-10390bf219e6)
 
 ## Business questions
 
