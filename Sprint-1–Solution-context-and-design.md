@@ -1,4 +1,14 @@
-(aca va la introduccion)
+# Introduction
+## Introduction
+
+The development of Andlet addresses the critical housing challenges faced by students at Los Andes University in Bogotá. This project aims to simplify the process of finding safe, affordable, and conveniently located accommodations specifically tailored to the needs of the Uniandes student community. With the growing concern over unreliable housing listings and the inefficiencies of existing platforms, Andlet emerges as a dedicated solution designed to ensure students find housing that not only meets their practical requirements but also enhances their overall university experience.
+
+This comprehensive report outlines the phases of the Andlet project, from the identification of the core problem to the deployment of innovative solutions tailored to the university context. We present a systematic approach involving detailed problem analysis, development of personas, empathy mapping, and strategic planning to ensure that every aspect of Andlet is crafted with the user in mind. Our goal is to provide a platform that not only functions efficiently but also fosters a sense of community and trust among its users.
+
+By documenting the steps taken—from the initial brainstorming to the final execution—we aim to showcase how Andlet addresses specific student needs through its unique features and functionality. The report is organized into several sections, each dedicated to a different aspect of the project, including a thorough analysis of the problems faced by students, a detailed description of the proposed solutions, and a comprehensive overview of the revenue model and value proposition.
+
+Through this documentation, stakeholders and future developers can gain insights into the thoughtful approach taken to ensure Andlet is not just a solution but a transformative experience for the Uniandes community. This project not only highlights the challenges of student housing but also illustrates the potential for technology to improve the quality of life through targeted, user-centered applications.
+
 # Table of Contents
 1. [Selected Problem](#selected-problem)
 2. [Proposed Solution](#proposed-solution)
