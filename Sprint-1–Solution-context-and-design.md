@@ -216,6 +216,105 @@ This analytical persona for Luis represents a property manager focused on optimi
 
 ## Functional scenarios
 
+### Functional Scenario 1: Picky student wants to find an apartment that meets specific preferences
+
+> As a picky student, I want the app to allow me to find an apartment based on my specific preferences (location, rent, and amenities) so that I can find a place that perfectly suits my needs.
+
+| Persona       | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Picky student | The user selects the apartment search option, enters specific preferences (e.g., location, rent, amenities), and applies filters. | The app displays a list of apartments that match the user's preferences, sorted by relevance to the chosen filters. | The user has an active internet connection, and the search query includes valid listings. |
+
+---
+
+### Functional Scenario 2: Student wants to find an apartment in a specific student complex
+
+> As a student looking for a specific location, I want the app to help me find apartments only in a particular student housing complex so that I can live near other students.
+
+| Persona                        | User action                                                                                                  | System response                                                                                         | Execution context                                       |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Student looking for a specific location | The student uses the filter options to search for apartments located within a specific student housing complex near the university. | The app displays only the listings from the specified housing complex, showing details like rent, available dates, and contact info. | The user has an active internet connection, and the system successfully applies the location filter. |
+
+---
+
+### Functional Scenario 3: Group of friends wants to find a large apartment for shared living
+
+> As a group of friends, we want the app to help us find apartments with multiple bedrooms and shared living spaces so that we can all live together.
+
+| Persona         | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| --------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Group of friends | The group selects the filter for "multiple bedrooms" and enters their preferences for the number of rooms and shared living amenities. | The app shows a list of apartments with multiple bedrooms and shared living spaces that fit their criteria. | The user has an active internet connection, and there are valid listings that meet the group’s specifications. |
+
+---
+
+### Functional Scenario 4: Student wants to contact a landlord for an apartment listing
+
+> As a student, I want to contact the landlord of an apartment listing to ask questions and clarify details before making a decision.
+
+| Persona       | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Student looking for accommodation | The student selects a listing and clicks the "Contact Landlord" button to ask questions about the apartment. | The app sends the student's message to the landlord, and both the student and landlord receive notifications of the contact. | The user has an active internet connection, and the system successfully delivers the message. |
+
+---
+
+### Functional Scenario 5: Student wants to save a favorite listing to view later
+
+> As a student looking for an apartment, I want to save interesting listings so I can compare them later and decide on the best option.
+
+| Persona       | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Student looking for accommodation | The student finds an appealing apartment and selects the "Save Listing" option to bookmark it for future reference. | The app saves the listing in the student’s favorites, and the landlord is notified that a student has shown interest. | The user has an active internet connection, and the listing is successfully saved. |
+
+---
+
+### Functional Scenario 6: Landlord wants to manage existing apartment listings
+
+> As a landlord, I want to manage my existing apartment listings by updating information such as rent, photos, and availability, so I can keep the listings accurate and appealing to students.
+
+| Persona       | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Landlord      | The landlord selects the "Manage Listings" option, views the list of currently active apartments, and edits the details of a specific listing (e.g., rent, photos, availability). | The app updates the listing and confirms that the changes have been saved. Updated information is visible to students. | The user has an active internet connection, and the changes are successfully applied. |
+
+---
+
+### Functional Scenario 7: Student wants to filter apartments by proximity to public transportation
+
+> As a practical student, I want to filter apartments by proximity to public transportation so that I can minimize my commute time to campus.
+
+| Persona       | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Practical student | The student applies a filter for apartments near bus stops or metro stations, specifying a preferred walking distance. | The app displays apartments that meet the proximity requirements, showing estimated walking times to nearby public transportation. | The user has an active internet connection, and the filter is applied successfully. |
+
+---
+
+### Functional Scenario 8: Student wants to filter apartments by budget
+
+> As a budget-conscious student, I want to filter apartments based on my budget so that I only see listings that I can afford.
+
+| Persona       | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Budget-conscious student | The student selects the filter for budget range and enters the maximum rent they are willing to pay. | The app displays apartments that fall within the specified budget, sorted from lowest to highest rent. | The user has an active internet connection, and the budget filter is successfully applied. |
+
+---
+
+### Functional Scenario 9: Student wants to view saved listings to compare apartments
+
+> As a decisive student, I want to compare my saved listings side-by-side so that I can make an informed decision on which apartment to rent.
+
+| Persona       | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Decisive student | The student opens their saved listings and compares multiple apartments to decide which one best meets their needs. | The app shows a side-by-side comparison of the saved listings, displaying key details like rent, location, and available amenities. | The user has an active internet connection, and saved listings are displayed correctly. |
+
+---
+
+### Functional Scenario 10: Landlord wants to receive a notification when a student saves a listing
+
+> As a landlord, I want to receive notifications when a student saves one of my apartment listings so that I know which listings are generating interest.
+
+| Persona       | User action                                                                                                      | System response                                                                                         | Execution context                                       |
+| ------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Landlord      | The landlord logs into the app and checks notifications, which show that a student has saved one of their apartment listings. | The app notifies the landlord that a student is interested in their apartment, and provides the student's contact details if they have reached out. | The user has an active internet connection, and the notification system works as expected. |
+
+
 
 ## Quality scenarios
 
