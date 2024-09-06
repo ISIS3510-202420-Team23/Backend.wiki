@@ -138,7 +138,11 @@ Problem | Alternatives | Solutions
 
 ## Context Canvas
 
+This Context Canvas diagram provides a comprehensive view of our housing app designed for Los Andes University students. It captures the essential elements of the app, including the personas, key features, app interactions, and backend services. By focusing on the specific needs of our users, this canvas helps ensure that our app is both user-centric and context-aware, offering a reliable and secure solution for students and hosts alike.
 
+(Click on it, to see it in better detail)
+
+[![ContextCanvas-Andlet drawio](https://github.com/user-attachments/assets/3fd9deb6-bda2-4290-8b31-5cab30a08363)](https://github.com/user-attachments/assets/3fd9deb6-bda2-4290-8b31-5cab30a08363)
 
 ## Personas
 
