@@ -129,7 +129,7 @@ Andlet is designed to be more than just a housing app; it’s a comprehensive so
    By focusing exclusively on the Uniandes community, Andlet fosters a sense of belonging and community among its users. This not only improves the user experience but also enhances the platform’s value through a network effect as more students and landlords in the Uniandes community use and recommend the app.
 
 
-## Problems-Alternative-Solutions (PAS)
+## Problems-Alternative-Solutions
 
 
 | **#** | **Problem** | **Alternative** | **Solution** |
