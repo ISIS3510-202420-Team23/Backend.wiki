@@ -433,3 +433,5 @@ This section outlines various Quality Scenarios (QS) that anticipate potential r
 
 
 ## Ethics Video
+
+Click [here](https://youtu.be/hVjS_-lr0gI) to watch our Ethics Video for Sprint 1. 
