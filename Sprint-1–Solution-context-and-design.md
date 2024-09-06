@@ -204,6 +204,9 @@ This analytical persona for Luis represents a property manager focused on optimi
 
 ## Visualization Data Map
 
+![vd map 14 bq drawio](https://github.com/user-attachments/assets/ec584516-5e25-4f7d-85ea-cfbc49ef7e8d)
+
+
 ## Functional scenarios
 
 
