@@ -13,7 +13,6 @@
 
 ### Color palette and its rationale
 ![Andlet color palette](https://github.com/user-attachments/assets/235a128a-4348-49a2-8207-86cb5b400551)
-Based on the **Andlet color palette** you shared, here's an explanation of the rationale behind the colors and why they work for your student housing app:
 
 ### **Primary Colors:**
 - **#0C356A (Dark Blue):**
