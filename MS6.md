@@ -11,7 +11,7 @@
 
 ## UI/UX Design
 ### Color palette and its rationale
-![Andlet color palette](https://github.com/user-attachments/assets/235a128a-4348-49a2-8207-86cb5b400551)
+<img src="https://github.com/user-attachments/assets/235a128a-4348-49a2-8207-86cb5b400551" alt="Andlet color palette" width="50"/>
 
 ### **Primary Colors:**
 - **#0C356A (Dark Blue):**
