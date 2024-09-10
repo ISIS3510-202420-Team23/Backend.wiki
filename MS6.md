@@ -8,10 +8,8 @@
    - [Navigational Patterns](#navigational-patterns)
 
 ## Value Proposition
-***
-## UI/UX Design
 
----
+## UI/UX Design
 ### Color palette and its rationale
 ![Andlet color palette](https://github.com/user-attachments/assets/235a128a-4348-49a2-8207-86cb5b400551)
 
@@ -59,4 +57,5 @@ The icons used are the iOS and Android native Symbols. Some of the icons used ar
 ### UI prototype
 We developed a prototype in Figma which can be seen [here](https://www.figma.com/design/thVSTpK3aWenP0XwHeIn6K/Prototype-Andlet?node-id=0-1&t=dcD8hX112qzDYaHY-1) and can be tested in the following [link](https://www.figma.com/proto/thVSTpK3aWenP0XwHeIn6K/Prototype-Andlet?node-id=0-1&node-type=canvas&t=dcD8hX112qzDYaHY-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A201&show-proto-sidebar=1)
 
+---
 ### Navigational Patterns
