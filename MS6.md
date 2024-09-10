@@ -8,12 +8,15 @@
    - v.) [Navigational Patterns](#navigational-patterns)
 
 ## Value Proposition
-
 ***
-
 ## UI/UX Design
-> Color palette and its rationale
-> Fonts
-> Icons and images
-> UI prototype
-> Navigational Patterns
+
+### Color palette and its rationale
+
+### Fonts
+
+### Icons and images
+
+### UI prototype
+
+### Navigational Patterns
