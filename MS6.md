@@ -12,6 +12,7 @@
 ## UI/UX Design
 
 ### Color palette and its rationale
+***
 ![Andlet color palette](https://github.com/user-attachments/assets/235a128a-4348-49a2-8207-86cb5b400551)
 
 ### **Primary Colors:**
@@ -33,6 +34,7 @@
   - Cream is a neutral and light color, perfect for contrast backgrounds and dividing sections of the app. It provides balance to the more intense blues and yellows, offering an accessible and easy-on-the-eyes space for reading text, especially in sections with forms or longer information. It can also be used to soften the visual intensity and ensure legibility.
 
 ### Fonts
+***
 
 #### **Logo and Headlines: League Spartan**
 - **Why it works:**
@@ -47,10 +49,14 @@
   - **Neutral and Adaptable:** Since Montserrat is a highly adaptable font, it works well for a variety of applications within the app, from form fields to descriptions. Its neutral design also ensures that it doesn’t detract from the visual impact of the logo and headlines, allowing them to shine.
 
 ### Icons and images
+***
+
 The icons used are the iOS and Android native Symbols. Some of the icons used are shown below:
 ![icons](https://github.com/user-attachments/assets/5bb9a63b-d950-4739-af88-3c496740e5c5)
 
 ### UI prototype
+***
+
 We developed a prototype in Figma which can be seen [here](https://www.figma.com/design/thVSTpK3aWenP0XwHeIn6K/Prototype-Andlet?node-id=0-1&t=dcD8hX112qzDYaHY-1) and can be tested in the following [link](https://www.figma.com/proto/thVSTpK3aWenP0XwHeIn6K/Prototype-Andlet?node-id=0-1&node-type=canvas&t=dcD8hX112qzDYaHY-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=8%3A201&show-proto-sidebar=1)
 
 ### Navigational Patterns
