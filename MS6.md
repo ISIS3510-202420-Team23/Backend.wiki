@@ -22,14 +22,14 @@
   - This soft, light blue complements the dark blue and is used to create a welcoming and approachable environment. Light blue has calming and friendly qualities, which can reduce the anxiety students may feel during the stressful process of searching for housing. It also works well as a background or for less dominant UI elements, offering a clean and simple visual experience.
   
 - **#FFB200 (Bright Yellow):**
-  - Yellow is often associated with positivity and optimism, and this bright yellow brings energy and warmth to the app. It can be used for call-to-action buttons or notifications, drawing users' attention in a way that feels engaging rather than overwhelming. This color also helps foster a sense of community and friendliness, which is vital for student-centered platforms.
+  - Yellow is often associated with positivity and optimism, and this bright yellow brings energy and warmth to the app. It is used for call-to-action buttons or notifications, drawing users' attention in a way that feels engaging rather than overwhelming. This color also helps foster a sense of community and friendliness, which is vital for student-centered platforms.
 
 ### **Contrast Colors:**
 - **#FFC842 (Soft Gold):**
-  - This slightly softer yellow works well as a contrast to the bright yellow, making it ideal for secondary action buttons or subtle highlights. It’s less aggressive than the bright yellow, but still vibrant enough to maintain attention. This can be used for items like secondary CTAs (Call to Actions), hover effects, or information that’s important but not urgent.
+  - This slightly softer yellow works well as a contrast to the bright yellow, making it ideal for secondary action buttons or subtle highlights. It’s less aggressive than the bright yellow, but still vibrant enough to maintain attention. It is used for items like secondary CTAs (Call to Actions), hover effects, or information that’s important but not urgent.
   
 - **#FFF4CF (Cream):**
-  - Cream is a neutral and light color, perfect for contrast backgrounds and dividing sections of the app. It provides balance to the more intense blues and yellows, offering an accessible and easy-on-the-eyes space for reading text, especially in sections with forms or longer information. It can also be used to soften the visual intensity and ensure legibility.
+  - Cream is a neutral and light color, perfect for contrast backgrounds and dividing sections of the app. It provides balance to the more intense blues and yellows, offering an accessible and easy-on-the-eyes space for reading text, especially in sections with forms or longer information. It is also used to soften the visual intensity and ensure legibility.
 
 ---
 
