@@ -11,7 +11,7 @@
 
 ### 🔹 Sprint 2
 - **Milestones:** 
-  - *(No deliverables added yet)*
+  - [MS6](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MS6)
 
 ### 🔹 Sprint 3
 - **Milestones:** 
