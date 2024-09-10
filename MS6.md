@@ -38,7 +38,7 @@
 #### **Logo and Headlines: League Spartan**
 - **Why it works:**
   - **Bold and Impactful:** League Spartan is a geometric sans-serif typeface that is bold, modern, and impactful. This makes it perfect for the logo and headlines, as it immediately draws attention and gives the brand a strong, recognizable presence. 
-  - **Clean and Legible:** The large, blocky letterforms ensure that headlines and titles are easily legible even at smaller sizes, making it user-friendly for both web and mobile formats.
+  - **Clean and Legible:** The large, blocky letterforms ensure that headlines and titles are easily legible even at smaller sizes, making it user-friendly for mobile formats.
   - **Trustworthy and Friendly:** The solid, straightforward design of the font conveys reliability, which is critical for a housing app where trust between students and landlords is essential. At the same time, the rounded edges give it a slightly playful feel, keeping the app approachable for the student audience.
 
 #### **Body Text: Montserrat**
