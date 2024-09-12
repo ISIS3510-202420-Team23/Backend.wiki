@@ -73,3 +73,23 @@ We developed a prototype in Figma which can be seen [here](https://www.figma.com
 
 ---
 ### Navigational Patterns
+
+The app employs a Bottom Navigation Bar to facilitate seamless navigation between the main views, which dynamically change based on the user type.
+
+For **tenants**, the Bottom Navigation Bar includes the following views:
+
+![image](https://github.com/user-attachments/assets/f8454a3e-6a46-44da-b6ed-0b8f25b3bdc0)
+
+* Explore: Allows users to discover new rental offers.
+* Saved: Displays the rental offers that the user has previously saved.
+* Notifications: Provides updates regarding the saved offers.
+
+For **landlords**, the Bottom Navigation Bar provides access to:
+
+![image](https://github.com/user-attachments/assets/c36fade9-a16c-4825-a35a-6e811dee7659)
+
+* Listings: Shows the properties the user has published for rent.
+* Calendar: Displays the availability dates for their listed properties.
+* Notifications: Alerts the landlord when a potential tenant saves or expresses interest in their listing.
+
+This approach offers a user-specific experience, tailoring the navigation to match the roles and needs of both tenants and landlords.
