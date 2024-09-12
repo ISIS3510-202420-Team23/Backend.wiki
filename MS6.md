@@ -9,6 +9,20 @@
 
 ## Value Proposition
 
+1. **Tailored Experience:**
+   Andlet is uniquely designed to meet the specific housing needs of Los Andes University students, differentiating it from other generic housing platforms. This tailored approach ensures that all listings and features are relevant to the user’s life as a student, such as proximity to campus, affordability, and suitability for student lifestyles.
+
+2. **Trust and Security:**
+   Given the vetting of listings and users, Andlet provides a safer, more reliable platform for housing transactions. This builds trust among users, crucial for students and their families looking for housing in a new city.
+
+3. **Convenience:**
+   With features like the Context-Aware System and real-time notifications, Andlet removes much of the hassle associated with the traditional housing search. The app’s ability to connect students with potential roommates and to filter listings by specific needs (e.g., proximity, price, room type) streamlines the process and makes it significantly more user-friendly.
+
+4. **Community Engagement:**
+   By focusing exclusively on the Uniandes community, Andlet fosters a sense of belonging and community among its users. This not only improves the user experience but also enhances the platform’s value through a network effect as more students and landlords in the Uniandes community use and recommend the app.
+
+
+
 ## UI/UX Design
 ### Color palette and its rationale
 <img src="https://github.com/user-attachments/assets/235a128a-4348-49a2-8207-86cb5b400551" alt="Andlet color palette" width="500"/>
