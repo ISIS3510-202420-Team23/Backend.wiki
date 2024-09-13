@@ -89,7 +89,6 @@ For **landlords**, the Bottom Navigation Bar provides access to:
 ![image](https://github.com/user-attachments/assets/0ec4ab9e-c98c-463f-b91a-fdb3d36b8e60)
 
 * Listings: Shows the properties the user has published for rent.
-* Calendar: Displays the availability dates for their listed properties.
 * Notifications: Alerts the landlord when a potential tenant saves or expresses interest in their listing.
 
 This approach offers a user-specific experience, tailoring the navigation to match the roles and needs of both tenants and landlords.
