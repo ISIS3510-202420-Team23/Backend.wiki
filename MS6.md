@@ -65,7 +65,7 @@
 ### Icons and images
 
 The icons used are the iOS and Android native Symbols. Some of the icons used are shown below:
-![icons](https://github.com/user-attachments/assets/5bb9a63b-d950-4739-af88-3c496740e5c5)
+![image](https://github.com/user-attachments/assets/a847c567-9478-4cd6-b19e-eafe88b259a6)
 
 ---
 ### UI prototype
