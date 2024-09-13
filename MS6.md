@@ -80,13 +80,13 @@ For **tenants**, the Bottom Navigation Bar includes the following views:
 
 ![image](https://github.com/user-attachments/assets/1065f88a-f42c-4988-8324-16cbd2239605)
 
-* Explore: Allows users to discover new rental offers.
+* **Explore:** Allows users to discover new rental offers, providing filters and location-based suggestions to enhance the search experience.
 
-For **landlords**, the Bottom Navigation Bar provides access to:
+For **landlords**, the Bottom Navigation Bar provides access to: 
 
 ![image](https://github.com/user-attachments/assets/0d35bbfd-8eb8-4f4c-a5c5-1f2241e31116)
 
-* Listings: Shows the properties the user has published for rent.
+* **Listings:** Displays the properties the user has published for rent, along with management tools such as editing, renewing, or removing listings.
 
 
-This approach offers a user-specific experience, tailoring the navigation to match the roles and needs of both tenants and landlords.
+At this stage of development, the Bottom Navigation Bar features only one icon for each user type. This minimalistic approach is intentional, as it sets the foundation for a scalable design. Over the course of the next sprints, additional functionalities will be added progressively, filling the Bottom Navigation Bar with more features tailored to both tenants and landlords, enhancing their experience and engagement within the app.
