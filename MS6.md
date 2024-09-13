@@ -78,17 +78,15 @@ The app employs a Bottom Navigation Bar to facilitate seamless navigation betwee
 
 For **tenants**, the Bottom Navigation Bar includes the following views:
 
-![image](https://github.com/user-attachments/assets/f8454a3e-6a46-44da-b6ed-0b8f25b3bdc0)
+![image](https://github.com/user-attachments/assets/1065f88a-f42c-4988-8324-16cbd2239605)
 
 * Explore: Allows users to discover new rental offers.
-* Saved: Displays the rental offers that the user has previously saved.
-* Notifications: Provides updates regarding the saved offers.
 
 For **landlords**, the Bottom Navigation Bar provides access to:
 
-![image](https://github.com/user-attachments/assets/0ec4ab9e-c98c-463f-b91a-fdb3d36b8e60)
+![image](https://github.com/user-attachments/assets/0d35bbfd-8eb8-4f4c-a5c5-1f2241e31116)
 
 * Listings: Shows the properties the user has published for rent.
-* Notifications: Alerts the landlord when a potential tenant saves or expresses interest in their listing.
+
 
 This approach offers a user-specific experience, tailoring the navigation to match the roles and needs of both tenants and landlords.
