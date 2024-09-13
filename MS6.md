@@ -86,7 +86,7 @@ For **tenants**, the Bottom Navigation Bar includes the following views:
 
 For **landlords**, the Bottom Navigation Bar provides access to:
 
-![image](https://github.com/user-attachments/assets/c36fade9-a16c-4825-a35a-6e811dee7659)
+![image](https://github.com/user-attachments/assets/0ec4ab9e-c98c-463f-b91a-fdb3d36b8e60)
 
 * Listings: Shows the properties the user has published for rent.
 * Calendar: Displays the availability dates for their listed properties.
