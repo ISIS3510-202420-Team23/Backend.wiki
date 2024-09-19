@@ -6,6 +6,8 @@
    - [Icons and images](#icons-and-images)
    - [UI prototype](#ui-prototype)
    - [Navigational Patterns](#navigational-patterns)
+3. [Video demos](#video-demos)
+4. [Implementation](#implementation)
 
 ## Value Proposition
 
@@ -21,6 +23,7 @@
 4. **Community Engagement:**
    By focusing exclusively on the Uniandes community, Andlet fosters a sense of belonging and community among its users. This not only improves the user experience but also enhances the platform’s value through a network effect as more students and landlords in the Uniandes community use and recommend the app.
 
+- #TO DO:  How do the smart features help me to generate value?, How do the CAS features help me to generate value?
 
 
 ## UI/UX Design
@@ -90,3 +93,18 @@ For **landlords**, the Bottom Navigation Bar provides access to:
 
 
 At this stage of development, the Bottom Navigation Bar features only one icon for each user type. This minimalistic approach is intentional, as it sets the foundation for a scalable design. Over the course of the next sprints, additional functionalities will be added progressively, filling the Bottom Navigation Bar with more features tailored to both tenants and landlords, enhancing their experience and engagement within the app.
+
+## Video Demos
+We started to develop the 2 native UI, one in Flutter and the other one in Swift. The video demos with the UI navigable are shown in the following links:
+- Swift | iOS (#TO-DO)
+- [Flutter | Android](https://www.youtube.com/watch?v=drAu407xvvo)
+
+
+## Implementation
+Here are the links to the releases for each application:
+
+- Swift | iOS (#TO-DO)
+- Flutter | Android (#TO-DO)
+
+The following is a diagram showing the implemented navigation.
+(#TO-DO)
