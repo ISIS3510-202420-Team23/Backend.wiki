@@ -12,6 +12,7 @@
 ### 🔹 Sprint 2
 - **Milestones:** 
   - [MS6](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MS6)
+  - [MS7](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MS7)
 
 ### 🔹 Sprint 3
 - **Milestones:** 
