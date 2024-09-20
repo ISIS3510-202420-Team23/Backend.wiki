@@ -107,4 +107,4 @@ Here are the links to the releases for each application:
 - Flutter | Android (#TO-DO)
 
 The following is a diagram showing the implemented navigation.
-(#TO-DO)
+![Diseño sin título pdf_page_1](https://github.com/user-attachments/assets/3da031bd-52e6-42b2-bf39-f1e73f42985b)
