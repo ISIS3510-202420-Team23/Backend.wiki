@@ -108,7 +108,7 @@ We started to develop the 2 native UI, one in Flutter and the other one in Swift
 Here are the links to the releases for each application:
 
 - [Swift | iOS](https://github.com/ISIS3510-202420-Team23/AndletSwift/releases/tag/1.0.0)
-- Flutter | Android (#TO-DO)
+- [Flutter | Android](https://github.com/ISIS3510-202420-Team23/FlutterApp/releases/tag/v0.1.0)
 
 The following is a diagram showing the implemented navigation.
 ![Diseño sin título pdf_page_1](https://github.com/user-attachments/assets/3da031bd-52e6-42b2-bf39-f1e73f42985b)
