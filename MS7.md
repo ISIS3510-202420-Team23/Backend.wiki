@@ -23,7 +23,11 @@
 4. **Community Engagement:**
    By focusing exclusively on the Uniandes community, Andlet fosters a sense of belonging and community among its users. This not only improves the user experience but also enhances the platform’s value through a network effect as more students and landlords in the Uniandes community use and recommend the app.
 
-- #TO DO:  How do the smart features help me to generate value?, How do the CAS features help me to generate value?
+- **How do the smart features help me to generate value?**
+These features enhance user experience by tailoring notifications based on the user's demonstrated preference for either shared or private housing. If a student has frequently viewed shared housing listings, they will be notified whenever a new shared housing option is posted. Similarly, if they have shown more interest in private housing, they’ll receive notifications for that category. This ensures that users receive only the most relevant updates, making the search process more efficient and convenient. By focusing solely on this distinction, Andlet effectively connects students with housing options that match their preferences, thereby increasing engagement and the likelihood of finding a suitable home.
+
+- **How do the CAS features help me to generate value?**
+The Context-Aware System generates value by leveraging the student's location to provide timely reminders when they are near the university. When a student is close to campus, the app sends a notification saying, "Do not forget to find your ideal home near the university, check Andlet to find the perfect home for you." This serves as a gentle nudge, reminding the student of the importance of finding accommodation nearby. It increases the chances of them engaging with the app at a moment when it’s most relevant, enhancing the overall user experience and reinforcing Andlet’s role as a helpful tool for finding housing.
 
 
 ## UI/UX Design
