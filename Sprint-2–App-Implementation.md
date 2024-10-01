@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 
 # Table of Contents
@@ -17,46 +17,46 @@
 
 
 
-## Implemented Business Questions
+# Implemented Business Questions
  
-### Type 2
+## Type 2
 
-### Type 3
+## Type 3
 
-### Type 4
-
-
-## Analytics Pipeline
-
-## Architectural design (AD)
-
-### Data models
-
-### Components diagram
-
-### Flutter
-
-#### Architecture Pattern
-
-#### Design Pattern
-
-### iOS
-
-#### Architecture Pattern
-
-#### Design Pattern
+## Type 4
 
 
+# Analytics Pipeline
 
-## Implemented Functionalities
+# Architectural design (AD)
 
-## Views
+## Data models
 
-## Ethics Video
+## Components diagram
 
-## Code
+## Flutter
 
-### Flutter release
+### Architecture Pattern
 
-### Swift release
+### Design Pattern
+
+## iOS
+
+### Architecture Pattern
+
+### Design Pattern
+
+
+
+# Implemented Functionalities
+
+# Views
+
+# Ethics Video
+
+# Code
+
+## Flutter release
+
+## Swift release
 
