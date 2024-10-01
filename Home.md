@@ -10,6 +10,7 @@
   - [MS4](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MS4)
 
 ### 🔹 Sprint 2
+  - [Sprint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation) 
 - **Milestones:** 
   - [MS6](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MS6)
   - [MS7](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MS7)
