@@ -6,7 +6,7 @@ Introducción aquí
 1. [Implemented Business Questions](#Implemented-business-questions)
     * [Type 2 - Direct User Experience Improvement](#type-2-Direct-User-Experience-Improvement)
     * [Type 3 - Features Analysis](#type-3-Features-Analysis)
-    * [Type 4 - Benefits from Data](#type-4-Benefits from Data)
+    * [Type 4 - Benefits from Data](#type-4-Benefits-from-Data)
 2. [Analytics Pipeline](#analytics-pipeline)
 3. [Architectural Design (AD)](#architectural-design-(AD))
     * [Flutter](#flutter)
