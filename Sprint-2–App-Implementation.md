@@ -48,6 +48,10 @@ Introducción aquí
 
 ## Data models
 
+
+![Datamodel drawio](https://github.com/user-attachments/assets/2d42809d-7321-41c8-88b8-9e1f60d43a58)
+
+
 ## Components diagram
 
 ## Flutter
