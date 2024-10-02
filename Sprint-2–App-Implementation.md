@@ -8,7 +8,7 @@ Introducción aquí
     * [Type 3 - Features Analysis](#type-3-Features-Analysis)
     * [Type 4 - Benefits from Data](#type-4-Benefits-from-Data)
 2. [Analytics Pipeline](#analytics-pipeline)
-3. [Architectural Design (AD)](#architectural-design-(AD))
+3. [Architectural Design (AD)](#architectural-design)
     * [Flutter](#flutter)
     * [iOS](#iOS)
 4. [Implemented Funcionalities](#implemented-functionalities)
@@ -43,7 +43,7 @@ Introducción aquí
 
 # Analytics Pipeline
 
-# Architectural design (AD)
+# Architectural design
 
 
 ## Data models
