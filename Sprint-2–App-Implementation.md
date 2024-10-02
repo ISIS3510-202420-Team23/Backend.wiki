@@ -20,25 +20,65 @@ Introducción aquí
 
 # Implemented Business Questions
 
-Introducción aquí
- 
-## Type 2 Direct User Experience Improvement
+This sprint focuses on addressing several business questions through an interactive Power BI dashboard for our housing app Andlet. Each question is designed to enhance our understanding of user behavior, property engagement, and overall platform performance. The implementation of these BQs provides valuable insights into both student preferences and landlord activity.
 
-* **How many days have passed since the user last contact a landlord?**
+## Type 2 - Direct User Experience Improvement
 
+* **How many days have passed since the user last contacted a landlord?**
 
-## Type 3 Features Analysis
+This question monitors user engagement with landlords. It helps identify whether there is a need for notifications or reminders to re-engage users who have shown interest in a property but have not followed up. 
+
+- **User Selection**: The dashboard provides an option to select a specific user by ID (email) to see the exact duration since their last interaction. If a landlord is selected, no information will appear, as this question is focused on student engagement.
+- **Overall Engagement**: The dashboard also shows the average number of days since the last contact for all users, providing a broader perspective of user interaction on the platform.
+
+*Utility*: Understanding this behavior helps in determining if users are losing interest after initial contact and whether intervention strategies like email reminders could improve engagement.
+
+<img width="406" alt="image" src="https://github.com/user-attachments/assets/4dbd8c50-1bb8-4241-8daa-5ff4104c6689">
+
+## Type 3 - Features Analysis
+
+* **What percentage of property descriptions are left empty?**
+
+This question evaluates the completeness of property descriptions provided by landlords. By monitoring this metric, we can assess whether landlords are providing sufficient information to potential tenants, which can influence the success of their listings.
+
+*Visualization*: A pie chart displays the proportion of complete vs. empty descriptions, giving a quick overview of how comprehensive the property listings are.
+
+*Utility*: This information can be used to encourage landlords to provide more detailed descriptions or even restrict publishing of listings without sufficient information.
+
+<img width="642" alt="image" src="https://github.com/user-attachments/assets/bd05f184-d9b6-4527-955c-e808f931c4c0">
 
 * **How often has the user used the filter section in the past week?**
 
-* **What percentage of publication descriptions are left empty?**
+This question tracks the usage frequency of the filter section, which is a critical feature in helping students find suitable housing. The ability to search and filter listings based on criteria such as price, location, and amenities directly impacts the user experience.
 
+- **User Selection**: The dashboard allows the user to select a specific user by ID (email) to view how many times that user has used the filters.
+- **Date Range**: The dashboard provides the option to select a time range for this query. By default, it is set to show data for the past week.
 
-## Type 4 Benefits from Data
+*Utility*: This analysis helps understand which days or times of the week the filtering feature is most utilized, allowing for targeted enhancements or promotional efforts.
+
+<img width="838" alt="image" src="https://github.com/user-attachments/assets/54b18d20-b7c0-4e98-9373-4fc91bdbebe6">
+
+## Type 4 - Benefits from Data
+
+* **In which month of the year are the most offers published?**
+
+Understanding when landlords are most active in publishing new listings can guide our marketing strategies and help balance supply and demand. It can also assist students in planning their housing searches according to availability peaks.
+
+*Visualization*: A bar chart displays the number of offers published each month, highlighting trends in property availability throughout the year.
+
+*Utility*: Knowing peak listing times allows us to suggest optimal times for students to start their housing search and can inform landlords when to publish listings for maximum exposure.
+
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/24020ebc-5a6e-4b8c-b41a-2feccaaec954">
 
 * **What are the top 5 most viewed properties?**
 
-* **In which month of the year are the most offers published?**
+This question identifies the most popular properties based on user views, giving insight into what types of accommodations attract the most attention.
+
+*Visualization*: A tree map visualization is used to show the top 5 most viewed properties. Each rectangle represents a property, with the size of the rectangle indicating the number of views. The title of each property and the corresponding view count are displayed inside each rectangle, allowing for easy comparison of view counts between properties.
+
+*Utility*: This information is valuable for landlords to understand which properties are performing well and why. Additionally, it helps refine our search algorithms to promote similar properties.
+
+<img width="822" alt="image" src="https://github.com/user-attachments/assets/6a987577-a323-4054-9261-4fb637e6a68b">
 
 
 # Analytics Pipeline
