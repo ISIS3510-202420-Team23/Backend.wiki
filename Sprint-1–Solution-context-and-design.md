@@ -220,7 +220,9 @@ This analytical persona for Luis represents a property manager focused on optimi
 
 (Click on it, to see it in better detail)
 
-[![vd map 14 bq drawio](https://github.com/user-attachments/assets/ec584516-5e25-4f7d-85ea-cfbc49ef7e8d)](https://github.com/user-attachments/assets/ec584516-5e25-4f7d-85ea-cfbc49ef7e8d)
+[![vd map new BQ drawio](https://github.com/user-attachments/assets/2f101ebf-246d-45af-8ec8-b025d1294494)](https://github.com/user-attachments/assets/2f101ebf-246d-45af-8ec8-b025d1294494)
+
+
 
 
 
