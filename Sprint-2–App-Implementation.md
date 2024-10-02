@@ -68,6 +68,40 @@ The data model of our app is designed to efficiently manage and organize the cor
 
 ### Design Pattern
 
+#### Singleton Pattern in the LocationManager
+The Singleton Pattern is a creational design pattern that restricts the instantiation of a class to one object and provides a global point of access to that instance. In the context of our app, the LocationManager class follows the Singleton Pattern. By ensuring that only one instance of the location manager exists, we guarantee that geofencing and location tracking is managed consistently across the app.
+
+<img width="630" alt="image" src="https://github.com/user-attachments/assets/ebefa551-199b-4220-beeb-218d79a03277">
+
+<img width="547" alt="image" src="https://github.com/user-attachments/assets/30ac4115-fed9-40d0-8be2-5928a4132ee9">
+
+
+**Why use Singleton here?**\
+In the case of LocationManager, we need to ensure that location services (such as geofencing around the university) are managed centrally. If there were multiple instances of LocationManager, it could lead to unnecessary memory overhead, conflicting location data, or duplicate notifications. A Singleton ensures that there is a single, consistent source of truth for location data, which simplifies management and enhances performance.
+
+
+
+
+
+#### Observer Pattern (ObservableObject and @Published)
+The Observer Pattern allows objects to be notified of changes in state without tightly coupling the observer to the subject. This pattern is a key part of SwiftUI’s architecture, especially through ObservableObject and @Published properties. The Observer Pattern is used extensively in our application to keep the UI updated based on changes in data models or view models.
+
+<img width="559" alt="image" src="https://github.com/user-attachments/assets/56ba3408-9237-4b5a-9ce7-1029a02e0c70">
+
+
+**Why use Observer here?**\
+In our app, view models like OfferRentViewModel and AuthenticationViewModel use the @Published property and conform to ObservableObject, allowing the UI (i.e., SwiftUI views) to automatically react to changes in state. This is crucial for a dynamic, data-driven app where UI components need to reflect changes in real-time without manually triggering updates. This decouples the business logic (like fetching offers or managing authentication) from the UI, allowing for cleaner, more modular code.
+
+#### Factory Pattern in View Generation
+The Factory Pattern is a creational design pattern that provides an interface for creating objects in a super class but allows subclasses to alter the type of objects that will be created. In our application, we implement a version of the Factory Pattern when dynamically determining which view to navigate to based on the user's role or state.
+
+<img width="854" alt="image" src="https://github.com/user-attachments/assets/226b3d2a-bf6f-4eaf-a8b0-355f97e1aecb">
+
+
+**Why use Factory here?**\
+The Factory Pattern is used when the app needs to decide which specific view to show dynamically, such as whether a user should be directed to the StudentHomeView, LandlordHomeView, or ProfilePickerView depending on their user type. This approach abstracts away the direct instantiation of views and allows for flexible view generation based on runtime conditions.
+
+
 
 
 # Implemented Functionalities
