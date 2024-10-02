@@ -100,6 +100,16 @@ The data model of our app is designed to efficiently manage and organize the cor
 
 ### Architecture Pattern
 
+<img width="380" alt="image" src="https://github.com/user-attachments/assets/ded16855-0f51-4d25-a1ec-df7771e50f1a">
+
+In our application, we follow the **MVVM (Model-View-ViewModel)** pattern, which is the standard architecture for SwiftUI applications. This pattern allows for a clean separation of concerns, enhances code maintainability, and ensures that each layer of the app performs a distinct role. Below is a description of how we utilize each layer in the app:
+
+* Model: Our model layer consists of data structures like OfferModel, PropertyModel, and UserModel that define the shape and behavior of our application's data. These structs represent real-world entities such as property offers or user details. Since our app interacts with Firebase, these models ensure data integrity and consistency across the application, encapsulating the business rules and logic. This layer also abstracts the raw data from the database, ensuring that our app remains coherent even when Firebase does not enforce strict data rules.
+
+* ViewModel: The ViewModel layer, such as OfferRentViewModel and AuthenticationViewModel, acts as an intermediary between the Model and the View. It contains all the presentation logic, handling data formatting and managing user interactions. These ViewModels fetch data from Firebase Firestore or Realtime Database, process it, and expose it in a format that the View can bind to. For example, the OfferRentViewModel retrieves offers and properties from Firebase, processes them, and keeps the HomepageView updated with the latest data. The ViewModel also handles state management, ensuring that changes in the data are automatically reflected in the UI.
+
+* View: Our Views, like HomepageView, WelcomeIndividualPageView, and ProfileView, are SwiftUI components that define the user interface. These views observe the ViewModels using property wrappers such as @ObservedObject or @StateObject, making them responsive to data changes. When the data in a ViewModel is updated, the Views automatically reflect those changes, ensuring a reactive user interface. This also allows the app to update UI elements like buttons, lists, and text fields based on user interactions or real-time data changes from Firebase.
+
 ### Design Pattern
 
 #### Singleton Pattern in the LocationManager
