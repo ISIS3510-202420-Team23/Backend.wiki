@@ -51,6 +51,8 @@ Introducción aquí
 
 ![Datamodel drawio](https://github.com/user-attachments/assets/2d42809d-7321-41c8-88b8-9e1f60d43a58)
 
+The data model of our app is designed to efficiently manage and organize the core components of property rentals, users, and their interactions. At the heart of the model are entities such as User, Offer, Property, and User Actions, each serving a key purpose. The User model stores essential details like the user's name, email, type (landlord or student), and profile photo. The Offer model represents rental listings, including details like monthly price, number of rooms, bathrooms, and the type of rental (e.g., a room or entire place). Each offer is tied to a Property, which provides further context with details such as location, address, description, and property images. The User Actions model records user activities, such as filtering, contacting landlords, or publishing offers, along with the timestamps of each action. Additionally, the User Views model tracks the number of views related to user preferences, like preferences for offers with or without roommates. This structure ensures smooth management of interactions and listings, enabling a personalized experience for users based on their engagement and activity history.
+
 
 ## Components diagram
 
