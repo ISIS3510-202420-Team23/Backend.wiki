@@ -1,11 +1,12 @@
 # Introduction
 
+Introducción aquí
 
 # Table of Contents
 1. [Implemented Business Questions](#Implemented-business-questions)
-    * [Type 2](#type-2)
-    * [Type 3](#type-3)
-    * [Type 4](#type-4)
+    * [Type 2 - Direct User Experience Improvement](#type-2-Direct-User-Experience-Improvement)
+    * [Type 3 - Features Analysis](#type-3-Features-Analysis)
+    * [Type 4 - Benefits from Data](#type-4-Benefits from Data)
 2. [Analytics Pipeline](#analytics-pipeline)
 3. [Architectural Design (AD)](#architectural-design-(AD))
     * [Flutter](#flutter)
@@ -18,17 +19,32 @@
 
 
 # Implemented Business Questions
+
+Introducción aquí
  
-## Type 2
+## Type 2 Direct User Experience Improvement
 
-## Type 3
+* **How many days have passed since the user last contact a landlord?**
 
-## Type 4
+
+## Type 3 Features Analysis
+
+* **How often has the user used the filter section in the past week?**
+
+* **What percentage of publication descriptions are left empty?**
+
+
+## Type 4 Benefits from Data
+
+* **What are the top 5 most viewed properties?**
+
+* **In which month of the year are the most offers published?**
 
 
 # Analytics Pipeline
 
 # Architectural design (AD)
+
 
 ## Data models
 
