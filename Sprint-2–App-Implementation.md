@@ -107,6 +107,118 @@ The data model of our app is designed to efficiently manage and organize the cor
 
 ### Architecture Pattern
 
+The **Flutter Andlet app** primarily follows the **MVVM (Model-View-ViewModel)** architecture pattern, with some usage of the **BLoC (Business Logic Component)** pattern for specific features like authentication. This combination ensures that the codebase remains modular, scalable, and easy to maintain.
+
+#### MVVM (Model-View-ViewModel) Pattern
+
+#### 1. **Model**
+- The **Model** represents the data and business logic of the application.
+- The Model is responsible for handling data retrieval and storage, often interacting with services such as Firebase Firestore or other APIs.
+
+##### Example:
+```dart
+class Offer {
+  final String offerId;
+  final double price_per_month;
+  final DateTime initial_date;
+  final DateTime final_date;
+  final int num_rooms;
+  final int num_baths;
+  final int roommates;
+  final String user_id;
+
+  Offer({
+    required this.offerId,
+    required this.price_per_month,
+    required this.initial_date,
+    required this.final_date,
+    required this.num_rooms,
+    required this.num_baths,
+    required this.roommates,
+    required this.user_id,
+  });
+}
+```
+
+#### 2. **View**
+- The **View** represents the user interface (UI) of the application.
+- The View is responsible for displaying data from the ViewModel and handling user interactions.
+- Examples: `ExploreView`, which is a widget that displays property offers and allows users to filter and search.
+
+##### Example:
+```dart
+class ExploreView extends StatefulWidget {
+  final String displayName;
+  final String photoUrl;
+  final String userEmail;
+
+  const ExploreView({
+    super.key,
+    required this.displayName,
+    required this.photoUrl,
+    required this.userEmail,
+  });
+
+  @override
+  State<ExploreView> createState() => _ExploreViewState();
+}
+
+class _ExploreViewState extends State<ExploreView> {
+  @override
+  Widget build(BuildContext context) {
+    final offerViewModel = Provider.of<OfferViewModel>(context);
+    // UI code here
+  }
+}
+```
+
+#### 3. **ViewModel**
+- The **ViewModel** serves as a bridge between the **Model** and the **View**. It processes the data, manages application state, and prepares data for display in the UI.
+- Examples: `OfferViewModel`, `PropertyViewModel`, `UserViewModel`.
+- It uses the `Provider` package for state management and dependency injection and updates the View using `notifyListeners()` when data changes.
+
+##### Example:
+```dart
+class OfferViewModel extends ChangeNotifier {
+  List<OfferWithProperty> _offersWithProperties = [];
+  bool _isLoading = false;
+
+  List<OfferWithProperty> get offersWithProperties => _offersWithProperties;
+  bool get isLoading => _isLoading;
+
+  Future<void> fetchOffersWithFilters({double? maxPrice, double? maxMinutes, DateTimeRange? dateRange}) async {
+    _setLoading(true);
+    try {
+      // Fetch and filter offers
+      notifyListeners();
+    } finally {
+      _setLoading(false);
+    }
+  }
+
+  void _setLoading(bool loading) {
+    _isLoading = loading;
+    notifyListeners();
+  }
+}
+```
+
+#### BLoC (Business Logic Component) Pattern
+
+In addition to MVVM, **Andlet** also uses the **BLoC Pattern** for managing more complex state transitions, especially in areas like user authentication.
+
+##### 1. **Events**
+- **Events** are dispatched by the UI when the user interacts with the app (e.g., logging in or out).
+- These events trigger changes in the application's state.
+
+##### 2. **States**
+- **States** represent the different states the BLoC can be in.
+- Example states for authentication: `AuthInitial`, `AuthLoading`, `AuthAuthenticated`, `AuthUnauthenticated`, and `AuthFailure`.
+
+##### 3. **BLoC**
+- The **BLoC** is responsible for handling the business logic based on the dispatched events.
+- The BLoC processes events, updates the state, and emits new states to the UI, making the BLoC a central part of managing application logic.
+
 ### Design Pattern
 
 In the **Flutter App**, the architecture leverages several design patterns to maintain a modular, scalable, and maintainable codebase. Below are the key design patterns utilized and why they were chosen:
@@ -143,9 +255,6 @@ The Observer Pattern is used to notify subscribers (observers) when there are ch
 For example, `OfferViewModel`, `PropertyViewModel`, and `UserViewModel` all extend `ChangeNotifier`, which allows them to notify widgets (observers) of changes in state. Whenever the data in a ViewModel changes (such as fetching new offers), `notifyListeners()` is called, and any widget that is observing that ViewModel is automatically rebuilt with the new data.
 
 - **Why**: The Observer Pattern enables efficient UI updates by notifying observers only when necessary. This keeps the UI in sync with the underlying data without requiring manual updates or full rebuilds.
-
-#### 5. **BLoC Pattern**
-For managing complex state logic like authentication (`auth_bloc`), the BLoC (Business Logic Component) pattern is used. BLoC separates presentation logic from business logic by using streams to handle events and state.
 
 ## iOS
 
