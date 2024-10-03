@@ -370,6 +370,7 @@ For example, `OfferViewModel`, `PropertyViewModel`, and `UserViewModel` all exte
 ### Architecture Pattern
 
 ![The-Model-View-ViewModel-MVVM-architectural-pattern-In-MVVM-the-View-layer-is](https://github.com/user-attachments/assets/1106321d-1df3-4baf-b604-973a5b3aa6dd)
+Taken from https://www.researchgate.net/figure/The-Model-View-ViewModel-MVVM-architectural-pattern-In-MVVM-the-View-layer-is_fig3_275258051
 
 <img width="380" alt="image" src="https://github.com/user-attachments/assets/ded16855-0f51-4d25-a1ec-df7771e50f1a">
 
