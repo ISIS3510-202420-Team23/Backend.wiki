@@ -148,9 +148,41 @@ The Factory Pattern is used when the app needs to decide which specific view to 
 
 
 
-# Implemented Functionalities
+
+Here’s an improved version in English:
+
+
 
 # Views
+
+Before diving into the implemented features, it's important to note that the Flutter group consists of only two members, which limits the number of views and functionalities implemented:
+
+1. **Login and Sign-In View**
+2. **Role Selection** within the app (landlord or tenant)
+3. **Homepage View** (both for landlords and tenants)
+4. **Detail View** for each property listing
+5. **Filter View**
+6. **Forms View** to create new property listings
+
+
+
+# Implemented Functionalities
+
+The features we implemented for this sprint are:
+
+1. **User Authentication:** We integrated Google sign-in to allow users to log in easily and quickly. After authentication, users can choose their role within the app, either as a tenant or as a landlord.
+
+2. **Context-Aware Feature:** We've implemented a smart notification that triggers when the app detects that the user is near the University. This notification reminds them that they can find their ideal housing close to the University using Andlet, providing a personalized experience based on their geographical context.
+
+3. **Smart Feature:** The homepage listings for tenants are personalized based on user preferences. The app analyzes the listings they’ve liked, specifically focusing on the number of roommates. For instance, if the user has shown a preference for listings without roommates, those listings will be shown first, and vice versa.
+
+4. **Custom Query (Type 2 BQ):** To answer the question "How many days have passed since the user last contacted a landlord?" a notification will be sent to the user if more than two weeks have passed without contacting a landlord, reminding them that they can find their ideal home on Andlet.
+
+5. **Sensor Integration:** We've used the device's accelerometer to enhance user interaction. If a user applies filters to the listings and wants to clear all filters quickly, they can simply shake their phone, and all applied filters will be reset.
+
+6. **External Service Integration:** Users can view and post listings on our platform. All this information is stored using an external service—Firebase Firestore—for data management. Additionally, images are hosted using Firebase Storage, ensuring secure and scalable handling of multimedia assets.
+
+
 
 # Ethics Video
 
