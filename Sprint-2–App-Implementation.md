@@ -205,3 +205,6 @@ The features we implemented for this sprint are:
 
 ## Swift release
 [Sprint 2 swift release](https://github.com/ISIS3510-202420-Team23/AndletSwift/releases/tag/v2.0.0)
+
+Here you can find a video demo to look how the app works: https://youtu.be/--UP3fndUdY
+
