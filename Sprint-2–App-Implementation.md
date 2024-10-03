@@ -266,8 +266,9 @@ For example, `OfferViewModel`, `PropertyViewModel`, and `UserViewModel` all exte
 
 ### Architecture Pattern
 
-<img width="380" alt="image" src="https://github.com/user-attachments/assets/ded16855-0f51-4d25-a1ec-df7771e50f1a">
 ![The-Model-View-ViewModel-MVVM-architectural-pattern-In-MVVM-the-View-layer-is](https://github.com/user-attachments/assets/1106321d-1df3-4baf-b604-973a5b3aa6dd)
+
+<img width="380" alt="image" src="https://github.com/user-attachments/assets/ded16855-0f51-4d25-a1ec-df7771e50f1a">
 
 
 In our application, we follow the **MVVM (Model-View-ViewModel)** pattern, which is the standard architecture for SwiftUI applications. This pattern allows for a clean separation of concerns, enhances code maintainability, and ensures that each layer of the app performs a distinct role. Below is a description of how we utilize each layer in the app:
