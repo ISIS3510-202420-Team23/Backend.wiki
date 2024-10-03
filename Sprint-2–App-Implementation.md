@@ -11,8 +11,8 @@ Introducción aquí
 3. [Architectural Design (AD)](#architectural-design)
     * [Flutter](#flutter)
     * [iOS](#iOS)
-4. [Implemented Funcionalities](#implemented-functionalities)
-5. [Views](#views)
+4. [Views](#views)
+5. [Implemented Funcionalities](#implemented-functionalities)
 6. [Ethics video](#ethics-video)
 7. [Code](#code)
 
@@ -184,22 +184,14 @@ Before diving into the implemented features, it's important to note that the Flu
 The features we implemented for this sprint are:
 
 1. **User Authentication:** We integrated Google sign-in to allow users to log in easily and quickly. After authentication, users can choose their role within the app, either as a tenant or as a landlord.
-![IMG_7630](https://github.com/user-attachments/assets/fe2a6738-9a02-4944-9618-45be49d805cf)
-
 
 2. **Context-Aware System:** We've implemented a smart notification that triggers when the app detects that the user is near the University. This notification reminds them that they can find their ideal housing close to the University using Andlet, providing a personalized experience based on their geographical context.
-![452f8662-bc9a-4bcf-9c99-10a3fff288e2](https://github.com/user-attachments/assets/0af1d08b-553c-43e9-ba52-6542de7c81b7)
-
 
 3. **Smart Feature:** The homepage listings for tenants are personalized based on user preferences. The app analyzes the listings they’ve liked, specifically focusing on the number of roommates. For instance, if the user has shown a preference for listings without roommates, those listings will be shown first, and vice versa.
 
 4. **Custom Query (Type 2 BQ):** To answer the question "How many days have passed since the user last contacted a landlord?" a notification will be sent to the user if more than two weeks have passed without contacting a landlord, reminding them that they can find their ideal home on Andlet.
-![WhatsApp Image 2024-10-01 at 9 26 49 PM](https://github.com/user-attachments/assets/a1f41425-551a-40ec-8e97-4056c167d78b)
-
 
 5. **Sensor Integration:** We've used the device's accelerometer to enhance user interaction. If a user applies filters to the listings and wants to clear all filters quickly, they can simply shake their phone, and all applied filters will be reset.
-![IMG_7647](https://github.com/user-attachments/assets/ad7e5fdc-d9ad-4140-b071-e3b8036cf65b)
-
 
 6. **External Service Integration:** Users can view and post listings on our platform. All this information is stored using an external service—Firebase Firestore—for data management. Additionally, images are hosted using Firebase Storage, ensuring secure and scalable handling of multimedia assets.
 
