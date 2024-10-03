@@ -25,6 +25,19 @@ This sprint focuses on addressing several business questions through an interact
 ## Type 2 - Direct User Experience Improvement
 
 ### **How many days have passed since the user last contacted a landlord?**
+This question is answered directly by the app in an automated manner. Every time a user retrieves the contact information of a landlord, that action is logged. If the system detects that two weeks or more have passed since the user last contacted a landlord, a notification will be sent reminding them that they can find their ideal home on Andlet.
+
+The notifications will appear as follows:
+
+**Swift App:**
+
+![WhatsApp Image 2024-10-01 at 9 26 49 PM](https://github.com/user-attachments/assets/31fdf739-ee1f-4676-984c-dbcb19673a0d)
+
+**Flutter App:**
+
+![a07f2ce8-5f35-49ab-ba40-6b251fc030b9](https://github.com/user-attachments/assets/3c8500bd-9b0f-4760-9731-ee6c85a20c5c)
+
+
 
 This question helps monitor how frequently students are reaching out to landlords. It provides insights into whether students are following up on initial interests or if they are losing interest over time. 
 
