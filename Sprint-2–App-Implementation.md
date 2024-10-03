@@ -107,6 +107,9 @@ The data model of our app is designed to efficiently manage and organize the cor
 
 ### Architecture Pattern
 
+![Sprint 2 drawio](https://github.com/user-attachments/assets/6837c8ec-1351-48f6-8869-ea967b716d48)
+
+
 The **Flutter Andlet app** primarily follows the **MVVM (Model-View-ViewModel)** architecture pattern, with some usage of the **BLoC (Business Logic Component)** pattern for specific features like authentication. This combination ensures that the codebase remains modular, scalable, and easy to maintain.
 
 #### MVVM (Model-View-ViewModel) Pattern
@@ -304,12 +307,6 @@ The Factory Pattern is a creational design pattern that provides an interface fo
 
 **Why use Factory here?**\
 The Factory Pattern is used when the app needs to decide which specific view to show dynamically, such as whether a user should be directed to the StudentHomeView, LandlordHomeView, or ProfilePickerView depending on their user type. This approach abstracts away the direct instantiation of views and allows for flexible view generation based on runtime conditions.
-
-
-
-
-
-Here’s an improved version in English:
 
 
 
