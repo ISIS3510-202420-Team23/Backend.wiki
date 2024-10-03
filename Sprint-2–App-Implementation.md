@@ -1,6 +1,6 @@
 # Introduction
 
-Introducción aquí
+The goal of this phase in the **Andlet** project was to advance the mobile application development, bringing our design to life following the prototype stage of the design thinking methodology. Our focus centered on implementing the app's core features while making well-justified architectural decisions. Throughout this process, we concentrated on developing intelligent functionalities, integrating context-aware features, using device sensors, and connecting with backend services such as Firebase. In this sprint, we aimed to tackle key business questions, build an efficient analytics pipeline, and structure a robust, scalable architecture to ensure the app can adapt to future requirements. Our development was guided by best practices in version control, using a structured Git Workflow. Lastly, we carefully considered the ethical implications of our work, addressing them in our ethics video and making sure that user data handling and interactions are done responsibly.
 
 # Table of Contents
 1. [Implemented Business Questions](#Implemented-business-questions)
