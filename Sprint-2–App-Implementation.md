@@ -92,6 +92,9 @@ This helps us understand which types of properties are attracting the most atten
 
 Our analytics pipeline is designed to extract data from Firestore collections, process it with Pandas dataframes, and store it in Google Sheets for easy integration with Google Looker. The pipeline extracts data from three key Firestore collections: `user_actions`, `properties`, and `offers`, transforming it into structured tables that are used to answer specific business questions (BQs) for the **Andlet** application.
 
+![Sitemap Whiteboard in Green Purple Basic Style](https://github.com/user-attachments/assets/27c2e936-d675-4467-90e5-5c5570f3c17f)
+
+
 ## Pipeline Design and Process
 
 The pipeline begins by querying the `user_actions` collection, which logs user interactions within the app. Each action represents an event, such as contacting a landlord, applying filters, or publishing a property. The data extracted from `user_actions` initially looks like this:
