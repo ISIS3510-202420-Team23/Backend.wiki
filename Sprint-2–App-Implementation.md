@@ -144,7 +144,7 @@ For example, `OfferViewModel`, `PropertyViewModel`, and `UserViewModel` all exte
 
 - **Why**: The Observer Pattern enables efficient UI updates by notifying observers only when necessary. This keeps the UI in sync with the underlying data without requiring manual updates or full rebuilds.
 
-##### 5. **BLoC Pattern**
+#### 5. **BLoC Pattern**
 For managing complex state logic like authentication (`auth_bloc`), the BLoC (Business Logic Component) pattern is used. BLoC separates presentation logic from business logic by using streams to handle events and state.
 
 ## iOS
