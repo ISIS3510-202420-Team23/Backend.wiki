@@ -453,6 +453,8 @@ The features we implemented for this sprint are:
 
 # Ethics Video
 
+Click [here](https://youtu.be/uUBQhZWVBwQ) to watch our Ethics Video for Sprint 2.
+
 # Code
 
 ## Flutter release
