@@ -90,6 +90,106 @@ This helps us understand which types of properties are attracting the most atten
 
 # Analytics Pipeline
 
+Our analytics pipeline is designed to extract data from Firestore collections, process it with Pandas dataframes, and store it in Google Sheets for easy integration with Google Looker. The pipeline extracts data from three key Firestore collections: `user_actions`, `properties`, and `offers`, transforming it into structured tables that are used to answer specific business questions (BQs) for the **Andlet** application.
+
+## Pipeline Design and Process
+
+The pipeline begins by querying the `user_actions` collection, which logs user interactions within the app. Each action represents an event, such as contacting a landlord, applying filters, or publishing a property. The data extracted from `user_actions` initially looks like this:
+
+### User Actions Collection
+
+| app     | date                       | user_id                  | action  |
+|---------|----------------------------|--------------------------|---------|
+| swift   | 2024-09-10 05:00:00.001000 | s.torresr20@gmail.com    | contact |
+| swift   | 2024-09-30 18:17:18.409000 | arancru@gmail.com        | filter  |
+| swift   | 2024-10-02 20:17:18.591994 | arancru@gmail.com        | filter  |
+| flutter | 2024-09-29 22:28:23.366000 | pauladaza600@gmail.com   | filter  |
+
+Each attribute represents:
+
+- `app`: The application version used (`swift` or `flutter`).
+- `date`: The timestamp of the action.
+- `user_id`: The unique email identifier of the user performing the action.
+- `action`: The type of action taken by the user, such as `contact`, `filter`, or `publish`.
+
+**Key Transformations**:
+
+1. Calculate the days since the last `contact` action for each user to help trigger notifications if a long time has passed since their last interaction.
+2. Keep only the most recent `contact` action for each user and add a `days_since_contact` field to track how much time has passed since then.
+3. Fill missing values in `days_since_contact` with "NA" if no `contact` action has been logged for the user.
+
+Next, we extract data from the `properties` and `offers` collections. These collections are linked by the `property_id`, allowing us to join them for a more comprehensive analysis.
+
+### Properties and Offers Collections
+
+#### Properties Collection
+
+| description                                           | title                     | property_id |
+|-------------------------------------------------------|--------------------------|-------------|
+| I’m going on vacations so I want to sublet my ...     | Big apartment in city U  | 3           |
+| I want to sublet a bedroom in a little apartment...   | A Bedroom in the spot    | 4           |
+|                                                       | Bed in CentralX          | 5           |
+| This spacious apartment in City U is shared wi...     | Apartment - T2 - 1102    | 1           |
+
+Each attribute represents:
+
+- `description`: A textual description of the property.
+- `title`: The title of the property.
+- `property_id`: Unique identifier for each property.
+
+#### Offers Collection
+
+| price_per_month | views | property_id | user_id               | offer_id |
+|-----------------|-------|-------------|-----------------------|----------|
+| 2500000.0       | 0     | 3           | sofitor45@gmail.com   | 4        |
+| 1000000.0       | 0     | 5           | sofitor45@gmail.com   | 6        |
+| 1800000.0       | 1     | 4           | sofitor45@gmail.com   | 5        |
+| 3000000.0       | 45    | 2           | sofitor45@gmail.com   | 2        |
+
+Each attribute represents:
+
+- `price_per_month`: Monthly rent for the property.
+- `views`: Number of times the property has been viewed.
+- `property_id`: Unique identifier linking to the `properties` collection.
+- `user_id`: Email of the landlord posting the offer.
+- `offer_id`: Unique identifier for each offer.
+
+### Data Merging and Transformation
+
+The pipeline joins the `offers` and `properties` collections on the `property_id` attribute. This ensures that each offer has a corresponding property description and title. The resulting dataframe is then used to answer several business questions that require data from both collections, such as the number of views each property has or which properties have incomplete descriptions.
+
+### Final Merged Table
+
+The final merged dataframe used for analysis contains the following structure:
+
+| price_per_month | views | property_id | user_id               | offer_id | description                                           | title                       |
+|-----------------|-------|-------------|-----------------------|----------|-------------------------------------------------------|----------------------------|
+| 2500000.0       | 0     | 3           | sofitor45@gmail.com   | 4        | I’m going on vacations so I want to sublet my ...     | Big apartment in city U    |
+| 1000000.0       | 0     | 5           | sofitor45@gmail.com   | 6        |                                                       | Bed in CentralX            |
+| 1800000.0       | 1     | 4           | sofitor45@gmail.com   | 5        | I want to sublet a bedroom in a little apartment...   | A Bedroom in the spot      |
+| 3000000.0       | 45    | 2           | sofitor45@gmail.com   | 2        |                                                       | House 5BR 1B               |
+| 1500000.0       | 13    | 1           | arancru@gmail.com     | 1        | This spacious apartment in City U is shared wi...     | Apartment - T2 - 1102      |
+
+### Analysis and Visualization
+
+After processing, the final datasets are uploaded to Google Sheets. This enables easy connectivity with Looker for interactive dashboards, which provide answers to the following key business questions:
+
+1. **How many days have passed since the user last contacted a landlord?**
+   - Calculated directly from the `days_since_contact` field in the `user_actions` table.
+2. **What percentage of property descriptions are left empty?**
+   - The `description` field from the `properties` table is used to determine completeness.
+3. **How often has the user used the filter section in the past week?**
+   - Analyzes the `filter` actions in the `user_actions` table to track engagement.
+4. **In which month of the year are the most offers published?**
+   - The `initial_date` field in the `offers` table is used to identify publishing trends.
+5. **What are the top 5 most viewed properties?**
+   - Based on the `views` field in the `offers` table.
+
+### Final Documentation Links
+
+- [Pipeline Repository](https://github.com/ISIS3510-202420-Team23/Analytics?tab=readme-ov-file)
+- [Looker Dashboard](https://lookerstudio.google.com/u/0/reporting/2a1b4818-3834-425e-b33c-1d4339e47f91/page/OSmDE)
+
 # Architectural design
 
 
