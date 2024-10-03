@@ -206,6 +206,9 @@ The data model of our app is designed to efficiently manage and organize the cor
 
 ![AndletSwift](https://github.com/user-attachments/assets/fb8b7fc2-f824-459f-9f76-44019f1eb1ab)
 
+
+This component diagram illustrates the architecture of the app using the MVVM (Model-View-ViewModel) design pattern. At the top, the View layer contains the user interfaces such as WelcomePageView, ProfileView, HomePageView, and OfferDetailView, which are responsible for displaying content and handling user interactions. The ViewModel layer in the middle acts as a bridge, managing the logic and business rules, with components like AuthenticationViewModel for user authentication and OfferViewModel for handling property data. At the bottom, the Model layer manages data models such as UserModel and OfferModel, pulling information from external services like Firebase Auth and Firestore for data persistence and storage. This separation ensures a clean structure and modularity across the app.
+
 ## Flutter
 
 ### Architecture Pattern
