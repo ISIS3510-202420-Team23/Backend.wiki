@@ -462,6 +462,7 @@ Click [here](https://youtu.be/uUBQhZWVBwQ) to watch our Ethics Video for Sprint 
 
 ## Flutter release
 [Sprint 2 flutter release](https://github.com/ISIS3510-202420-Team23/FlutterApp/releases/tag/v1.0.0)
+Here you can find a video demo to look how the flutter app works: https://youtu.be/xcaLC3pHiEg
 
 ## Swift release
 [Sprint 2 swift release](https://github.com/ISIS3510-202420-Team23/AndletSwift/releases/tag/v2.0.0)
