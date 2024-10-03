@@ -109,6 +109,44 @@ The data model of our app is designed to efficiently manage and organize the cor
 
 ### Design Pattern
 
+In the **Flutter App**, the architecture leverages several design patterns to maintain a modular, scalable, and maintainable codebase. Below are the key design patterns utilized and why they were chosen:
+
+* 1. **Provider Pattern**
+The Provider Pattern is commonly used for state management and dependency injection in Flutter. In the **Andlet** project, this pattern is implemented using the `Provider` package to supply instances of `OfferViewModel`, `PropertyViewModel`, and `UserViewModel` to the widget tree. These ViewModels manage the application state and handle business logic.
+
+For example, when a user interacts with a widget that needs to display property offers, the corresponding ViewModel, such as `OfferViewModel`, is provided to the widget using `Provider.of<OfferViewModel>(context)`. This allows the widget to access the state and methods within `OfferViewModel`, creating a clean separation between the UI and business logic.
+
+- **Why**: We used the Provider Pattern to allow easy state management across multiple widgets without manually passing down data through widget constructors. This approach ensures better modularity and ease of testing since the ViewModels are injected only where needed.
+
+* 2. **Singleton Pattern**
+The Singleton Pattern ensures that only one instance of a class exists throughout the application lifecycle. In **Andlet**, this is used for services such as `NotificationService` and `AnalyticsEngine`, where only one instance is required to manage notifications or analytics for the entire app.
+
+For example, the `NotificationService` is instantiated once and reused across the app to handle user notifications. This avoids duplicating resources and ensures consistent behavior.
+
+- **Why**: Using the Singleton pattern ensures that there are no redundant instances of services like `NotificationService`, which would otherwise lead to inefficiency and memory overhead. It also makes it easier to manage the application's state globally.
+
+* 3. **Factory Pattern**
+The Factory Pattern is used when constructing complex objects, abstracting away the creation logic. In **Andlet**, this pattern is seen in the `_mapSnapshotToProperties` method, where Firestore snapshots are transformed into `Property` model objects. Instead of directly instantiating properties in the widget tree or ViewModels, the Factory method is responsible for parsing the Firestore data and constructing the corresponding models.
+
+```dart
+Property property = Property(
+    id: propertyId,
+    address: propertyData['address'],
+    ...
+);
+
+- **Why**: The Factory Pattern simplifies the process of creating `Property` objects. The snapshot-to-model conversion logic is encapsulated in one place, improving modularity and allowing easy changes to object construction without altering the core application logic.
+
+* 4. **Observer Pattern**
+The Observer Pattern is used to notify subscribers (observers) when there are changes in the state of an object. In **Andlet**, this pattern is utilized via the `notifyListeners()` method provided by the `ChangeNotifier` class in Flutter.
+
+For example, `OfferViewModel`, `PropertyViewModel`, and `UserViewModel` all extend `ChangeNotifier`, which allows them to notify widgets (observers) of changes in state. Whenever the data in a ViewModel changes (such as fetching new offers), `notifyListeners()` is called, and any widget that is observing that ViewModel is automatically rebuilt with the new data.
+
+- **Why**: The Observer Pattern enables efficient UI updates by notifying observers only when necessary. This keeps the UI in sync with the underlying data without requiring manual updates or full rebuilds.
+
+## 5. **BLoC Pattern**
+For managing complex state logic like authentication (`auth_bloc`), the BLoC (Business Logic Component) pattern is used. BLoC separates presentation logic from business logic by using streams to handle events and state.
+
 ## iOS
 
 ### Architecture Pattern
