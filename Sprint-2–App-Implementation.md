@@ -103,6 +103,9 @@ The data model of our app is designed to efficiently manage and organize the cor
 
 ## Components diagram
 
+
+![AndletSwift](https://github.com/user-attachments/assets/fb8b7fc2-f824-459f-9f76-44019f1eb1ab)
+
 ## Flutter
 
 ### Architecture Pattern
