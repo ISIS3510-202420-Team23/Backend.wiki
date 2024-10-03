@@ -456,6 +456,7 @@ The features we implemented for this sprint are:
 # Code
 
 ## Flutter release
+[Sprint 2 flutter release](https://github.com/ISIS3510-202420-Team23/FlutterApp/releases/tag/v1.0.0)
 
 ## Swift release
 [Sprint 2 swift release](https://github.com/ISIS3510-202420-Team23/AndletSwift/releases/tag/v2.0.0)
