@@ -17,6 +17,32 @@
 # Eventual Connectivity Scenarios
 
 
+| Title                          | Banner indicating loss of connection on the tenant's homepage                                                                                                 |
+|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| **Event Description**             | While a tenant is browsing the homepage and loses internet connection, offers will not be updated if an offer is created or its status is modified. |
+| **System Response**               | The system should respond by displaying a banner at the top of the screen while the user is offline, indicating that offers will not be updated. However, the user can continue browsing normally, accessing offer details or filtering offers. |
+| **Possible Antipatterns**         | Content loss, inability to view available offers, inability to access offer details, missing images. |
+| **Caching and retrieving strategy** | Offers are cached in memory (NSCache) for offline access. Images are cached in memory (NSCache) and saved on disk. |
+| **Storage type**                  | Local > Private > Storage > Cache (NSCache for memory cache, disk for persistent image storage) |
+| **Stored data type**              | Offers: Array of Offers. <br> Images: JPEG data (stored on disk, with memory cache) |
+| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/22a36c95-9b2a-46de-90f7-f936315d8868"> <img height="400" alt="ec-1-swift" src="https://github.com/user-attachments/assets/22a36c95-9b2a-46de-90f7-f936315d8868"> </a> <br> *Note: click on the images to view a larger version.* |
+| **Notes**                         | Both the text of the offers and their corresponding images are cached; however, they are stored differently. Cached images are used both online and offline. |
+
+
+| Title                          | Banner indicating loss of connection on the landlord's homepage                                                                                                 |
+|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| **Event Description**             | While a landlord is browsing their offers and loses internet connection, new offers cannot be created, nor can the status of an existing offer be changed (e.g., from available to leased). |
+| **System Response**               | The system should respond by displaying a banner at the top of the screen while the user is offline, indicating that new offers cannot be created, nor can the status of offers be updated. However, landlords can still view their existing offers on the homepage, along with images and specific details. The status change option is disabled to avoid inconsistencies since changes cannot be updated in the database, which would lead online users to see the outdated status. |
+| **Possible Antipatterns**         | Content loss, inability to view offers, missing images, failure of "publish offer" or "change status" buttons to reappear when the connection returns. |
+| **Caching and retrieving strategy** | Offers are cached in memory (NSCache) for offline access. Images are cached in memory (NSCache) and also saved on disk. |
+| **Storage type**                  | Local > Private > Storage > Cache (NSCache for in-memory caching, disk for persistent image storage) |
+| **Stored data type**              | Offers: Array of offers. <br> Images: JPEG data (stored on disk, with a memory cache). |
+| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/1afb1b40-d932-4934-8611-ae2b5909b634"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/1afb1b40-d932-4934-8611-ae2b5909b634"> </a> <a href="https://github.com/user-attachments/assets/0267e6f1-bf10-412f-99fb-16237ce5f383"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/0267e6f1-bf10-412f-99fb-16237ce5f383"> </a>  <br> *Note: click on the images to view a larger version.* |
+| **Notes**                         | Both the text of the offers and their corresponding images are cached, though they are stored differently. Cached images are available for both online and offline use. Status changes are disabled offline, as they cannot be immediately reflected in the database, which could lead online users to see the original status. |
+
+
+
+
 # Implemented Business Questions
 
 
