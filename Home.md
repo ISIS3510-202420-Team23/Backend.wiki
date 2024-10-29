@@ -16,8 +16,8 @@
   - [MS7](https://github.com/ISIS3510-202420-Team23/Backend/wiki/MS7)
 
 ### 🔹 Sprint 3
-- **Milestones:** 
-  - *(No deliverables added yet)*
+  - [Sprint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition)
+
 
 ### 🔹 Sprint 4
 - **Milestones:** 
