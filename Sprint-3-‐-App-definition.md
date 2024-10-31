@@ -88,15 +88,19 @@ Here are all the features currently included in the app, including those from th
 
 ## Eventual Connectivity Strategies
 
-### Flutter
+Each feature in the app is designed to handle eventual connectivity, either by continuing to function offline or by notifying users of modified feature availability. When the app detects no internet connection, alerts are displayed: tenants are informed that offer listings and their availability won’t be updated, while landlords are notified that they won’t be able to create new listings or change their availability status.
 
-### Swift
+For displaying listings on the homepage (for both tenant and landlord views), we implemented an online-first strategy, ensuring that the app tries to fetch the latest data from the server whenever possible. However, for user names and profile pictures, an offline-first strategy is used, retrieving this data from local storage to provide a seamless experience even when the network is unavailable.
+
+Filtering functionality remains fully operational offline, with filters applied to cached listings instead of real-time server data, ensuring tenants can still browse relevant listings without an active internet connection.
+
 
 ## Caching Strategies
 
-### Flutter
+As a caching strategy, the app caches the top ten listings on each user’s homepage. These listings are dynamically selected based on each user's specific preferences regarding the number of roommates, so they may differ from one user to another. The cached listings are compared with the latest data from Firebase whenever an internet connection is reestablished. If the listings remain unchanged, the cache is preserved; if there are updates, the cached listings are refreshed. Both listing images and details are stored in cache, ensuring quick access even without connectivity. This functionality is implemented for both landlord and tenant homepages.
 
-### Swift
+In the Flutter version...
+In the Swift version of the app, we used NSCache for caching.
 
 ## Multi-Threading/Concurrency Strategies
 
@@ -109,6 +113,18 @@ Here are all the features currently included in the app, including those from th
 ### Flutter
 
 ### Swift
+
+In order to provide a seamless user experience, especially in scenarios of intermittent or no connectivity, several key aspects of user interaction and data are stored locally. This allows the app to continue functioning smoothly and to preserve user preferences and interactions. Below are the main strategies implemented for local data storage:
+
+1. **Tracking Tenant Viewing Preferences**: The app stores the number of property details each tenant has viewed, specifically distinguishing between properties with roommates and those without. This ensures that the smart feature of organizing listings based on these preferences works seamlessly, even when the app is offline.
+
+2. **Offline Property View Count**: When there’s no internet connection, the app keeps a local count of property views, categorized by properties with or without roommates. Once connectivity is restored, these counts are used to update the view totals in Firebase, ensuring that each user’s viewing data remains accurate.
+
+3. **User Profile Caching**: The name and profile picture of each user are stored locally, allowing quick display of this information without requiring a network request.
+
+4. **Listing Publisher Details**: For each listing, the name of the user who posted the property is saved locally. This allows tenants to see the listing owner’s information without delay, regardless of connectivity status.
+
+In the case of Swift, **UserDefaults** was used to implement these local storage strategies.
 
 # Ethics Video
 
