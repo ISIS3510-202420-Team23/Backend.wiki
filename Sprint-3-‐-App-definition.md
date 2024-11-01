@@ -67,7 +67,7 @@ This metric helps assess the ratio of currently available properties against the
 
 This information is displayed in a pie chart, where each segment represents either "Available Properties" or "Occupied Properties." This visualization provides an immediate understanding of the current state of availability across all properties, helping landlords and tenants gauge the demand.
 
-IMAGEN PAULA
+<img width="277" alt="image" src="https://github.com/user-attachments/assets/4d5b9397-d9a0-49fb-8081-fdfa288be5c9">
 
 ## Type * - User Engagement Insights and Key Landlord Engagement
 
@@ -77,7 +77,7 @@ Understanding the peak activity hours allows us to determine when users are most
 
 The data is visualized in a line chart showing user activity per hour. This allows us to identify specific time frames where user engagement is highest and focus marketing and support efforts accordingly.
 
-IMAGEN PAULA
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/1938938f-a937-4332-a066-daea11b99503">
 
 ### **Who are the top 3 most contacted landlords on the platform?**
 
@@ -85,7 +85,7 @@ Identifying the top contacted landlords provides insights into which listings ar
 
 The data is represented as a bar chart, where each bar shows the number of contacts for each of the top three landlords. By highlighting the most engaged landlords, we can explore potential platform improvements or recognition programs to enhance their experience and retain high-value users.
 
-IMAGEN PAULA
+<img width="524" alt="image" src="https://github.com/user-attachments/assets/a8d9abff-3c6e-4f3e-92eb-d7f1db07d2b0">
 
 
 # Analytics Pipeline
