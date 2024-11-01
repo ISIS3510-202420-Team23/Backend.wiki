@@ -175,11 +175,6 @@ The final table showing active versus inactive properties is structured as:
 
 This breakdown helps us track availability trends on the platform.
 
-### Final Documentation Links
-
-- [Pipeline Repository](https://github.com/ISIS3510-202420-Team23/Analytics?tab=readme-ov-file)
-- [Looker Dashboard](https://lookerstudio.google.com/u/0/reporting/2a1b4818-3834-425e-b33c-1d4339e47f91/page/OSmDE)
-
 ## Summary of Data Transformation and Storage
 
 The final datasets are saved as CSV files and uploaded to Google Sheets, ensuring compatibility with Looker for dashboard visualization. Each CSV corresponds to a specific BQ:
@@ -188,6 +183,12 @@ The final datasets are saved as CSV files and uploaded to Google Sheets, ensurin
 - `peak_hours.csv`: Contains hourly activity data for peak engagement analysis.
 
 The data in Google Sheets is structured for seamless connection with Looker, allowing for real-time insights and visualizations that answer our key business questions.
+
+
+## Final Documentation Links
+
+- [Pipeline Repository](https://github.com/ISIS3510-202420-Team23/Analytics?tab=readme-ov-file)
+- [Looker Dashboard](https://lookerstudio.google.com/u/0/reporting/2a1b4818-3834-425e-b33c-1d4339e47f91/page/OSmDE)
 
 
 # Implemented Funcionalities
