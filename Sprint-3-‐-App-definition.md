@@ -5,14 +5,16 @@
 2. [Implemented Business Questions](#Implemented-business-questions)
     * [Type 3 - Features Analysis](#type-3---Features-Analysis)
     * [Type 4 - Benefits from Data](#type-4---Benefits-from-Data)
-3. [Implemented Funcionalities](#implemented-functionalities)
+3. [Analytics Pipeline](#analytics-pipeline)
+    * [Pipeline Design and Process](#pipeline-design-and-process)
+    * [New Business Questions](#new-business-questions)
+4. [Implemented Funcionalities](#implemented-functionalities)
     * [Eventual Connectivity Strategies](#Eventual-Connectivity-Strategies)
     * [Caching Strategies](#caching-strategies)
     * [Multi-Threading/Concurrency Strategies](#Multi-ThreadingConcurrency-Strategies)
     * [Local Storage Strategies](#Local-Storage-Strategies)
-4. [Ethics video](#ethics-video)
-5. [Code and APKs](#Code-and-APKs)
-
+5. [Ethics Video](#ethics-video)
+6. [Code and APKs](#Code-and-APKs)
 
 # Eventual Connectivity Scenarios
 
@@ -54,24 +56,134 @@
 | **Notes**                         | The temporary cache ensures listing data persistence until it is published to Firebase. The success notification upon publication only appears if the listing was saved offline and published after reconnection. |
 
 
-
-
 # Implemented Business Questions
 
 
 ## Type 3 - Features Analysis
 
-### **What percentage of property descriptions are left empty?**
+### **What percentage of available properties are actively listed versus the total number of properties?**
+
+This metric helps assess the ratio of currently available properties against the total properties listed on the platform, giving insights into how much of the supply is open for new tenants. A higher percentage of available properties may indicate ample options for tenants, whereas a lower percentage could reflect high demand or limited availability.
+
+This information is displayed in a pie chart, where each segment represents either "Available Properties" or "Occupied Properties." This visualization provides an immediate understanding of the current state of availability across all properties, helping landlords and tenants gauge the demand.
+
+IMAGEN PAULA
+
+## Type * - User Engagement Insights and Key Landlord Engagement
+
+### **Are there specific hours when user activity peaks on the app?**
+
+Understanding the peak activity hours allows us to determine when users are most engaged with the platform, helping to inform notification timings, optimize server load, and schedule property postings to maximize exposure. This question tracks user interactions throughout the day to reveal any time-specific trends in engagement.
+
+The data is visualized in a line chart showing user activity per hour. This allows us to identify specific time frames where user engagement is highest and focus marketing and support efforts accordingly.
+
+IMAGEN PAULA
+
+### **Who are the top 3 most contacted landlords on the platform?**
+
+Identifying the top contacted landlords provides insights into which listings are driving the most interest and what features may contribute to this. This information helps us ensure high-quality landlord engagement by highlighting possible support, feature improvement, or incentives for landlords who bring the most value to the platform.
+
+The data is represented as a bar chart, where each bar shows the number of contacts for each of the top three landlords. By highlighting the most engaged landlords, we can explore potential platform improvements or recognition programs to enhance their experience and retain high-value users.
+
+IMAGEN PAULA
 
 
-### **How often has the user used the filter section in the past week?**
+# Analytics Pipeline
 
+Our analytics pipeline is designed to extract data from Firestore collections, process it with Pandas dataframes, and store it in Google Sheets for easy integration with Google Looker. The pipeline extracts data from three key Firestore collections: `user_actions`, `properties`, and `offers`, transforming it into structured tables that are used to answer specific business questions (BQs) for the **Andlet** application.
 
-## Type 4 - Benefits from Data
+For a full overview of how previous BQs were addressed, refer to the documentation for [Sprint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2–App-Implementation).
 
-### **In which month of the year are the most offers published?**
+![Sitemap Whiteboard in Green Purple Basic Style-3](https://github.com/user-attachments/assets/ad96ffe2-ad81-4fb1-97e3-e7c5b773f177)
 
-### **What are the top 5 most viewed properties?**
+## Pipeline Design and Process
+
+The pipeline begins by querying the `user_actions` collection, which logs user interactions within the app. Each action represents an event, such as contacting a landlord, applying filters, or publishing a property. This data is processed and organized to address the BQs outlined below.
+
+### New Business Questions
+
+The new questions for this sprint involve analyzing peak user activity hours, identifying the top contacted landlords, and determining the percentage of properties that are actively listed. Each section below details the transformations and analysis used to answer these questions.
+
+## Type * - User Engagement Insights
+
+### **Are there specific hours when user activity peaks on the app?**
+
+This question analyzes user activity patterns by examining the time of day when users are most active. By identifying these peak hours, the platform can optimize notifications, support availability, and marketing efforts.
+
+#### Process
+1. **Filter User Actions**: From the `user_actions` collection, filter records where the `action` is `peak`, representing activity logs where user engagement is highest.
+2. **Extract Hour Information**: Convert the `date` column to retain only the hour (e.g., "17:00" for 5 PM) from the original datetime format.
+3. **Aggregate by Hour**: Count the number of peak actions occurring at each hour and store this in a new dataframe `df_horas`.
+4. **Store Results**: Save the `df_horas` dataframe, which will be displayed in Looker for visualization of activity patterns.
+
+#### Output Table Example
+
+The final table allows us to identify peak engagement hours, formatted as:
+
+| date | count |
+|------|-------|
+| 5:00 | 4     |
+| 8:00 | 5     |
+| 12:00| 1     |
+| 17:00| 1     |
+| 18:00| 1     |
+| 20:00| 2     |
+| 23:00| 1     |
+
+## Type * - Key Landlord Engagement
+
+### **Who are the top 3 most contacted landlords on the platform?**
+
+This BQ aims to identify the most frequently contacted landlords, providing insights into which landlords and properties attract the most attention from potential tenants. This can inform feature improvements or targeted support for high-value landlords.
+
+#### Process
+1. **Filter by Contact Action**: From `user_actions`, select records where `action` is `landlordContacted`, indicating instances when a user reached out to a landlord.
+2. **Aggregate Contacts**: Group the data by `user_id` (landlord) and count the number of `landlordContacted` actions for each landlord.
+3. **Identify Top Contacts**: Sort the counts in descending order and select the top 3 landlords.
+4. **Store Results**: The aggregated data is then uploaded to Google Sheets for visualization in Looker.
+
+#### Output Table Example
+
+The resulting table displays the most contacted landlords, which can be viewed as:
+
+| landlord                  | contacts |
+|---------------------------|----------|
+| sofitor45@gmail.com       | 23       |
+| tamaiothais@gmail.com     | 19       |
+| arancru@gmail.com         | 15       |
+
+## Type 3 - Features Analysis
+
+### **What percentage of available properties are actively listed?**
+
+This BQ helps gauge the ratio of properties that are currently available for rent versus the total properties listed on the platform, offering insights into property availability and potential demand levels.
+
+#### Process
+1. **Filter Properties by Status**: Extract data from the `offers` collection, which includes the `is_active` field, representing the availability status of each property.
+2. **Calculate Percentage**: Count the total number of properties and the number marked as "Active" in the `is_active` column.
+3. **Determine Active Ratio**: Divide the number of active properties by the total number of properties to obtain the percentage of properties that are actively listed.
+4. **Store Results**: The calculated percentage is saved in Google Sheets and visualized in Looker.
+
+#### Output Table Example
+
+The final table showing active versus inactive properties is structured as:
+
+| Status   | Count  |
+|----------|--------|
+| Active   | 78     |
+| Inactive | 22     |
+
+This breakdown helps us track availability trends on the platform.
+
+## Summary of Data Transformation and Storage
+
+The final datasets are saved as CSV files and uploaded to Google Sheets, ensuring compatibility with Looker for dashboard visualization. Each CSV corresponds to a specific BQ:
+- `user_actions.csv`: Stores user interaction logs for tracking `days_since_contact` and `landlordContacted` actions.
+- `ofertas.csv`: Holds property and offer data, allowing for analysis of active listings and other property attributes.
+- `peak_hours.csv`: Contains hourly activity data for peak engagement analysis.
+
+The data in Google Sheets is structured for seamless connection with Looker, allowing for real-time insights and visualizations that answer our key business questions.
+
 
 # Implemented Funcionalities
 
