@@ -41,6 +41,19 @@
 | **Notes**                         | Both the text of the offers and their corresponding images are cached, though they are stored differently. Cached images are available for both online and offline use. Status changes are disabled offline, as they cannot be immediately reflected in the database, which could lead online users to see the original status. |
 
 
+| Title                          | Publishing property offline - Loss of connection during "Save" action                                                                                                 |
+|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| **Event Description**             | When a landlord is filling out the form to publish a new property and loses internet connection before or during the "Save" action. |
+| **System Response**               | Upon pressing "Save," the system displays a banner message for 5 seconds informing the user, "⚠️ Your listing will be published once internet is restored." The user remains on Step 3 without additional action required. The app then stores the listing locally and waits for an internet reconnection to publish the listing. |
+| **Publishing upon Reconnection** | When internet connectivity is restored, the app automatically publishes the saved listing to Firebase. Once published, the landlord’s homepage is refreshed to display the new listing with a success notification at the top: "Your property has been published successfully." |
+| **Possible Antipatterns**         | The property might remain unpublished if reconnection fails or if the system fails to detect restored connectivity. |
+| **Caching and retrieving strategy** | The listing data is temporarily cached in local storage. Once the internet is reestablished, the listing is transferred to Firebase, and the local cache for this listing is cleared. |
+| **Storage type**                  | Local Storage (for temporary caching) > Firebase Storage (for final publication) |
+| **Stored data type**              | Listing Details: Text data and image files |
+| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/bad1bf00-dca0-40c1-9ee5-1542977b68e6"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/bad1bf00-dca0-40c1-9ee5-1542977b68e6"> </a> <a href="https://github.com/user-attachments/assets/c1255302-a804-4ac1-b567-1a7554b7a1d1"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/c1255302-a804-4ac1-b567-1a7554b7a1d1"> </a> <a href="https://github.com/user-attachments/assets/ecb7cc92-bead-494e-823f-aa614bbb076e"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/ecb7cc92-bead-494e-823f-aa614bbb076e"> </a> <br> *Note: click on the images to view a larger version.* |
+| **Notes**                         | The temporary cache ensures listing data persistence until it is published to Firebase. The success notification upon publication only appears if the listing was saved offline and published after reconnection. |
+
+
 
 
 # Implemented Business Questions
