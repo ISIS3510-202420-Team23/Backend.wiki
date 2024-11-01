@@ -137,7 +137,12 @@ In order to provide a seamless user experience, especially in scenarios of inter
 
 4. **Listing Publisher Details**: For each listing, the name of the user who posted the property is saved locally. This allows tenants to see the listing owner’s information without delay, regardless of connectivity status.
 
-In the case of Swift, **UserDefaults** was used to implement these local storage strategies.
+5. **Offline Property Publishing for Landlords**: When a landlord attempts to publish a property without internet connection, the app sets `publishedOffline` to `true` using `AppStorage`, marking the publication as offline. A banner displays a message stating that the property will be published once the connection is restored. Additionally:
+   - **Property Data Storage**: The property data entered by the landlord in Step 3 of the form (including details such as address, description, and images) is stored temporarily in memory via `PropertyOfferData`.
+   - **Connectivity Monitoring**: The `NetworkMonitor` class listens for network status changes. Upon reconnection, it triggers a check in the `HomepageRentView`, where a refresh operation is initiated if `publishedOffline` is `true`.
+   - **Automatic Upload to Firebase**: Once online, `savePropertyAsync` in `PropertyViewModel` is invoked. This function retrieves the temporarily stored `PropertyOfferData`, generates a unique property ID, and saves the property data to Firebase Firestore. Images are uploaded to Firebase Storage as separate asynchronous tasks. When completed, the upload triggers the `offerSaveCompleted` notification, refreshing the offers in `HomepageRentView` and displaying a success banner. Finally, `publishedOffline` is reset to prevent repeat uploads.
+
+In the case of Swift, **UserDefaults** and **AppStorage** were used to implement these local storage strategies, ensuring persistence across sessions.
 
 # Ethics Video
 
