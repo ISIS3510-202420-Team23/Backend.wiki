@@ -67,7 +67,7 @@ This metric helps assess the ratio of currently available properties against the
 
 This information is displayed in a pie chart, where each segment represents either "Available Properties" or "Occupied Properties." This visualization provides an immediate understanding of the current state of availability across all properties, helping landlords and tenants gauge the demand.
 
-<img width="277" alt="image" src="https://github.com/user-attachments/assets/4d5b9397-d9a0-49fb-8081-fdfa288be5c9">
+<img width="505" alt="image" src="https://github.com/user-attachments/assets/5f2a1c00-2673-4b43-9b98-8f50c9038279">
 
 ## Type * - User Engagement Insights and Key Landlord Engagement
 
