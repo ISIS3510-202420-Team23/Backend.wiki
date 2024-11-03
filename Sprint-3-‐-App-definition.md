@@ -5,6 +5,7 @@
 2. [Implemented Business Questions](#Implemented-business-questions)
     * [Type 3 - Features Analysis](#type-3---Features-Analysis)
     * [Type 4 - Benefits from Data](#type-4---Benefits-from-Data)
+    * [Type 5 - Mixed Type Questions](#Type-5---Mixed-Type-Questions)
 3. [Analytics Pipeline](#analytics-pipeline)
     * [Pipeline Design and Process](#pipeline-design-and-process)
     * [New Business Questions](#new-business-questions)
@@ -69,7 +70,18 @@ This information is displayed in a pie chart, where each segment represents eith
 
 <img width="505" alt="image" src="https://github.com/user-attachments/assets/5f2a1c00-2673-4b43-9b98-8f50c9038279">
 
-## Type * - User Engagement Insights and Key Landlord Engagement
+## Type 4 - Benefits from Data
+
+### **Who are the top 3 most contacted landlords on the platform?**
+
+Identifying the top contacted landlords provides insights into which listings are driving the most interest and what features may contribute to this. This information helps us ensure high-quality landlord engagement by highlighting possible support, feature improvement, or incentives for landlords who bring the most value to the platform.
+
+The data is represented as a bar chart, where each bar shows the number of contacts for each of the top three landlords. By highlighting the most engaged landlords, we can explore potential platform improvements or recognition programs to enhance their experience and retain high-value users.
+
+<img width="524" alt="image" src="https://github.com/user-attachments/assets/a8d9abff-3c6e-4f3e-92eb-d7f1db07d2b0">
+
+
+## Type 5 - Mixed Type Questions
 
 ### **Are there specific hours when user activity peaks on the app?**
 
@@ -79,13 +91,6 @@ The data is visualized in a line chart showing user activity per hour. This allo
 
 <img width="635" alt="image" src="https://github.com/user-attachments/assets/1938938f-a937-4332-a066-daea11b99503">
 
-### **Who are the top 3 most contacted landlords on the platform?**
-
-Identifying the top contacted landlords provides insights into which listings are driving the most interest and what features may contribute to this. This information helps us ensure high-quality landlord engagement by highlighting possible support, feature improvement, or incentives for landlords who bring the most value to the platform.
-
-The data is represented as a bar chart, where each bar shows the number of contacts for each of the top three landlords. By highlighting the most engaged landlords, we can explore potential platform improvements or recognition programs to enhance their experience and retain high-value users.
-
-<img width="524" alt="image" src="https://github.com/user-attachments/assets/a8d9abff-3c6e-4f3e-92eb-d7f1db07d2b0">
 
 
 # Analytics Pipeline
