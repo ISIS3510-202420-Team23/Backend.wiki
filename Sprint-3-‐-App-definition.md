@@ -89,7 +89,7 @@ Understanding the peak activity hours allows us to determine when users are most
 
 The data is visualized in a line chart showing user activity per hour. This allows us to identify specific time frames where user engagement is highest and focus marketing and support efforts accordingly.
 
-<img width="635" alt="image" src="https://github.com/user-attachments/assets/1938938f-a937-4332-a066-daea11b99503">
+<img width="635" alt="image" src="https://github.com/user-attachments/assets/c7004a0a-f090-472e-b4b1-fc0b84c618e3">
 
 
 
