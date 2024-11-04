@@ -269,6 +269,7 @@ In the case of Swift, **UserDefaults** and **AppStorage** were used to implement
 
 # Ethics Video
 
+Click [here](https://youtu.be/YCsmu_bTvWk) to watch our Ethics Video for Sprint 3.
 
 # Code and APKs
 
