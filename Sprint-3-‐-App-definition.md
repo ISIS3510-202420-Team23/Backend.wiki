@@ -235,18 +235,60 @@ Filtering functionality remains fully operational offline, with filters applied 
 
 As a caching strategy, the app caches the top ten listings on each user’s homepage. These listings are dynamically selected based on each user's specific preferences regarding the number of roommates, so they may differ from one user to another. The cached listings are compared with the latest data from Firebase whenever an internet connection is reestablished. If the listings remain unchanged, the cache is preserved; if there are updates, the cached listings are refreshed. Both listing images and details are stored in cache, ensuring quick access even without connectivity. This functionality is implemented for both landlord and tenant homepages.
 
-In the Flutter version...
+### In the Flutter version...
+In the Flutter version of the app, we implement caching to enhance performance and ensure data availability during offline scenarios. Our caching strategies utilize Hive, a lightweight and efficient local storage mechanism designed for high performance with simplicity in handling NoSQL databases. Here's a detailed look at our approach:
+
+1. **Initialization and Setup**:
+   - Hive is initialized at the start of the application lifecycle. This is typically done in the main.dart file where we set up our Hive databases and register the custom adapters needed for complex types that aren't natively supported.
+   - We open Hive boxes for different data types such as properties, offers, and user profiles which help in segregating and managing the data efficiently.
+
+2. **Data Storage and Retrieval**:
+   - Upon fetching data from our backend services, data is stored in respective Hive boxes. This allows the application to serve data from local storage when there is no network connectivity.
+   - Properties, offers, and user details are stored as soon as they are fetched, with each entity having its Hive box for quick read and write operations.
+
+3. **Updating and Maintaining Cache**:
+   - The cache is updated regularly when the app fetches new data from the server. If there are updates or new entries, the cache is refreshed to keep the data current.
+   - We implement a cache invalidation strategy where outdated or unused data is purged from Hive boxes to free up space and maintain cache relevance.
+
+4. **Offline Data Handling**:
+   - In offline mode, the app continues to function seamlessly by retrieving data from Hive. This ensures that users can access features without disruption.
+   - Cached data includes essential details necessary for the app’s functionality, reducing the need for constant internet access.
+
 In the Swift version of the app, we used NSCache for caching.
 
 ## Multi-Threading/Concurrency Strategies
 
 ### Flutter
+To efficiently manage tasks that involve high computational loads or I/O operations, we utilize Dart’s built-in support for concurrency with Isolates:
+
+1. **Use of Isolates**:
+   - Isolates are used to run expensive tasks in the background, such as data processing or batch updates, without blocking the main UI thread.
+   - This is crucial for maintaining a smooth and responsive user interface, particularly when dealing with large datasets or operations like image processing and data synchronization.
+
+2. **Concurrency in Data Processing**:
+   - For operations that require concurrency, such as parsing large JSON payloads or performing batch operations on the database, we offload these tasks to separate isolates.
+   - This approach helps in optimizing performance and ensures that the user interface remains responsive at all times.
+
 
 ### Swift
 
 ## Local Storage Strategies
 
 ### Flutter
+The local storage mechanisms are designed to ensure data persistence across app sessions and facilitate offline functionalities:
+
+1. **Using Path Provider**:
+   - We use the `path_provider` plugin to locate the correct directories for storing files locally. This helps in managing data files that need to persist across sessions, such as downloaded images or user settings.
+   - Files are stored in the application's document directory or temporary directory based on their necessity and longevity.
+
+2. **Managing Offline Data**:
+   - Critical data that affects the app’s operation, such as user authentication tokens, property details, and user preferences, are stored locally.
+   - This strategy not only provides a faster access rate but also ensures that the app can operate in an offline mode where server access is unavailable.
+
+3. **Secure Storage for Sensitive Data**:
+   - For sensitive information, we leverage Flutter’s secure storage mechanisms to encrypt and securely store data such as user credentials and personal information.
+   - This ensures that the data is not only available offline but also stored securely to prevent unauthorized access.
+
 
 ### Swift
 
