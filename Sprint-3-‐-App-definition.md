@@ -4,7 +4,7 @@
 1. [Eventual connectivity scenarios](#eventual-connectivity-scenarios)
 2. [Implemented Business Questions](#Implemented-business-questions)
     * [Type 3 - Features Analysis](#type-3---Features-Analysis)
-    * [Type 4 - Benefits from Data](#type-4---Benefits-from-Data)
+    * [Type 5 - Mixed Type Questions](#Type-5---Mixed-Type-Questions)
     * [Type 5 - Mixed Type Questions](#Type-5---Mixed-Type-Questions)
 3. [Analytics Pipeline](#analytics-pipeline)
     * [Pipeline Design and Process](#pipeline-design-and-process)
@@ -70,11 +70,11 @@ This information is displayed in a pie chart, where each segment represents eith
 
 <img width="493" alt="image" src="https://github.com/user-attachments/assets/fa5afa30-3940-4e4c-9b8c-ddc562bd8aaa">
 
-## Type 4 - Benefits from Data
+## Type 5 - Mixed Type Questions
 
 ### **Who are the top 3 most contacted landlords on the platform?**
 
-Identifying the top contacted landlords provides insights into which listings are driving the most interest and what features may contribute to this. This information helps us ensure high-quality landlord engagement by highlighting possible support, feature improvement, or incentives for landlords who bring the most value to the platform.
+Identifying the most contacted landlords could help enhance user experience by featuring highly sought-after listings or improving communication tools for these interactions. This insight also helps Andlet assess landlord engagement and potentially refine the platform by providing these popular landlords with incentives or additional features.
 
 The data is represented as a bar chart, where each bar shows the number of contacts for each of the top three landlords. By highlighting the most engaged landlords, we can explore potential platform improvements or recognition programs to enhance their experience and retain high-value users.
 
