@@ -323,7 +323,7 @@ Click [here](https://youtu.be/YCsmu_bTvWk) to watch our Ethics Video for Sprint 
 # Code and APKs
 
 ## Flutter 
-
+[APK](https://github.com/ISIS3510-202420-Team23/FlutterApp/blob/main/build/app/outputs/flutter-apk/app-release.apk)
 
 ## Swift 
 
