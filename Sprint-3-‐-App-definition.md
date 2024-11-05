@@ -252,9 +252,7 @@ In the Flutter version of the app, we implement caching to enhance performance a
    - In offline mode, the app continues to function seamlessly by retrieving data from Hive. This ensures that users can access features without disruption.
    - Cached data includes essential details necessary for the app’s functionality, reducing the need for constant internet access.
 
-In the Swift version of the app, we used NSCache for caching.
-
-As a caching strategy, the app caches the top ten listings on each user’s homepage. These listings are dynamically selected based on each user's specific preferences regarding the number of roommates, so they may differ from one user to another. The cached listings are compared with the latest data from Firebase whenever an internet connection is reestablished. If the listings remain unchanged, the cache is preserved; if there are updates, the cached listings are refreshed. Both listing images and details are stored in cache, ensuring quick access even without connectivity. This functionality is implemented for both landlord and tenant homepages.
+In the Swift version of the app, we used NSCache for caching. As a caching strategy, the app caches the top ten listings on each user’s homepage. These listings are dynamically selected based on each user's specific preferences regarding the number of roommates, so they may differ from one user to another. The cached listings are compared with the latest data from Firebase whenever an internet connection is reestablished. If the listings remain unchanged, the cache is preserved; if there are updates, the cached listings are refreshed. Both listing images and details are stored in cache, ensuring quick access even without connectivity. This functionality is implemented for both landlord and tenant homepages.
 
 ## Multi-Threading/Concurrency Strategies
 
