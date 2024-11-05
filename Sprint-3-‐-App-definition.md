@@ -28,7 +28,8 @@
 | **Caching and retrieving strategy** | Offers are cached in memory (NSCache) for offline access. Images are cached in memory (NSCache) and saved on disk. |
 | **Storage type**                  | Local > Private > Storage > Cache (NSCache for memory cache, disk for persistent image storage) |
 | **Stored data type**              | Offers: Array of Offers. <br> Images: JPEG data (stored on disk, with memory cache) |
-| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/22a36c95-9b2a-46de-90f7-f936315d8868"> <img height="400" alt="ec-1-swift" src="https://github.com/user-attachments/assets/22a36c95-9b2a-46de-90f7-f936315d8868"> </a> <br> *Note: click on the images to view a larger version.* |
+| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/22a36c95-9b2a-46de-90f7-f936315d8868"> <img height="400" alt="ec-1-swift" src="https://github.com/user-attachments/assets/22a36c95-9b2a-46de-90f7-f936315d8868"></a> <a href="https://github.com/user-attachments/assets/e4d41285-bfc7-4ce9-b7b8-edb512f3bb6a"> <img height="400" alt="ec-1-swift" src="https://github.com/user-attachments/assets/e4d41285-bfc7-4ce9-b7b8-edb512f3bb6a"></a> <br> *Note: click on the images to view a larger version.* )
+|
 | **Notes**                         | Both the text of the offers and their corresponding images are cached; however, they are stored differently. Cached images are used both online and offline. |
 
 
