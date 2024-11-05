@@ -228,7 +228,7 @@ For the purposes of Sprint 2, five of the original business questions were repla
 
 (Click on it, to see it in better detail)
 
-[![vd map new BQ drawio](https://github.com/user-attachments/assets/2f101ebf-246d-45af-8ec8-b025d1294494)](https://github.com/user-attachments/assets/2f101ebf-246d-45af-8ec8-b025d1294494)
+[![vd map new BQ drawio](https://github.com/user-attachments/assets/dc01360d-2a34-433b-9919-017e4360db27)](https://github.com/user-attachments/assets/dc01360d-2a34-433b-9919-017e4360db27)
 
 
 
