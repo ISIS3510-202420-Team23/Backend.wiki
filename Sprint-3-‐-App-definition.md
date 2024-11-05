@@ -270,6 +270,19 @@ To efficiently manage tasks that involve high computational loads or I/O operati
 
 ### Swift
 
+This strategy enhances the user experience when landlords publish new listings by leveraging multithreading to streamline the process. Previously, a single thread would publish the offer and then redirect the user to their homepage with the listing posted. Now, with multithreading, the process is more efficient:
+
+Previous Approach:
+
+The landlord initiates an offer publication.
+The same thread handles both the publication and the redirection, requiring the user to wait until the listing is published to return to the homepage.
+Current Multithreading Approach:
+
+When a landlord submits a listing, one thread begins the publication process.
+Simultaneously, a second thread redirects the landlord to their homepage without delay.
+Once the listing is successfully published, the landlord receives a notification, eliminating any need for waiting to return to the homepage.
+This strategy improves usability by allowing landlords to resume activity on their homepage immediately while the publication completes in the background.
+
 ## Local Storage Strategies
 
 ### Flutter
