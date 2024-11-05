@@ -228,10 +228,7 @@ For the purposes of Sprint 2, five of the original business questions were repla
 
 (Click on it, to see it in better detail)
 
-[![vd map new BQ drawio](https://github.com/user-attachments/assets/dc01360d-2a34-433b-9919-017e4360db27)](https://github.com/user-attachments/assets/dc01360d-2a34-433b-9919-017e4360db27)
-
-
-
+[![vd map new BQsprint3 drawio](https://github.com/user-attachments/assets/046dff81-4715-48fc-bb79-de458837d5e9)](https://github.com/user-attachments/assets/046dff81-4715-48fc-bb79-de458837d5e9)
 
 
 ## Functional scenarios
