@@ -41,7 +41,8 @@
 | **Caching and retrieving strategy** | Offers are cached in memory (NSCache) for offline access. Images are cached in memory (NSCache) and also saved on disk. |
 | **Storage type**                  | Local > Private > Storage > Cache (NSCache for in-memory caching, disk for persistent image storage) |
 | **Stored data type**              | Offers: Array of offers. <br> Images: JPEG data (stored on disk, with a memory cache). |
-| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/1afb1b40-d932-4934-8611-ae2b5909b634"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/1afb1b40-d932-4934-8611-ae2b5909b634"> </a> <a href="https://github.com/user-attachments/assets/0267e6f1-bf10-412f-99fb-16237ce5f383"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/0267e6f1-bf10-412f-99fb-16237ce5f383"> </a>  <br> *Note: click on the images to view a larger version.* |
+| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/1afb1b40-d932-4934-8611-ae2b5909b634"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/1afb1b40-d932-4934-8611-ae2b5909b634"> </a> <a href="https://github.com/user-attachments/assets/a904e2f4-9cb6-45cb-8b2d-a280a7255381"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/a904e2f4-9cb6-45cb-8b2d-a280a7255381"> </a>  <br> *Note: click on the images to view a larger version.* 
+|
 | **Notes**                         | Both the text of the offers and their corresponding images are cached, though they are stored differently. Cached images are available for both online and offline use. Status changes are disabled offline, as they cannot be immediately reflected in the database, which could lead online users to see the original status. |
 
 
