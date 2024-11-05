@@ -271,18 +271,47 @@ To efficiently manage tasks that involve high computational loads or I/O operati
 
 ### Swift
 
-This strategy enhances the user experience when landlords publish new listings by leveraging multithreading to streamline the process. Previously, a single thread would publish the offer and then redirect the user to their homepage with the listing posted. Now, with multithreading, the process is more efficient:
+### Previous State of the Application
+In the original setup, the process of creating a new property offer required the app to wait for several sequential tasks to complete before redirecting the user to the main view:
+1. **Property ID Assignment**: Fetch the next available property ID from Firebase.
+2. **Data Posting**: Save the property and offer data to Firebase.
+3. **Image Uploading**: Upload images associated with the property to Firebase Storage.
+4. **Completion and Redirection**: Only after all tasks were successfully completed, the app would navigate the user to `MainTabLandlordView`.
 
-Previous Approach:
+This blocking behavior forced the user to remain on the loading screen until the entire publication process was finished, leading to a delayed experience and a lack of immediate feedback.
 
-The landlord initiates an offer publication.
-The same thread handles both the publication and the redirection, requiring the user to wait until the listing is published to return to the homepage.
-Current Multithreading Approach:
+### Strategy for Non-Blocking Background Publication with Multithreading
+To enhance the user experience, we implemented an asynchronous, background-saving strategy using Swift's concurrency model and `DispatchQueue`:
+1. **Separation of UI and Background Tasks**: 
+   - The `savePropertyAsync` function now runs in a background thread (`DispatchQueue.global(qos: .background)`), allowing the publication tasks to occur independently of the main thread. 
+   
+2. **Immediate Redirection to MainTabLandlordView**:
+   - When the user taps "Save" to publish a new property offer, the app immediately navigates to `MainTabLandlordView` without waiting for the publication process to finish.
+   - This allows the user to continue interacting with the app without any delay.
 
-When a landlord submits a listing, one thread begins the publication process.
-Simultaneously, a second thread redirects the landlord to their homepage without delay.
-Once the listing is successfully published, the landlord receives a notification, eliminating any need for waiting to return to the homepage.
-This strategy improves usability by allowing landlords to resume activity on their homepage immediately while the publication completes in the background.
+3. **Asynchronous Tasks and Promises**:
+   - We restructured the saving logic in `PropertyViewModel` to handle each step (getting the ID, posting data, and uploading images) asynchronously, chaining these tasks to execute sequentially in the background.
+   - After each task completes successfully, we move to the next step without blocking the main UI thread.
+
+4. **Notification-Based Reload on Completion**:
+   - Upon successful completion of the publication process, we post a notification (`NotificationCenter`) from `PropertyViewModel` to indicate that the offer has been saved.
+   - `HomepageRentView` listens for this notification. When received, it triggers a refresh of the offers list, allowing the new publication to appear in the main view.
+
+### Key Code Modifications
+- **Asynchronous Property Saving (`savePropertyAsync`)**:
+  - We introduced `savePropertyAsync` in `PropertyViewModel`, which manages the entire publication flow asynchronously, using background threads and chaining asynchronous tasks.
+  - The function uses a completion handler that executes on the main thread once the entire process is complete.
+
+- **Notification and Refresh Mechanism**:
+  - Added a notification (`offerSaveCompleted`) in `PropertyViewModel` to signal that the save process has finished.
+  - In `HomepageRentView`, we set up a listener for this notification, so the view can refresh its data when the new offer has been successfully saved and uploaded.
+
+### Benefits of the New Approach
+- **Improved User Experience**: By redirecting the user to the main view immediately, the app provides instant feedback, making the publication process feel quicker and smoother.
+- **Non-Blocking Operations**: Running the saving tasks on a background thread prevents the UI from freezing, enabling the user to interact with the app while the publication occurs in the background.
+- **Dynamic Refresh**: Using notifications to reload the data ensures that the new offer appears automatically in the main view once it's available in the database.
+
+This refactored approach not only optimizes the publication process by leveraging multithreading but also significantly enhances the responsiveness of the app, delivering a seamless experience for the user.
 
 ## Local Storage Strategies
 
