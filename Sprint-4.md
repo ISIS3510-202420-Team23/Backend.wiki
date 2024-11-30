@@ -257,20 +257,80 @@ In the case of Swift, **UserDefaults** and **AppStorage** were strategically uti
 
 ## New Views Implemented
 
-### Profile
+### Profile view
 
-### Saved
 
-### Landlord notifications
+
+### Saved listings view
+
+
+
+### Landlord notifications view
+
+<a href="https://github.com/user-attachments/assets/b786f461-ec00-4db9-b608-7f906f4f8b24"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/b786f461-ec00-4db9-b608-7f906f4f8b24"> </a> <a href="https://github.com/user-attachments/assets/f8c2da3d-1fea-487e-a776-d4e0c722ae7a"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/f8c2da3d-1fea-487e-a776-d4e0c722ae7a"> </a> <br> *Note: click on the images to view a larger version.* 
+
+This view is specifically tailored for **landlords** to provide a clear and user-friendly interface where they can monitor the popularity of their property listings. The primary purpose of this view is to display the number of people who have saved each property within the past week. By presenting this information in a visually appealing and organized format, landlords can gain valuable insights into how well their properties are resonating with potential tenants. 
+
+Each notification card showcases the property’s title, a preview image, the exact number of saves the property has received, and the date and time of the last update. This helps landlords stay informed and quickly assess the performance of their listings.
+
+In addition, the view incorporates **eventual connectivity strategies** to ensure usability even in offline scenarios:  
+- **Real-Time Updates**: When an internet connection is available, the app fetches and displays the most recent saves count in real time.  
+- **Offline Handling**: If there is no internet connection, a banner at the top of the screen notifies landlords that the saves count cannot be updated until connectivity is restored. Despite this, the app retrieves the most recent notifications stored in **local storage** (via `UserDefaults`), allowing landlords to continue viewing previously saved data without disruption.  
+- **Automatic Syncing**: Once the connection is restored, the app seamlessly updates the saved count with the latest information from Firebase, ensuring the data remains accurate and up-to-date.  
+
+This view not only enhances the landlord experience by providing actionable insights but also ensures reliable access to information under varying connectivity conditions.
+
+
 
 
 # Implemented Business Questions
 
 ## Type 1 - App's Telemetry
 
+### How many bugs have been reported in the past week?
+
+This business question tracks how many bugs users have reported in the past week, using data from the bug reporting feature in the user profile view. It is classified as a Type 1 Business Question (App Telemetry) because the data is directly generated from user interactions within the app. Each bug report is logged with a timestamp, enabling the app to calculate weekly totals. This information helps the development team monitor app stability, identify trends, and prioritize fixes, ensuring better performance and user satisfaction.
+
 ## Type 2 - Direct User Improvement
 
+### How many days have passed since the user last contacted a landlord?
+
+You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-2-Direct-User-Experience-Improvement)
+
+### How many tenants have favorited the listings of a specific landlord in the last week?
+
+This business question tracks the number of tenants who have favorited a specific landlord’s listings in the past week. It is classified as a Type 2 Business Question (Direct User Improvement) because it provides landlords with real-time insights into tenant interest, empowering them to make informed decisions about their listings. The question is answered through the landlord’s notifications view, which dynamically displays how many tenants have saved each listing in the last seven days. This feature improves user engagement by offering immediate feedback and helping landlords gauge the popularity of their properties.
+
+
+## Type 3 - Direct User Improvement
+
+### What percentage of property descriptions are left empty?
+You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-3-Features-Analysis)
+
+### How often has the user used the filter section in the past week?
+You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-3-Features-Analysis)
+
+### What percentage of available properties are actively listed versus the total number of properties?
+You can find the detail of this BQ in [Sptint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#type-3---Features-Analysis)
+
+
+## Type 4 - Benefits from Data
+
+### In which month of the year are the most offers published?
+You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-4-Benefits-from-Data)
+### What are the top 5 most viewed properties?
+You can find the detail of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-4-Benefits-from-Data)
+
 ## Type 5 - Mixed Type Questions
+
+### Who are the top 3 most contacted landlords on the platform?
+You can find the detail of this BQ in [Sptint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#Type-5---Mixed-Type-Questions)
+
+### Are there specific hours when user activity peaks on the app?
+You can find the detail of this BQ in [Sptint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#Type-5---Mixed-Type-Questions)
+
+### What percentage of the reviews are positive versus negative?
+
 
 
 
