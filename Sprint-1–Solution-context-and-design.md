@@ -220,17 +220,15 @@ For the purposes of Sprint 2, five of the original business questions were repla
 | **Type 3 - Features Analysis**                | How frequently are landlords using the filter to be contacted only by university community members?                                                             | This Type 3 question evaluates the usage of a specific filter feature by landlords, guiding decisions on its value and potential adjustments based on its effectiveness.            |
 | **Type 3 - Features Analysis**                | What percentage of publication descriptions are left empty?                                      |    This Type 3 question examines the completeness of a key feature, helping to identify whether users are fully utilizing it or if adjustments are needed to encourage better engagement.       |
 | **Type 4 - Benefits from Data**               | What are the top 5 most viewed properties? | This question is Type 4 because it seeks to identify valuable data patterns that can be monetized by partnering with local businesses for targeted marketing.  |                     
-| **Type 4 - Benefits from Data**               | In which month of the year are the most offers published?| This Type 4 question explores trends in offer publication that could be used to optimize marketing efforts or form partnerships with advertisers during peak times.                                   |
-| **Type * - Mixed Type Questions**             | What are the top 3 features with the most bug reports?                                                                                       | This is a Mixed Type question as it helps prioritize improvements in areas that directly impact the user experience, and Type 3 (New or Deprecated/Updated Features), as it evaluates the stability of new functionalities or identifies issues in recently updated or deprecated features. This enables developers to focus on critical areas and continuously enhance the app's quality.
-
-           |
+| **Type 4 - Benefits from Data**               | In which month of the year are the most offers published?| This Type 4 question explores trends in offer publication that could be used to optimize marketing efforts or form partnerships with advertisers during peak times. |                          
+| **Type * - Mixed Type Questions**             | What are the top 3 features with the most bug reports?                                                                                       | This is a Mixed Type question as it helps prioritize improvements in areas that directly impact the user experience, and Type 3 (New or Deprecated/Updated Features), as it evaluates the stability of new functionalities or identifies issues in recently updated or deprecated features. This enables developers to focus on critical areas and continuously enhance the app's quality.|
 | **Type * - Mixed Type Questions**             | Who are the top 3 most contacted landlords on the platform?                                                                                   | This is a Mixed Type question because it provides insights into user engagement and feature effectiveness, helping Andlet enhance user experience and optimize landlord interactions on the platform.         | 
 
 ## Visualization Data Map
 
 (Click on it, to see it in better detail)
 
-[![vd map new BQsprint3 drawio](https://github.com/user-attachments/assets/046dff81-4715-48fc-bb79-de458837d5e9)](https://github.com/user-attachments/assets/046dff81-4715-48fc-bb79-de458837d5e9)
+[![vd map new BQsprint4 drawio](https://github.com/user-attachments/assets/aaad23d0-77ef-4f1b-8de3-fd6684c53b25)](https://github.com/user-attachments/assets/aaad23d0-77ef-4f1b-8de3-fd6684c53b25)
 
 
 ## Functional scenarios
