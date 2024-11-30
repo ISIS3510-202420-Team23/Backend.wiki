@@ -1,23 +1,55 @@
 # Introduction
 
 # Table of Contents
-1. [Eventual connectivity scenarios](#eventual-connectivity-scenarios)
-2. [Implemented Business Questions](#Implemented-business-questions)
-    * [Type 3 - Features Analysis](#type-3---Features-Analysis)
-    * [Type 5 - Mixed Type Questions](#Type-5---Mixed-Type-Questions)
-    * [Type 5 - Mixed Type Questions](#Type-5---Mixed-Type-Questions)
-3. [Analytics Pipeline](#analytics-pipeline)
-    * [Pipeline Design and Process](#pipeline-design-and-process)
-    * [New Business Questions](#new-business-questions)
-4. [Implemented Funcionalities](#implemented-functionalities)
-    * [Eventual Connectivity Strategies](#Eventual-Connectivity-Strategies)
-    * [Caching Strategies](#caching-strategies)
-    * [Multi-Threading/Concurrency Strategies](#Multi-ThreadingConcurrency-Strategies)
-    * [Local Storage Strategies](#Local-Storage-Strategies)
-5. [Ethics Video](#ethics-video)
-6. [Code and APKs](#Code-and-APKs)
 
-# Revenue model
+1. [Value Proposition](#value-proposition)
+2. [Micro-Optimization Strategies](#micro-optimization-strategies)  
+   * [Flutter](#flutter)  
+      - [Before Micro-Optimizations](#before-micro-optimizations)  
+      - [After Micro-Optimizations](#after-micro-optimizations)  
+   * [Swift](#swift)  
+      - [Before Micro-Optimizations](#before-micro-optimizations-1)  
+      - [After Micro-Optimizations](#after-micro-optimizations-1)  
+3. [Implemented Features](#implemented-features)  
+4. [Eventual Connectivity Strategies](#eventual-connectivity-strategies)  
+5. [Caching Strategies](#caching-strategies)  
+   * [Flutter](#flutter-version-caching-with-hive)  
+   * [Swift](#swift-version-caching-with-nscache)  
+6. [Multi-Threading/Concurrency Strategies](#multi-threadingconcurrency-strategies)  
+   * [Flutter](#flutter-1)  
+   * [Swift](#swift-1)  
+7. [Local Storage Strategies](#local-storage-strategies)  
+   * [Flutter](#flutter-2)  
+   * [Swift](#swift-2)  
+8. [New Views Implemented](#new-views-implemented)  
+   * [Profile View](#profile-view)  
+   * [Saved Listings View](#saved-listings-view)  
+   * [Landlord Notifications View](#landlord-notifications-view)  
+9. [Implemented Business Questions](#implemented-business-questions)  
+   * [Type 1 - App Telemetry](#type-1---apps-telemetry)  
+   * [Type 2 - Direct User Improvement](#type-2---direct-user-improvement)  
+   * [Type 3 - New or Deprecated/Updated Features](#type-3---new-or-deprecatedupdated-features)  
+   * [Type 4 - Benefits from Data](#type-4---benefits-from-data)  
+   * [Type 5 - Mixed Type Questions](#type-5---mixed-type-questions)  
+10. [Ethics Video](#ethics-video)  
+11. [Code and APKs](#code-and-apks)  
+    * [Flutter](#flutter-3)  
+    * [Swift](#swift-3)
+
+
+# Value Proposition
+
+Andlet is an innovative platform designed to revolutionize the housing search and property management experience for students and landlords near university campuses. By combining smart features, real-time analytics, and robust offline capabilities, Andlet addresses the unique needs of tenants seeking personalized housing solutions and landlords aiming to optimize their property listings. The app creates a user-centric environment that simplifies housing interactions while leveraging data-driven insights to improve decision-making.
+
+For tenants, Andlet offers a streamlined and tailored browsing experience. Through the smart feature on the homepage, the app dynamically prioritizes listings based on user preferences, such as the number of desired roommates or specific budget ranges. This personalization ensures tenants can quickly access listings that meet their needs. The saves functionality allows users to bookmark properties they like, providing easy access to these listings even when offline. Cached data ensures that saved properties are always available, contributing to a seamless and uninterrupted user experience. Tenants also benefit from robust filtering options, enabling them to refine search results based on price, proximity to campus, and other key factors. Meanwhile, the app’s context-aware system enhances the browsing experience by sending notifications about housing opportunities when tenants are near the university, creating a location-based, real-time connection to potential properties.
+
+For landlords, Andlet provides a powerful suite of tools designed to maximize property visibility and engagement. The app includes a dedicated landlord profile that enables users to create, edit, and manage property listings directly within the app. A standout feature is real-time saves tracking, which allows landlords to see how many tenants have favorited their listings over the past week. This insight empowers landlords to gauge tenant interest in their properties and make informed decisions about pricing or marketing strategies. Additionally, landlords can view analytics on listing views and control the publication status of their properties, ensuring that their offerings are up to date and relevant to the target audience.
+
+A key strength of Andlet is its ability to handle eventual connectivity scenarios, ensuring a reliable experience for users both online and offline. For frequently changing data, such as property listings and tenant saves, Andlet adopts an online-first approach, ensuring users always have access to the latest updates. For more static data, such as user profiles and saved properties, the app employs an offline-first approach, storing data locally to allow uninterrupted access even without an internet connection. In addition, the app notifies users when certain features, such as bug reporting or real-time saves tracking, are temporarily limited due to connectivity issues. This hybrid strategy creates a robust user experience that adapts seamlessly to varying connectivity conditions.
+
+The app also integrates features that foster user engagement and feedback. The bug reporting functionality, accessible from the user profile view, ensures tenants and landlords can quickly report issues. This direct line of communication enables the development team to prioritize fixes and maintain app stability. Furthermore, Andlet collects actionable data through its features to answer business questions, such as how many users have favorited a landlord's listings or which features receive the most bug reports. These insights are vital for continuously improving the app and delivering value to its users.
+
+Andlet stands apart from competitors like generic housing platforms by offering a combination of personalization, context-aware features, and actionable insights. Unlike traditional listing platforms, Andlet focuses on university communities, tailoring its features to address the specific needs of tenants and landlords in this niche market. By enabling landlords to track tenant interest in real time and providing tenants with personalized recommendations and offline access, Andlet delivers a housing experience that is smart, efficient, and reliable. Through its unique features and focus on user needs, Andlet empowers its users to make informed decisions, creating a platform that is both valuable and engaging.
 
 # Micro-Optimization Strategies
 
