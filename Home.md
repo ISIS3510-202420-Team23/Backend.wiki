@@ -20,5 +20,4 @@
 
 
 ### 🔹 Sprint 4
-- **Milestones:** 
-   - [Sprint 4](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-4)
+  - [Sprint 4](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-4)
