@@ -258,7 +258,9 @@ In the case of Swift, **UserDefaults** and **AppStorage** were strategically uti
 ## New Views Implemented
 
 ### Profile view
+<a href="https://github.com/user-attachments/assets/ac4b966e-e7e7-4d34-a680-6cd91ca9cbd7"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/ac4b966e-e7e7-4d34-a680-6cd91ca9cbd7"> </a> <a href="https://github.com/user-attachments/assets/b32572f6-824c-4a76-9895-2579d214d3d0"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/b32572f6-824c-4a76-9895-2579d214d3d0"> </a> <br> *Note: click on the images to view a larger version.* 
 
+The Profile View is a central hub for users to access personal and app-related information. It includes four sections: **Personal Information**, which displays the user's name and profile picture; **How Andlet Works**, a guide to the app's features; **Report a Bug**, where users can submit issues (disabled when offline with a banner indicating connectivity is required); and **Privacy Policy**, which outlines data handling practices. As part of the **eventual connectivity strategy**, all information is stored locally using `UserDefaults`, ensuring access to profile details, app guides, and policies even without internet, while dynamically adjusting the bug reporting feature based on connectivity status.
 
 
 ### Saved listings view
@@ -302,7 +304,11 @@ You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-20
 This business question tracks the number of tenants who have favorited a specific landlord’s listings in the past week. It is classified as a Type 2 Business Question (Direct User Improvement) because it provides landlords with real-time insights into tenant interest, empowering them to make informed decisions about their listings. The question is answered through the landlord’s notifications view, which dynamically displays how many tenants have saved each listing in the last seven days. This feature improves user engagement by offering immediate feedback and helping landlords gauge the popularity of their properties.
 
 
-## Type 3 - Direct User Improvement
+
+<a href="https://github.com/user-attachments/assets/2df3e7c8-1839-45bf-b2d9-301b94de7f8f"> <img height="300" alt="ec-2-swift" src="https://github.com/user-attachments/assets/2df3e7c8-1839-45bf-b2d9-301b94de7f8f"> </a> <br> *Note: click on the image to view a larger version.* 
+
+
+## Type 3 - New or Deprecated/Updated Features
 
 ### What percentage of property descriptions are left empty?
 You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-3-Features-Analysis)
@@ -329,7 +335,9 @@ You can find the detail of this BQ in [Sptint 3](https://github.com/ISIS3510-202
 ### Are there specific hours when user activity peaks on the app?
 You can find the detail of this BQ in [Sptint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#Type-5---Mixed-Type-Questions)
 
-### What percentage of the reviews are positive versus negative?
+### What are the top 3 features with the most bug reports?
+
+This question identifies the three features with the highest number of bug reports, using data collected through the new functionality in the user profile, which allows users to report issues directly from the app. It is a type 5 question (Mixed-Type Questions) as it combines two categories: Type 2 (Direct User Improvement), because it helps prioritize improvements in areas that directly impact the user experience, and Type 3 (New or Deprecated/Updated Features), as it evaluates the stability of new functionalities or identifies issues in recently updated or deprecated features. This enables developers to focus on critical areas and continuously enhance the app's quality.
 
 
 
