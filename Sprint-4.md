@@ -17,52 +17,44 @@
 5. [Ethics Video](#ethics-video)
 6. [Code and APKs](#Code-and-APKs)
 
-# Eventual Connectivity Scenarios
+# Revenue model
 
+# Micro-Optimization Strategies
 
-| Title                          | Banner indicating loss of connection on the tenant's homepage                                                                                                 |
-|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| **Event Description**             | While a tenant is browsing the homepage and loses internet connection, offers will not be updated if an offer is created or its status is modified. |
-| **System Response**               | The system should respond by displaying a banner at the top of the screen while the user is offline, indicating that offers will not be updated. However, the user can continue browsing normally, accessing offer details or filtering offers. |
-| **Possible Antipatterns**         | Content loss, inability to view available offers, inability to access offer details, missing images. |
-| **Caching and retrieving strategy** | Offers are cached in memory (NSCache) for offline access. Images are cached in memory (NSCache) and saved on disk. |
-| **Storage type**                  | Local > Private > Storage > Cache (NSCache for memory cache, disk for persistent image storage) |
-| **Stored data type**              | Offers: Array of Offers. <br> Images: JPEG data (stored on disk, with memory cache) |
-| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/22a36c95-9b2a-46de-90f7-f936315d8868"> <img height="400" alt="ec-1-swift" src="https://github.com/user-attachments/assets/22a36c95-9b2a-46de-90f7-f936315d8868"></a> <a href="https://github.com/user-attachments/assets/e4d41285-bfc7-4ce9-b7b8-edb512f3bb6a"> <img height="400" alt="ec-1-swift" src="https://github.com/user-attachments/assets/e4d41285-bfc7-4ce9-b7b8-edb512f3bb6a"></a> <br> *Note: click on the images to view a larger version.* )
-|
-| **Notes**                         | Both the text of the offers and their corresponding images are cached; however, they are stored differently. Cached images are used both online and offline. |
+## Flutter
+### Before Micro-Optimizations
+### After Micro-Optimizations
 
+## Swift
+### Before Micro-Optimizations
+### After Micro-Optimizations
 
-| Title                          | Banner indicating loss of connection on the landlord's homepage                                                                                                 |
-|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| **Event Description**             | While a landlord is browsing their offers and loses internet connection, new offers cannot be created, nor can the status of an existing offer be changed (e.g., from available to leased). |
-| **System Response**               | The system should respond by displaying a banner at the top of the screen while the user is offline, indicating that new offers cannot be created, nor can the status of offers be updated. However, landlords can still view their existing offers on the homepage, along with images and specific details. The status change option is disabled to avoid inconsistencies since changes cannot be updated in the database, which would lead online users to see the outdated status. |
-| **Possible Antipatterns**         | Content loss, inability to view offers, missing images, failure of "publish offer" or "change status" buttons to reappear when the connection returns. |
-| **Caching and retrieving strategy** | Offers are cached in memory (NSCache) for offline access. Images are cached in memory (NSCache) and also saved on disk. |
-| **Storage type**                  | Local > Private > Storage > Cache (NSCache for in-memory caching, disk for persistent image storage) |
-| **Stored data type**              | Offers: Array of offers. <br> Images: JPEG data (stored on disk, with a memory cache). |
-| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/1afb1b40-d932-4934-8611-ae2b5909b634"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/1afb1b40-d932-4934-8611-ae2b5909b634"> </a> <a href="https://github.com/user-attachments/assets/a904e2f4-9cb6-45cb-8b2d-a280a7255381"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/a904e2f4-9cb6-45cb-8b2d-a280a7255381"> </a>  <br> *Note: click on the images to view a larger version.* 
-|
-| **Notes**                         | Both the text of the offers and their corresponding images are cached, though they are stored differently. Cached images are available for both online and offline use. Status changes are disabled offline, as they cannot be immediately reflected in the database, which could lead online users to see the original status. |
+# Implemented features
 
+## Eventual Connectivity Strategies
 
-| Title                          | Publishing property offline - Loss of connection during "Save" action                                                                                                 |
-|-----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| **Event Description**             | When a landlord is filling out the form to publish a new property and loses internet connection before or during the "Save" action. |
-| **System Response**               | Upon pressing "Save," the system displays a banner message for 5 seconds informing the user, "⚠️ Your listing will be published once internet is restored." The user remains on Step 3 without additional action required. The app then stores the listing locally and waits for an internet reconnection to publish the listing. |
-| **Publishing upon Reconnection** | When internet connectivity is restored, the app automatically publishes the saved listing to Firebase. Once published, the landlord’s homepage is refreshed to display the new listing with a success notification at the top: "Your property has been published successfully." |
-| **Possible Antipatterns**         | The property might remain unpublished if reconnection fails or if the system fails to detect restored connectivity. |
-| **Caching and retrieving strategy** | The listing data is temporarily cached in local storage. Once the internet is reestablished, the listing is transferred to Firebase, and the local cache for this listing is cleared. |
-| **Storage type**                  | Local Storage (for temporary caching) > Firebase Storage (for final publication) |
-| **Stored data type**              | Listing Details: Text data and image files |
-| **Screenshots**                   | <a href="https://github.com/user-attachments/assets/bad1bf00-dca0-40c1-9ee5-1542977b68e6"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/bad1bf00-dca0-40c1-9ee5-1542977b68e6"> </a> <a href="https://github.com/user-attachments/assets/c1255302-a804-4ac1-b567-1a7554b7a1d1"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/c1255302-a804-4ac1-b567-1a7554b7a1d1"> </a> <a href="https://github.com/user-attachments/assets/ecb7cc92-bead-494e-823f-aa614bbb076e"> <img height="400" alt="ec-3-swift" src="https://github.com/user-attachments/assets/ecb7cc92-bead-494e-823f-aa614bbb076e"> </a> <br> *Note: click on the images to view a larger version.* |
-| **Notes**                         | The temporary cache ensures listing data persistence until it is published to Firebase. The success notification upon publication only appears if the listing was saved offline and published after reconnection. |
+## Caching Strategies
+
+## Multi-Threading/Concurrency Strategies
+
+## Local Storage Strategies
+
+## New Views Implemented
+
+### Profile
+
+### Saved
+
+### Landlord notifications
 
 
 # Implemented Business Questions
 
+## Type 1 - App's Telemetry
 
-## Type 3 - Features Analysis
+## Type 2 - Direct User Improvement
+
+## Type 5 - Combination of Types
 
 ### **What percentage of available properties are actively listed versus the total number of properties?**
 
