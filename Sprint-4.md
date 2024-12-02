@@ -376,7 +376,7 @@ This question identifies the three features with the highest number of bug repor
 
 # Ethics Video
 
-Click [here]() to watch our Ethics Video for Sprint 4.
+Click [here](https://youtu.be/w1Xn7TRdoHE) to watch our Ethics Video for Sprint 4.
 
 # Code and APKs
 
