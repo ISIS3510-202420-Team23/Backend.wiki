@@ -61,14 +61,11 @@ Andlet stands apart from competitors like generic housing platforms by offering 
 
 Micro-optimizations aim to improve key performance metrics like CPU usage, memory consumption, and response time without altering core functionalities. In our SwiftUI application, which connects landlords and students, we focused on three critical user flows due to their frequency of use and importance to user experience:
 
-1. **Creating a Property**  
-   - This flow involves landlords adding property details, uploading images, and saving them to Firebase. Given its complexity, optimization ensures smooth and efficient interactions.
+1. **Creating a Property**:This flow involves landlords adding property details, uploading images, and saving them to Firebase. Given its complexity, optimization ensures smooth and efficient interactions.
 
-2. **Applying Filters on Available Properties**  
-   - This feature allows students to filter properties based on preferences like price, location, and roommates. Optimizing this ensures responsiveness and usability.
+2. **Applying Filters on Available Properties**: This feature allows students to filter properties based on preferences like price, location, and roommates. Optimizing this ensures responsiveness and usability.
 
-3. **Browsing and Contacting Landlords**  
-   - Students explore properties, view details, and contact landlords. Optimizing this multi-step flow directly enhances engagement and satisfaction.
+3. **Browsing and Contacting Landlords**: Students explore properties, view details, and contact landlords. Optimizing this multi-step flow directly enhances engagement and satisfaction.
 
 ### Methodology
 
@@ -79,31 +76,13 @@ The **Simulator tool** in Xcode, using the **Time Profiler instrument**, was emp
 
 #### Why Time Profiling?
 
-1. **High Sensitivity to CPU Usage**  
-   CPU usage reflects how efficiently tasks are executed. Profiling this metric quantifies performance gains from optimizations.
+1. **High Sensitivity to CPU Usage**: CPU usage reflects how efficiently tasks are executed. Profiling this metric quantifies performance gains from optimizations.
 
-2. **Granular Code Insights**  
-   Time Profiler highlights specific methods and operations with high execution times, allowing precise evaluation of optimizations.
+2. **Granular Code Insights**: Time Profiler highlights specific methods and operations with high execution times, allowing precise evaluation of optimizations.
 
-3. **Real-Time Monitoring**  
-   Live interaction testing ensures results reflect real-world usage scenarios.
+3. **Real-Time Monitoring**: Live interaction testing ensures results reflect real-world usage scenarios.
 
-4. **Relevance to Micro-Optimizations**  
-   CPU consumption is directly linked to computational inefficiencies that micro-optimizations aim to resolve.
-
-#### Testing Process
-
-1. **Creating a Property**  
-   - Actions: Landlords navigate through steps to add property details, upload images, and save the listing.  
-   - Focus: Monitored CPU usage during image uploads and Firebase synchronization.
-
-2. **Applying Filters**  
-   - Actions: Students apply multiple filters to customize property listings.  
-   - Focus: Measured CPU consumption during filter application and property re-rendering.
-
-3. **Browsing Properties**  
-   - Actions: Students browse, select properties, view details, and contact landlords.  
-   - Focus: Observed transitions between views and loading of property details.
+4. **Relevance to Micro-Optimizations**: CPU consumption is directly linked to computational inefficiencies that micro-optimizations aim to resolve.
 
 #### Metrics Collected
 
@@ -115,14 +94,11 @@ The **Simulator tool** in Xcode, using the **Time Profiler instrument**, was emp
 
 CPU usage is critical for evaluating app responsiveness and energy efficiency. Its importance stems from:
 
-1. **Improved User Experience**  
-   - Reduced lag and improved responsiveness result from efficient CPU utilization.
+1. **Improved User Experience**: Reduced lag and improved responsiveness result from efficient CPU utilization.
 
-2. **Energy Efficiency**  
-   - Lower CPU usage conserves battery life, enhancing user perception of the app.
+2. **Energy Efficiency**: Lower CPU usage conserves battery life, enhancing user perception of the app.
 
-3. **Thermal Effects**  
-   - Optimizations prevent prolonged CPU-intensive tasks that can overheat mobile devices and degrade performance.
+3. **Thermal Effects**: Optimizations prevent prolonged CPU-intensive tasks that can overheat mobile devices and degrade performance.
 
 By focusing on CPU usage through Time Profiling, we identified actionable improvements that enhanced app performance across key user flows.
 
