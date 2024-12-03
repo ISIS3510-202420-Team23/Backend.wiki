@@ -1162,6 +1162,6 @@ Sprint 4 swift release
 
 ## Swift
 APK: Waiting for steps via email. 
-Sprint 4 swift release
+Sprint 4 swift release [here](https://github.com/ISIS3510-202420-Team23/AndletSwift/releases/tag/4.0.0)
 
 
