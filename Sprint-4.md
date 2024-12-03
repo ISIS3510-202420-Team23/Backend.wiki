@@ -197,7 +197,7 @@ Uses 7% of the CPU.
 
 
 - **APK Size Reduction:** The APK size was reduced from 59 MB to 54 MB.
-``` 
+
 
 
 ## Swift
