@@ -1101,7 +1101,8 @@ This view not only enhances the landlord experience by providing actionable insi
 
 This business question tracks how many bugs users have reported in the past week, using data from the bug reporting feature in the user profile view. It is classified as a Type 1 Business Question (App Telemetry) because the data is directly generated from user interactions within the app. Each bug report is logged with a timestamp, enabling the app to calculate weekly totals. This information helps the development team monitor app stability, identify trends, and prioritize fixes, ensuring better performance and user satisfaction.
 
-<img width="336" alt="Screenshot 2024-12-02 at 11 42 58 PM" src="https://github.com/user-attachments/assets/8221ce83-f9eb-4340-b4bb-d19c42db7f53">
+<img width="699" alt="Screenshot 2024-12-02 at 11 48 03 PM" src="https://github.com/user-attachments/assets/e9f0d297-e86c-48cc-9104-b36174ee11ca">
+
 
 
 ## Type 2 - Direct User Improvement
@@ -1115,7 +1116,8 @@ You can find the details of this BQ in [Sprint 2](https://github.com/ISIS3510-20
 This business question tracks the number of tenants who have favorited a specific landlord’s listings in the past week. It is classified as a Type 2 Business Question (Direct User Improvement) because it provides landlords with real-time insights into tenant interest, empowering them to make informed decisions about their listings. The question is answered through the landlord’s notifications view, which dynamically displays how many tenants have saved each listing in the last seven days. This feature improves user engagement by offering immediate feedback and helping landlords gauge the popularity of their properties.
 
 
-<img width="310" alt="Screenshot 2024-12-02 at 11 43 03 PM" src="https://github.com/user-attachments/assets/469d23c6-c3d8-448a-8752-c3ead1364e43">
+<img width="638" alt="Screenshot 2024-12-02 at 11 48 09 PM" src="https://github.com/user-attachments/assets/47132b9a-e2e3-439f-bf33-b5d81a79a178">
+
 
 
 <a href="https://github.com/user-attachments/assets/2df3e7c8-1839-45bf-b2d9-301b94de7f8f"> <img height="300" alt="ec-2-swift" src="https://github.com/user-attachments/assets/2df3e7c8-1839-45bf-b2d9-301b94de7f8f"> </a> <br> *Note: click on the image to view a larger version.* 
@@ -1152,7 +1154,8 @@ You can find the detail of this BQ in [Sprint 3](https://github.com/ISIS3510-202
 
 This question identifies the three features with the highest number of bug reports, using data collected through the new functionality in the user profile, which allows users to report issues directly from the app. It is a type 5 question (Mixed-Type Questions) as it combines two categories: Type 2 (Direct User Improvement), because it helps prioritize improvements in areas that directly impact the user experience, and Type 3 (New or Deprecated/Updated Features), as it evaluates the stability of new functionalities or identifies issues in recently updated or deprecated features. This enables developers to focus on critical areas and continuously enhance the app's quality.
 
-<img width="165" alt="Screenshot 2024-12-02 at 11 45 13 PM" src="https://github.com/user-attachments/assets/b7831b34-ff56-4c69-b9f5-17a22298259d">
+<img width="342" alt="Screenshot 2024-12-02 at 11 47 59 PM" src="https://github.com/user-attachments/assets/e6b234fb-6966-435a-9b16-9133cfe1dbe8">
+
 
 
 
