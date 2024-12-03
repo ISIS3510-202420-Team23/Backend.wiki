@@ -86,6 +86,11 @@ Future<void> _initializeData() async {
 }
 ```
 
+![image](https://github.com/user-attachments/assets/8e259b68-1d43-4791-bbb7-9adad62e4677)
+Originally used around 18% of CPU.
+
+
+
 #### After
 ```dart
 Future<void> _initializeData() async {
@@ -99,6 +104,10 @@ Future<void> _initializeData() async {
   }
 }
 ```
+
+![image](https://github.com/user-attachments/assets/56ceef31-d929-4306-9750-c4db6a4da569)
+
+After the change it used 12% when initializing the app.
 
 ---
 
@@ -122,6 +131,10 @@ Text(
 ),
 ```
 
+![image](https://github.com/user-attachments/assets/ad5612af-eb0d-4f83-817d-bb57fe071880)
+Original memory usage was 192 MB.
+
+
 #### After
 ```dart
 final TextStyle titleTextStyle = TextStyle(
@@ -136,6 +149,10 @@ Text(
   style: titleTextStyle,
 ),
 ```
+
+![image](https://github.com/user-attachments/assets/49d2d899-e162-49e5-83ce-f834f8b3fef2)
+
+After the changes, the memory usage wasaround 160 MB. 
 
 ---
 
