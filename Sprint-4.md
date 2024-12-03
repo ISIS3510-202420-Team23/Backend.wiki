@@ -1158,7 +1158,8 @@ Click [here](https://youtu.be/w1Xn7TRdoHE) to watch our Ethics Video for Sprint 
 
 ## Flutter 
 APK
-Sprint 4 swift release
+Sprint 4 Flutter release [here](https://appdistribution.firebase.google.com/testerapps/1:348185142802:android:b25e0761460fbac6a39acb/releases/6oc3lcakrdbqo?utm_source=firebase-console)
+
 
 ## Swift
 APK: Waiting for steps via email. 
