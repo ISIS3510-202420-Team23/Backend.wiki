@@ -1,5 +1,13 @@
 # Introduction
 
+The Andlet project is a revolutionary platform designed to enhance the housing search and property management experience for university students and landlords. By leveraging a combination of personalization, robust offline functionality, and real-time analytics, Andlet addresses the unique needs of its users while optimizing the connection between tenants and landlords.
+
+The development of Andlet prioritizes performance, reliability, and user-centric design. This includes the implementation of micro-optimizations to improve application responsiveness and efficiency, handling eventual connectivity challenges with hybrid strategies, and introducing features that simplify and enhance the housing process for users. These improvements culminate in a dynamic and efficient platform that remains functional even under connectivity limitations.
+
+This document outlines the micro-optimizations, implemented features, and technical strategies used to optimize Andlet. The sections highlight efforts such as performance tuning through Flutter and Swift, caching strategies, multithreading techniques, and local storage management. Additionally, the document provides insights into new views implemented, business questions answered through the platform, and the ethical considerations taken into account during development.
+
+Andlet not only focuses on solving housing challenges but also on creating a reliable, efficient, and user-friendly app experience that reflects the team’s commitment to innovation and excellence.
+
 # Table of Contents
 
 1. [Value Proposition](#value-proposition)
