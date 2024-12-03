@@ -153,6 +153,9 @@ for (var property in batchProperties) {
   await _downloadImages(property);
 }
 ```
+![image](https://github.com/user-attachments/assets/09a44417-552e-4447-a9fb-09eaed07e59a)
+Uses 17% of the CPU.
+
 
 #### After
 ```dart
@@ -160,6 +163,10 @@ for (int i = 0; i < batchProperties.length; i++) {
   await _downloadImages(batchProperties[i]);
 }
 ```
+
+![image](https://github.com/user-attachments/assets/36f88715-6d88-47ae-8308-7642b7ef64b6)
+Uses 7% of the CPU.
+
 
 **Note:** All `for-each` loops in the project have been replaced with indexed loops for improved performance.
 
