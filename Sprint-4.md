@@ -1157,9 +1157,63 @@ This question identifies the three features with the highest number of bug repor
 <img width="342" alt="Screenshot 2024-12-02 at 11 47 59 PM" src="https://github.com/user-attachments/assets/e6b234fb-6966-435a-9b16-9133cfe1dbe8">
 
 
+# Documentation: Business Questions and Pipeline Integration
 
+## **Type 1 - App's Telemetry**
 
+### **How many bugs have been reported in the past week?**
 
+This business question monitors app stability by tracking the total number of bugs reported by users within the last week. It utilizes the bug reporting functionality in the app to collect data, logging each bug with a timestamp. Using this information, the pipeline calculates weekly totals, enabling the development team to identify trends, prioritize fixes, and enhance user satisfaction.
+
+#### **Pipeline Process:**
+1. Access the `feedbacks` collection in Firestore.
+2. Iterate through each document to retrieve bug data, including timestamps.
+3. Filter bugs reported within the past 7 days by comparing their timestamps with the current date minus seven days.
+4. Count and return the total number of bugs.
+
+#### **Business Impact:**
+- Provides insights into app stability.
+- Helps the team track issues in real-time.
+- Prioritizes fixes based on the volume of recent reports.
+
+---
+
+## **Type 2 - Direct User Improvement**
+
+### **How many tenants have favorited the listings of a specific landlord in the last week?**
+
+This business question provides landlords with insights into tenant interest by tracking how many tenants have favorited their listings over the past week. This feature is displayed dynamically in the landlord's notifications view, offering immediate feedback to gauge property popularity.
+
+#### **Pipeline Process:**
+1. Access `property_saved_by` to retrieve tenant save actions and their timestamps.
+2. Access `offers` to map property IDs to their respective landlords.
+3. Filter save actions by timestamp to include only those from the last 7 days.
+4. Merge data from `property_saved_by` and `offers` to map save actions to landlords.
+5. Group data by landlord (`user_id`) and count the number of favorites.
+
+#### **Business Impact:**
+- Empowers landlords with real-time insights into tenant interest.
+- Encourages landlords to optimize listings based on tenant preferences.
+- Improves user engagement by providing actionable metrics.
+
+---
+
+## **Type 5 - Mixed Type Questions**
+
+### **What are the top 3 features with the most bug reports?**
+
+This question identifies the app features with the highest number of bug reports. By leveraging LangFlow to classify bugs into predefined app functionalities, the pipeline automates feature prioritization, enabling developers to focus on areas that significantly impact the user experience.
+
+#### **Pipeline Process:**
+1. Use LangFlow to classify bug descriptions into one of the predefined functionalities or flag them as "Basura" if irrelevant.
+2. Pass each bug description through the LangFlow pipeline, which analyzes and assigns it to a functionality.
+3. Count the number of bug reports for each functionality.
+4. Sort and return the top 3 functionalities with the most reports.
+
+#### **Business Impact:**
+- Identifies critical areas requiring immediate attention.
+- Combines user experience insights (Type 2) with feature evaluations (Type 3).
+- Enhances app quality by focusing on high-impact areas.
 
 
 
