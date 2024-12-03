@@ -1059,6 +1059,20 @@ The Profile View is a central hub for users to access personal and app-related i
 
 ### Saved listings view
 
+<a href="https://github.com/user-attachments/assets/0a304339-4c2c-4646-b463-3c27e1a7e16b"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/0a304339-4c2c-4646-b463-3c27e1a7e16b"> </a> <a href="https://github.com/user-attachments/assets/995af85d-e17b-4f2a-a1e9-8ba45348adef"> <img height="400" alt="ec-2-swift" src="https://github.com/user-attachments/assets/995af85d-e17b-4f2a-a1e9-8ba45348adef"> </a> <br> *Note: click on the images to view a larger version.*
+
+This view is specifically tailored for **tenants** to provide a seamless and user-friendly interface for managing saved property listings. The primary purpose of this view is to allow users to easily review and organize the properties they are interested in, ensuring quick access to crucial information about potential rentals. 
+
+Each saved property card showcases essential details, such as the property’s title, preview image, price, and key features like roommate availability. Additionally, users can directly manage the saved status of a property via an **interactive save icon** within the **Detail View**, streamlining their experience without the need to navigate between screens. 
+
+In addition, the view incorporates **eventual connectivity strategies** to ensure uninterrupted usability, even under varying network conditions:  
+- **Real-Time Updates**: When connected to the internet, the app dynamically syncs and fetches the latest saved property list, ensuring that the displayed information reflects the user’s current selections.  
+- **Offline Handling**: If there is no internet connection, a banner is displayed at the top of the screen, notifying users that their saved properties cannot be updated until connectivity is restored. Despite this, the app retrieves previously saved properties from **local storage** (via `UserDefaults`), allowing users to continue accessing their list offline without disruptions.  
+- **Automatic Syncing**: Once connectivity is restored, the app automatically syncs any offline actions (such as saving or unsaving properties) with the server, ensuring that all changes are accurately reflected in the user’s account.  
+- **Interactive Alerts**: If a user attempts to save or unsave a property while offline, a contextual alert informs them that their action will be queued and applied when connectivity is re-established, providing reassurance that no action will be lost.  
+
+This view not only enhances the user experience by simplifying property management but also ensures reliable access to saved data and consistent functionality, regardless of connectivity status.
+
 
 
 ### Landlord notifications view
