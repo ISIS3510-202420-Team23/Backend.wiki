@@ -1105,7 +1105,7 @@ This business question tracks how many bugs users have reported in the past week
 
 ### How many days have passed since the user last contacted a landlord?
 
-You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-2-Direct-User-Experience-Improvement)
+You can find the details of this BQ in [Sprint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-2-Direct-User-Experience-Improvement)
 
 ### How many tenants have favorited the listings of a specific landlord in the last week?
 
@@ -1119,29 +1119,29 @@ This business question tracks the number of tenants who have favorited a specifi
 ## Type 3 - New or Deprecated/Updated Features
 
 ### What percentage of property descriptions are left empty?
-You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-3-Features-Analysis)
+You can find the details of this BQ in [Sprint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-3-Features-Analysis)
 
 ### How often has the user used the filter section in the past week?
-You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-3-Features-Analysis)
+You can find the details of this BQ in [Sprint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-3-Features-Analysis)
 
 ### What percentage of available properties are actively listed versus the total number of properties?
-You can find the detail of this BQ in [Sptint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#type-3---Features-Analysis)
+You can find the detail of this BQ in [Sprint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#type-3---Features-Analysis)
 
 
 ## Type 4 - Benefits from Data
 
 ### In which month of the year are the most offers published?
-You can find the details of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-4-Benefits-from-Data)
+You can find the details of this BQ in [Sprint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-4-Benefits-from-Data)
 ### What are the top 5 most viewed properties?
-You can find the detail of this BQ in [Sptint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-4-Benefits-from-Data)
+You can find the detail of this BQ in [Sprint 2](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-2%E2%80%93App-Implementation#type-4-Benefits-from-Data)
 
 ## Type 5 - Mixed Type Questions
 
 ### Who are the top 3 most contacted landlords on the platform?
-You can find the detail of this BQ in [Sptint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#Type-5---Mixed-Type-Questions)
+You can find the detail of this BQ in [Sprint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#Type-5---Mixed-Type-Questions)
 
 ### Are there specific hours when user activity peaks on the app?
-You can find the detail of this BQ in [Sptint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#Type-5---Mixed-Type-Questions)
+You can find the detail of this BQ in [Sprint 3](https://github.com/ISIS3510-202420-Team23/Backend/wiki/Sprint-3-%E2%80%90-App-definition#Type-5---Mixed-Type-Questions)
 
 ### What are the top 3 features with the most bug reports?
 
